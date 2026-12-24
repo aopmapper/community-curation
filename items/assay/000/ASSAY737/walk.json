@@ -1,0 +1,344 @@
+{
+  "format": "sciwalk-draft-5",
+  "title": "ASSAY737",
+  "nodes": [
+    {
+      "kind": "thing",
+      "id": "record-v1",
+      "date": "2026-07-01",
+      "label": "ASSAY737 as extracted, release 2026-07-01"
+    },
+    {
+      "kind": "question",
+      "id": "q-record-v1",
+      "date": "2026-07-01",
+      "label": "Is ASSAY737 right as extracted?",
+      "alternatives": [
+        {
+          "id": "record-v1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-1",
+      "date": "2026-07-01",
+      "label": "assay_name: ELISA"
+    },
+    {
+      "kind": "question",
+      "id": "q-assay-name-v1",
+      "date": "2026-07-01",
+      "label": "What is the assay called? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "assay-name-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-1",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: cytokine or DAMP concentration"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-2",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: cytokine or alarmin concentration"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-3",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: amount of cytokine or alarmin"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-4",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: concentration of cytokines or alarmins"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-5",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: concentration of cytokines, DAMPs, or alarmins"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-6",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: cytokine concentration (e.g., IL-1α, IL-1β)"
+    },
+    {
+      "kind": "question",
+      "id": "q-measured-endpoint-v1",
+      "date": "2026-07-01",
+      "label": "What does the assay measure? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "measured-endpoint-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-4",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-5",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-6",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-1",
+      "date": "2026-07-01",
+      "label": "object: cytokine"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-2",
+      "date": "2026-07-01",
+      "label": "object: interleukin-1 beta"
+    },
+    {
+      "kind": "question",
+      "id": "q-object-v1",
+      "date": "2026-07-01",
+      "label": "What is the change about (object)? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "object-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-1",
+      "date": "2026-07-01",
+      "label": "process: inflammatory response"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-2",
+      "date": "2026-07-01",
+      "label": "process: inflammation"
+    },
+    {
+      "kind": "question",
+      "id": "q-process-v1",
+      "date": "2026-07-01",
+      "label": "Which process changes? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "process-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-1",
+      "date": "2026-07-01",
+      "label": "action: increased"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-2",
+      "date": "2026-07-01",
+      "label": "action: occurrence"
+    },
+    {
+      "kind": "question",
+      "id": "q-action-v1",
+      "date": "2026-07-01",
+      "label": "How does it change? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "action-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-1",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: increase"
+    },
+    {
+      "kind": "question",
+      "id": "q-endpoint-direction-v1",
+      "date": "2026-07-01",
+      "label": "In which direction does the endpoint go? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "endpoint-direction-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-1",
+      "date": "2026-07-01",
+      "label": "method_type: in_vitro"
+    },
+    {
+      "kind": "question",
+      "id": "q-method-type-v1",
+      "date": "2026-07-01",
+      "label": "What type of method is it? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "method-type-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-2",
+      "date": "2026-07-01",
+      "label": "organ_tissue: bronchoalveolar lavage fluid; serum; cerebrospinal fluid; peritoneal fluids"
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-3",
+      "date": "2026-07-01",
+      "label": "organ_tissue: bronchoalveolar lavage fluid; serum; cerebrospinal fluid; peritoneal fluid"
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-4",
+      "date": "2026-07-01",
+      "label": "organ_tissue: lung"
+    },
+    {
+      "kind": "question",
+      "id": "q-organ-tissue-v1",
+      "date": "2026-07-01",
+      "label": "Which organ or tissue? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "organ-tissue-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "organ-tissue-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "organ-tissue-v1-4",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-2",
+      "date": "2026-07-01",
+      "label": "species: human"
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-3",
+      "date": "2026-07-01",
+      "label": "species: human; animal"
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-4",
+      "date": "2026-07-01",
+      "label": "species: human; mouse"
+    },
+    {
+      "kind": "question",
+      "id": "q-species-v1",
+      "date": "2026-07-01",
+      "label": "Which species? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "species-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "species-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "species-v1-4",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-1",
+      "date": "2026-07-01",
+      "label": "throughput: medium"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-2",
+      "date": "2026-07-01",
+      "label": "throughput: high"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-3",
+      "date": "2026-07-01",
+      "label": "throughput: not_specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-throughput-v1",
+      "date": "2026-07-01",
+      "label": "What is the throughput? (ASSAY737)",
+      "alternatives": [
+        {
+          "id": "throughput-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

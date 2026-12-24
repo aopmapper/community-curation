@@ -1,0 +1,64 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC8",
+  "kind": "component",
+  "published_as": "d4985af2-b6fb-5fe1-8d03-a7fc4b5ef1b7",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:ec1b10390efef0f298b3b2f314d24e42e39314a57cb33877ad1389834033bea8",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "cathepsin B",
+      "models": 2,
+      "others": [
+        {
+          "value": "cathepsin",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "activation",
+      "models": 1,
+      "others": [
+        {
+          "value": "apoptotic process",
+          "models": 1
+        },
+        {
+          "value": "release of lysosomal enzymes",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "cathepsin B",
+      "given": "http://purl.obolibrary.org/obo/PR_000016567",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "activation",
+      "given": null
+    }
+  }
+}

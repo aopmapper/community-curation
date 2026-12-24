@@ -1,0 +1,202 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY737",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH573",
+    "name": "ELISA",
+    "key_events": 103
+  },
+  "content_hash": "sha256:da6fdb93675fd72de7b806d4459e5f5cc360a6999226de931dbe60c1a6370726",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "Targeted enzyme-linked immunosorbent assays (ELISA) (routinely used and recommended):",
+    "The amount of colour detected is directly proportional to the amount of cytokine in the sample that is bound to the capture antibody.",
+    "Targeted ELISA can be used to quantify IL-1α or IL-1β that is released in the culture supernatant of the cells exposed to toxicants, in bronchoalveolar lavage fluid and serum of exposed animals."
+  ],
+  "description": "Quantitative measurement of antigens such as cytokines or DAMPs in biological samples using antibody sandwich and enzymatic detection.",
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "ELISA",
+      "models": 7,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "cytokine or DAMP concentration",
+      "models": 1,
+      "others": [
+        {
+          "value": "cytokine or alarmin concentration",
+          "models": 2
+        },
+        {
+          "value": "amount of cytokine or alarmin",
+          "models": 1
+        },
+        {
+          "value": "concentration of cytokines or alarmins",
+          "models": 1
+        },
+        {
+          "value": "concentration of cytokines, DAMPs, or alarmins",
+          "models": 1
+        },
+        {
+          "value": "cytokine concentration (e.g., IL-1α, IL-1β)",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cytokine",
+      "models": 6,
+      "others": [
+        {
+          "value": "interleukin-1 beta",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 4,
+      "others": [
+        {
+          "value": "inflammation",
+          "models": 3
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 6,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 7,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 7,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "bronchoalveolar lavage fluid",
+            "serum",
+            "cerebrospinal fluid",
+            "peritoneal fluids"
+          ],
+          "models": 3
+        },
+        {
+          "value": [
+            "bronchoalveolar lavage fluid",
+            "serum",
+            "cerebrospinal fluid",
+            "peritoneal fluid"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "human"
+          ],
+          "models": 3
+        },
+        {
+          "value": [
+            "human",
+            "animal"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "human",
+            "mouse"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 4,
+      "others": [
+        {
+          "value": "high",
+          "models": 2
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "cytokine",
+      "given": "GO_0005125",
+      "check": "review_close",
+      "given_is": "cytokine activity",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "cytokine",
+      "given": "http://purl.obolibrary.org/obo/GO_0005125",
+      "check": "review_close",
+      "given_is": "cytokine activity",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006954",
+      "check": "ok"
+    }
+  }
+}

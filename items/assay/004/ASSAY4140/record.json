@@ -1,0 +1,162 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY4140",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1589",
+    "name": "proteomic approaches",
+    "key_events": 3
+  },
+  "content_hash": "sha256:cf9359c906e5232b64d00cc2e65c319648c20a2603b1b9107c9b9a583ebfa3a6",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "quote": [
+    "Proteomics analysis can offer a comprehensive view of the changes in protein expression, or post-translational modifications associated with lysosome disruption. By identifying alterations in protein profiles, proteomics can provide valuable insights into the molecular mechanisms involved in lysosomal dysfunction."
+  ],
+  "description": "This assay uses proteomics to identify changes in protein expression or post-translational modifications associated with lysosome disruption, providing insights into molecular mechanisms.",
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "proteomics analysis",
+      "models": 2,
+      "others": [
+        {
+          "value": "proteomics",
+          "models": 5
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "protein expression and post-translational modifications",
+      "models": 3,
+      "others": [
+        {
+          "value": "protein expression profiles",
+          "models": 2
+        },
+        {
+          "value": "protein expression levels",
+          "models": 1
+        },
+        {
+          "value": "protein expression profiles and post-translational modifications",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lysosome",
+      "models": 2,
+      "others": [
+        {
+          "value": "protein",
+          "models": 5
+        }
+      ]
+    },
+    "process": {
+      "value": "lysosomal function",
+      "models": 1,
+      "others": [
+        {
+          "value": "protein expression",
+          "models": 3
+        },
+        {
+          "value": "lysosome disruption",
+          "models": 1
+        },
+        {
+          "value": "lysosome organization",
+          "models": 1
+        },
+        {
+          "value": "post-translational protein modification",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 2,
+      "others": [
+        {
+          "value": "abnormal",
+          "models": 4
+        },
+        {
+          "value": "functional change",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 7,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 4,
+      "others": [
+        {
+          "value": "high",
+          "models": 3
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "proteomics",
+      "given": "OBI_0000185",
+      "check": "review_no_match",
+      "given_is": "imaging assay",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "protein modification",
+      "given": "GO_0043412",
+      "check": "review_suggested",
+      "given_is": "macromolecule modification",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0036211",
+      "suggested_is": "protein modification process"
+    },
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0005764",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "lysosomal function",
+      "given": null
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "format": "sciwalk-draft-5",
+  "title": "ASSAY746",
+  "nodes": [
+    {
+      "kind": "thing",
+      "id": "record-v1",
+      "date": "2026-07-01",
+      "label": "ASSAY746 as extracted, release 2026-07-01"
+    },
+    {
+      "kind": "question",
+      "id": "q-record-v1",
+      "date": "2026-07-01",
+      "label": "Is ASSAY746 right as extracted?",
+      "alternatives": [
+        {
+          "id": "record-v1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-1",
+      "date": "2026-07-01",
+      "label": "assay_name: Western blot"
+    },
+    {
+      "kind": "question",
+      "id": "q-assay-name-v1",
+      "date": "2026-07-01",
+      "label": "What is the assay called? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "assay-name-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-1",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: alarmin protein level"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-2",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: release of alarmins"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-3",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: alarmin levels"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-4",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: alarmin protein levels"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-5",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: protein levels of alarmins"
+    },
+    {
+      "kind": "question",
+      "id": "q-measured-endpoint-v1",
+      "date": "2026-07-01",
+      "label": "What does the assay measure? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "measured-endpoint-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-4",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-5",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-1",
+      "date": "2026-07-01",
+      "label": "object: alarmin"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-2",
+      "date": "2026-07-01",
+      "label": "object: alarmin protein"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-3",
+      "date": "2026-07-01",
+      "label": "object: alarmins"
+    },
+    {
+      "kind": "question",
+      "id": "q-object-v1",
+      "date": "2026-07-01",
+      "label": "What is the change about (object)? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "object-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-1",
+      "date": "2026-07-01",
+      "label": "process: inflammatory response"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-2",
+      "date": "2026-07-01",
+      "label": "process: inflammation"
+    },
+    {
+      "kind": "question",
+      "id": "q-process-v1",
+      "date": "2026-07-01",
+      "label": "Which process changes? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "process-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-1",
+      "date": "2026-07-01",
+      "label": "action: increased"
+    },
+    {
+      "kind": "question",
+      "id": "q-action-v1",
+      "date": "2026-07-01",
+      "label": "How does it change? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "action-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-1",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: increase"
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-2",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: change"
+    },
+    {
+      "kind": "question",
+      "id": "q-endpoint-direction-v1",
+      "date": "2026-07-01",
+      "label": "In which direction does the endpoint go? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "endpoint-direction-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "endpoint-direction-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-1",
+      "date": "2026-07-01",
+      "label": "method_type: in_vitro"
+    },
+    {
+      "kind": "question",
+      "id": "q-method-type-v1",
+      "date": "2026-07-01",
+      "label": "What type of method is it? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "method-type-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-2",
+      "date": "2026-07-01",
+      "label": "organ_tissue: lung"
+    },
+    {
+      "kind": "question",
+      "id": "q-organ-tissue-v1",
+      "date": "2026-07-01",
+      "label": "Which organ or tissue? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "organ-tissue-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "cell-types-v1-2",
+      "date": "2026-07-01",
+      "label": "cell_types: lung epithelial cells; immune cells"
+    },
+    {
+      "kind": "question",
+      "id": "q-cell-types-v1",
+      "date": "2026-07-01",
+      "label": "Which cell types? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "cell-types-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-2",
+      "date": "2026-07-01",
+      "label": "species: human; animal"
+    },
+    {
+      "kind": "question",
+      "id": "q-species-v1",
+      "date": "2026-07-01",
+      "label": "Which species? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "species-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-1",
+      "date": "2026-07-01",
+      "label": "throughput: not_specified"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-2",
+      "date": "2026-07-01",
+      "label": "throughput: low"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-3",
+      "date": "2026-07-01",
+      "label": "throughput: medium"
+    },
+    {
+      "kind": "question",
+      "id": "q-throughput-v1",
+      "date": "2026-07-01",
+      "label": "What is the throughput? (ASSAY746)",
+      "alternatives": [
+        {
+          "id": "throughput-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

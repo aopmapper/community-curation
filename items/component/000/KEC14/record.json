@@ -1,0 +1,73 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC14",
+  "kind": "component",
+  "published_as": "bb3b0939-3f60-5219-adac-6814d491de75",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:987b0575c2d9a7a8ebde91ad2aab9bb3830f2d355996d4e1a0e0761b159b9ae3",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "support": 8,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "reactive oxygen species",
+      "models": 8,
+      "others": []
+    },
+    "process": {
+      "value": "reactive oxygen species production",
+      "models": 2,
+      "others": [
+        {
+          "value": "cellular response to oxidative stress",
+          "models": 2
+        },
+        {
+          "value": "cellular respiration",
+          "models": 1
+        },
+        {
+          "value": "oxidation",
+          "models": 1
+        },
+        {
+          "value": "reactive oxygen species metabolic process",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 8,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "reactive oxygen species",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_24433",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "reactive oxygen species production",
+      "given": "http://purl.obolibrary.org/obo/GO_0006977",
+      "check": "not_checked"
+    }
+  }
+}

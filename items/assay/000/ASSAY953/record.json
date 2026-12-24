@@ -1,0 +1,128 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY953",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1857",
+    "name": "Subcellular Fractionation",
+    "key_events": 1
+  },
+  "content_hash": "sha256:1fe44d7425a990d5129952dd201079959854b593461777e518387ea086ba910b",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "We describe a single-step density gradient subcellular fractionation method combined with fluorescent detection analysis that provides a new tool for characterisation of endocytic traffic of polymer therapeutics for an understanding of intracellular trafficking pathways."
+  ],
+  "description": "Characterizes endocytic traffic of polymer therapeutics by single-step density gradient fractionation combined with fluorescent detection analysis.",
+  "support": 3,
+  "models": [
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Subcellular Fractionation",
+      "models": 1,
+      "others": [
+        {
+          "value": "Density Gradient Subcellular Fractionation",
+          "models": 2
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "subcellular localization of polymer therapeutics",
+      "models": 1,
+      "others": [
+        {
+          "value": "endocytic traffic of polymer therapeutics",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "polymer therapeutic",
+      "models": 1,
+      "others": [
+        {
+          "value": "polymer therapeutics",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "endocytic traffic",
+      "models": 1,
+      "others": [
+        {
+          "value": "intracellular trafficking",
+          "models": 2
+        }
+      ]
+    },
+    "action": {
+      "value": "changed",
+      "models": 1,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 1
+        },
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "endocytic pathway",
+      "given": "GO_0006897",
+      "check": "review_no_match",
+      "given_is": "endocytosis",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "polymer therapeutic",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytic traffic",
+      "given": "http://purl.obolibrary.org/obo/GO_0090305",
+      "check": "review_no_match",
+      "given_is": "obsolete nucleic acid phosphodiester bond hydrolysis",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

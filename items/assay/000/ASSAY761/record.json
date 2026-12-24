@@ -1,0 +1,157 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY761",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1176",
+    "name": "lung-on-a-chip",
+    "key_events": 1
+  },
+  "content_hash": "sha256:aaf0c6e8b104ee6a2abd88810084ce6804211f64b93370a293ddb6afc02941bd",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "quote": [
+    "Finally, more complicated microfluidic lung-on-a-chip devices can be used to assess the migration of select immune cells and fibroblasts toward a simulated epithelium following treatment with a pro-fibrotic compound (He et al., 2017)."
+  ],
+  "description": "Microfluidic lung-on-a-chip devices are used to assess the migration of select immune cells and fibroblasts toward a simulated epithelium.",
+  "support": 5,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "lung-on-a-chip",
+      "models": 3,
+      "others": [
+        {
+          "value": "microfluidic lung-on-a-chip",
+          "models": 2
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "migration of immune cells and fibroblasts",
+      "models": 2,
+      "others": [
+        {
+          "value": "migration of select immune cells and fibroblasts",
+          "models": 3
+        }
+      ]
+    },
+    "object": {
+      "value": "immune cell",
+      "models": 3,
+      "others": [
+        {
+          "value": "immune cells",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "cell migration",
+      "models": 4,
+      "others": [
+        {
+          "value": "migration",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 4
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 5,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 3,
+      "others": [
+        {
+          "value": [
+            "lung epithelium"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": [
+        "immune cells",
+        "fibroblasts"
+      ],
+      "models": 4,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/CL_0000094",
+            "http://purl.obolibrary.org/obo/CL_0000127"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": [
+        {
+          "value": "medium",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "immune cell",
+      "given": "CL:0000253",
+      "check": "review_no_match",
+      "given_is": "eurydendroid cell",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "cell migration",
+      "given": "GO:0006956",
+      "check": "corrected",
+      "given_is": "complement activation",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0016477",
+      "suggested_is": "cell migration"
+    }
+  }
+}

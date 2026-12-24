@@ -1,0 +1,258 @@
+{
+  "format": "sciwalk-draft-5",
+  "title": "ASSAY939",
+  "nodes": [
+    {
+      "kind": "thing",
+      "id": "record-v1",
+      "date": "2026-07-01",
+      "label": "ASSAY939 as extracted, release 2026-07-01"
+    },
+    {
+      "kind": "question",
+      "id": "q-record-v1",
+      "date": "2026-07-01",
+      "label": "Is ASSAY939 right as extracted?",
+      "alternatives": [
+        {
+          "id": "record-v1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-1",
+      "date": "2026-07-01",
+      "label": "assay_name: Density gradient subcellular fractionation"
+    },
+    {
+      "kind": "question",
+      "id": "q-assay-name-v1",
+      "date": "2026-07-01",
+      "label": "What is the assay called? (ASSAY939)",
+      "alternatives": [
+        {
+          "id": "assay-name-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-1",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: endocytic traffic/intracellular trafficking"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-2",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: endocytic traffic"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-3",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: endocytic traffic distribution"
+    },
+    {
+      "kind": "question",
+      "id": "q-measured-endpoint-v1",
+      "date": "2026-07-01",
+      "label": "What does the assay measure? (ASSAY939)",
+      "alternatives": [
+        {
+          "id": "measured-endpoint-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-1",
+      "date": "2026-07-01",
+      "label": "object: polymer therapeutics"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-2",
+      "date": "2026-07-01",
+      "label": "object: endocytic vesicle"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-3",
+      "date": "2026-07-01",
+      "label": "object: polymer therapeutic"
+    },
+    {
+      "kind": "question",
+      "id": "q-object-v1",
+      "date": "2026-07-01",
+      "label": "What is the change about (object)? (ASSAY939)",
+      "alternatives": [
+        {
+          "id": "object-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-1",
+      "date": "2026-07-01",
+      "label": "process: intracellular trafficking"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-2",
+      "date": "2026-07-01",
+      "label": "process: endocytic traffic"
+    },
+    {
+      "kind": "question",
+      "id": "q-process-v1",
+      "date": "2026-07-01",
+      "label": "Which process changes? (ASSAY939)",
+      "alternatives": [
+        {
+          "id": "process-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-1",
+      "date": "2026-07-01",
+      "label": "action: occurrence"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-2",
+      "date": "2026-07-01",
+      "label": "action: change"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-3",
+      "date": "2026-07-01",
+      "label": "action: functional change"
+    },
+    {
+      "kind": "question",
+      "id": "q-action-v1",
+      "date": "2026-07-01",
+      "label": "How does it change? (ASSAY939)",
+      "alternatives": [
+        {
+          "id": "action-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-1",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: not_specified"
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-2",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: change"
+    },
+    {
+      "kind": "question",
+      "id": "q-endpoint-direction-v1",
+      "date": "2026-07-01",
+      "label": "In which direction does the endpoint go? (ASSAY939)",
+      "alternatives": [
+        {
+          "id": "endpoint-direction-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "endpoint-direction-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-1",
+      "date": "2026-07-01",
+      "label": "method_type: in_vitro"
+    },
+    {
+      "kind": "question",
+      "id": "q-method-type-v1",
+      "date": "2026-07-01",
+      "label": "What type of method is it? (ASSAY939)",
+      "alternatives": [
+        {
+          "id": "method-type-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-1",
+      "date": "2026-07-01",
+      "label": "throughput: not_specified"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-2",
+      "date": "2026-07-01",
+      "label": "throughput: medium"
+    },
+    {
+      "kind": "question",
+      "id": "q-throughput-v1",
+      "date": "2026-07-01",
+      "label": "What is the throughput? (ASSAY939)",
+      "alternatives": [
+        {
+          "id": "throughput-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

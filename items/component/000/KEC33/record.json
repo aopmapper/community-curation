@@ -1,0 +1,70 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC33",
+  "kind": "component",
+  "published_as": "c9b169dc-0fc5-5241-bf9c-ba2d7e093d8e",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:42291f53a844a4cc3f1aba86f5995fdd595e42be4f2bc3cb2766a716d406af27",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "support": 4,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "tight junction",
+      "models": 3,
+      "others": [
+        {
+          "value": "tight junctions",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "junction assembly",
+      "models": 1,
+      "others": [
+        {
+          "value": "cell-cell adhesion",
+          "models": 1
+        },
+        {
+          "value": "structural integrity",
+          "models": 1
+        },
+        {
+          "value": "tight junction organization",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "tight junction",
+      "given": "http://purl.obolibrary.org/obo/GO_0031252",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "junction assembly",
+      "given": "http://purl.obolibrary.org/obo/GO_0007022",
+      "check": "not_checked"
+    }
+  }
+}

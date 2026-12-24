@@ -1,0 +1,142 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY4133",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH129",
+    "name": "Antibody staining",
+    "key_events": 3
+  },
+  "content_hash": "sha256:9f080c9050aa7ac65ebe5e0ff0d8a2174e0cbe0b293b125d98ecfd7a835b995e",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "quote": [
+    "More specific staining can be achieved by staining with antibodies against lysosomal membrane proteins"
+  ],
+  "description": "Staining with antibodies against lysosomal membrane proteins to achieve specific localization or identification.",
+  "support": 4,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "antibody staining",
+      "models": 2,
+      "others": [
+        {
+          "value": "immunostaining",
+          "models": 2
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "lysosomal membrane protein localization",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosomal membrane permeabilization",
+          "models": 2
+        },
+        {
+          "value": "lysosomal membrane protein expression",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lysosomal membrane",
+      "models": 2,
+      "others": [
+        {
+          "value": "lysosomal membrane protein",
+          "models": 1
+        },
+        {
+          "value": "lysosome",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "protein localization",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosomal membrane permeabilization",
+          "models": 2
+        },
+        {
+          "value": "lysosome organization",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "morphological change",
+      "models": 1,
+      "others": [
+        {
+          "value": "disrupted",
+          "models": 1
+        },
+        {
+          "value": "increased",
+          "models": 1
+        },
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "increase",
+          "models": 2
+        },
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 4,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": [
+        {
+          "value": "medium",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lysosomal membrane",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "protein localization",
+      "given": null
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY4134",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH428",
+    "name": "Confocal Microscopy",
+    "key_events": 8
+  },
+  "content_hash": "sha256:96da5aa0753834c5fe0e67baced056334fd49c665da4210573eb211b2df52bd4",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "quote": [
+    "Confocal microscopy enables high-resolution imaging of cellular structures, including lysosomes.",
+    "By visualizing lysosomal morphology, localization, and dynamics, confocal microscopy can directly demonstrate alterations in lysosomes caused by disruption."
+  ],
+  "description": "High-resolution imaging used to visualize lysosomal morphology, localization, and dynamics.",
+  "support": 5,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "confocal microscopy",
+      "models": 5,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "lysosomal morphology, localization, and dynamics",
+      "models": 4,
+      "others": [
+        {
+          "value": "lysosomal structure and function",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lysosome",
+      "models": 5,
+      "others": []
+    },
+    "process": {
+      "value": "lysosomal morphology",
+      "models": 3,
+      "others": [
+        {
+          "value": "lysosomal structure and function",
+          "models": 1
+        },
+        {
+          "value": "lysosome organization",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "morphological change",
+      "models": 4,
+      "others": [
+        {
+          "value": "disrupted",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 5,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 5,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": [
+        {
+          "value": "medium",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lysosome",
+      "given": "GO_0005748",
+      "check": "corrected",
+      "given_is": "GO_0005748",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0005764",
+      "suggested_is": "lysosome"
+    },
+    "ontology_terms[1]": {
+      "name": "morphology",
+      "given": "UBERON_0000001",
+      "check": "review_suggested",
+      "given_is": "gross anatomical part",
+      "suggested": "http://purl.obolibrary.org/obo/PATO_0000051",
+      "suggested_is": "morphology"
+    },
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0005748",
+      "check": "corrected",
+      "given_is": "GO_0005748",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0005764",
+      "suggested_is": "lysosome"
+    },
+    "kec_triple.biological_process": {
+      "name": "lysosomal morphology",
+      "given": null
+    }
+  }
+}

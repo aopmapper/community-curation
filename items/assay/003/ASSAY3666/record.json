@@ -1,0 +1,123 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3666",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH668",
+    "name": "fecal egestion",
+    "key_events": 1
+  },
+  "content_hash": "sha256:cf7fbea97cbbe6025143aefd83cb227000b57c056c68cbc9c2310e8722ea3639",
+  "ke": {
+    "id": "KE587",
+    "title": "Reduced, feeding 1",
+    "edited": "2016-11-29",
+    "description": ""
+  },
+  "quote": [
+    "Depending upon the organism and situation (lab or field), feeding rates may be determined by … fecal egestion (e.g., Bernot et al., 2005)."
+  ],
+  "description": "Feeding rates are determined by measuring fecal egestion, as described by Bernot et al. (2005).",
+  "support": 4,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "fecal egestion measurement",
+      "models": 1,
+      "others": [
+        {
+          "value": "fecal egestion analysis",
+          "models": 2
+        },
+        {
+          "value": "fecal egestion feeding rate measurement",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "fecal egestion rate",
+      "models": 1,
+      "others": [
+        {
+          "value": "fecal egestion",
+          "models": 3
+        }
+      ]
+    },
+    "object": {
+      "value": "organism",
+      "models": 4,
+      "others": []
+    },
+    "process": {
+      "value": "digestion",
+      "models": 1,
+      "others": [
+        {
+          "value": "feeding",
+          "models": 2
+        },
+        {
+          "value": "ingestion",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 4,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 4,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": [
+        "intestine"
+      ],
+      "models": 1,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "organism",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "digestion",
+      "given": null
+    }
+  }
+}

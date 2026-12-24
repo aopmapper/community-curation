@@ -1,0 +1,213 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY769",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH281",
+    "name": "Calcein AM assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:e1cd87e2fe6640d5c4974fc3db448170597940d0c92bc1f08483283a297b97ab",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "quote": [
+    "The Calcein AM assay depends on the hydrolysis of calcein AM (a non-fluorescent hydrophobic compound that permeates live cells by simple diffusion) by non-specific intracellular esterases resulting in production of calcein, a hydrophilic and strongly fluorescent compound that is readily released into the cell culture media by the damaged cells."
+  ],
+  "description": "Measures calcein release into media following hydrolysis of calcein AM by intracellular esterases in cells with compromised membranes.",
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Calcein AM assay",
+      "models": 6,
+      "others": [
+        {
+          "value": "Calcein AM",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "calcein fluorescence in media",
+      "models": 1,
+      "others": [
+        {
+          "value": "calcein release",
+          "models": 3
+        },
+        {
+          "value": "calcein fluorescence",
+          "models": 2
+        },
+        {
+          "value": "calcein fluorescence in culture medium",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cell membrane",
+      "models": 5,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        },
+        {
+          "value": "plasma membrane",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "membrane integrity",
+      "models": 2,
+      "others": [
+        {
+          "value": "cytotoxicity",
+          "models": 2
+        },
+        {
+          "value": "cell death",
+          "models": 1
+        },
+        {
+          "value": "cell membrane integrity",
+          "models": 1
+        },
+        {
+          "value": "membrane permeability",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 4,
+      "others": [
+        {
+          "value": "abnormal",
+          "models": 1
+        },
+        {
+          "value": "decreased",
+          "models": 1
+        },
+        {
+          "value": "increased",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 7,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 7,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 3
+        }
+      ]
+    },
+    "cell_types": {
+      "value": [
+        "alveolar macrophages",
+        "dendritic cells",
+        "epithelial cells",
+        "neutrophils"
+      ],
+      "models": 4,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/CL_0000232",
+            "http://purl.obolibrary.org/obo/CL_0000234",
+            "http://purl.obolibrary.org/obo/CL_0000066",
+            "http://purl.obolibrary.org/obo/CL_0000127"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": [
+        "human",
+        "experimental animals"
+      ],
+      "models": 1,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "esterase activity",
+      "given": "GO_0016788",
+      "check": "ok"
+    },
+    "ontology_terms[1]": {
+      "name": "calcein",
+      "given": "CHEBI_36986",
+      "check": "corrected",
+      "given_is": "mesaconate(2-)",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_51903",
+      "suggested_is": "calcein"
+    },
+    "kec_triple.biological_object": {
+      "name": "cell membrane",
+      "given": "http://purl.obolibrary.org/obo/GO_0005886",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "membrane integrity",
+      "given": "http://purl.obolibrary.org/obo/GO_0008361",
+      "check": "review_no_match",
+      "given_is": "regulation of cell size",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

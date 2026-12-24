@@ -1,0 +1,175 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY748",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH467",
+    "name": "cytokine bead array",
+    "key_events": 2
+  },
+  "content_hash": "sha256:82788cfa4c255e1fb937f9a6e78a6d0bf338ca5611ea2f5140ea43b0188ae303",
+  "ke": {
+    "id": "KE1496",
+    "title": "Increased, secretion of proinflammatory mediators",
+    "edited": "2026-06-22",
+    "description": "Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species. Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors."
+  },
+  "quote": [
+    "cytokine bead arrays or cytokine PCR arrays can also be used to detect a whole panel of inflammatory mediators in a multiplex method"
+  ],
+  "description": "Multiplex methods used to detect a whole panel of inflammatory mediators simultaneously from small sample amounts.",
+  "support": 4,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "cytokine bead arrays / cytokine PCR arrays",
+      "models": 1,
+      "others": [
+        {
+          "value": "Cytokine Bead Array",
+          "models": 1
+        },
+        {
+          "value": "cytokine bead array / cytokine PCR array",
+          "models": 1
+        },
+        {
+          "value": "Cytokine bead arrays",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "panel of inflammatory mediators",
+      "models": 3,
+      "others": [
+        {
+          "value": "abundance of multiple pro-inflammatory mediators",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "inflammatory mediator",
+      "models": 3,
+      "others": [
+        {
+          "value": "inflammatory mediators",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 4,
+      "others": []
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 1,
+      "others": [
+        {
+          "value": "increased",
+          "models": 3
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": [
+        {
+          "value": "increase",
+          "models": 2
+        }
+      ]
+    },
+    "method_type": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "in_vitro",
+          "models": 2
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung epithelial cells",
+            "macrophages",
+            "fibroblasts"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "mouse",
+            "rat",
+            "human"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "high",
+      "models": 3,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "cytokine",
+      "given": "CL_0000000",
+      "check": "review_ambiguous",
+      "given_is": "cell",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "inflammatory mediator",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "http://go.uniprot.org/go/0006954",
+      "check": "not_checked"
+    }
+  }
+}

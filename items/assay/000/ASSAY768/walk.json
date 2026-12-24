@@ -1,0 +1,264 @@
+{
+  "format": "sciwalk-draft-5",
+  "title": "ASSAY768",
+  "nodes": [
+    {
+      "kind": "thing",
+      "id": "record-v1",
+      "date": "2026-07-01",
+      "label": "ASSAY768 as extracted, release 2026-07-01"
+    },
+    {
+      "kind": "question",
+      "id": "q-record-v1",
+      "date": "2026-07-01",
+      "label": "Is ASSAY768 right as extracted?",
+      "alternatives": [
+        {
+          "id": "record-v1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-1",
+      "date": "2026-07-01",
+      "label": "assay_name: BALF urea content"
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-2",
+      "date": "2026-07-01",
+      "label": "assay_name: total urea BALF assay"
+    },
+    {
+      "kind": "question",
+      "id": "q-assay-name-v1",
+      "date": "2026-07-01",
+      "label": "What is the assay called? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "assay-name-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "assay-name-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-1",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: total urea content in BALF"
+    },
+    {
+      "kind": "question",
+      "id": "q-measured-endpoint-v1",
+      "date": "2026-07-01",
+      "label": "What does the assay measure? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "measured-endpoint-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-1",
+      "date": "2026-07-01",
+      "label": "object: alveolar capillary membrane"
+    },
+    {
+      "kind": "question",
+      "id": "q-object-v1",
+      "date": "2026-07-01",
+      "label": "What is the change about (object)? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "object-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-1",
+      "date": "2026-07-01",
+      "label": "process: barrier integrity"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-2",
+      "date": "2026-07-01",
+      "label": "process: membrane integrity"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-3",
+      "date": "2026-07-01",
+      "label": "process: vascular permeability"
+    },
+    {
+      "kind": "question",
+      "id": "q-process-v1",
+      "date": "2026-07-01",
+      "label": "Which process changes? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "process-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-1",
+      "date": "2026-07-01",
+      "label": "action: disrupted"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-2",
+      "date": "2026-07-01",
+      "label": "action: decreased"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-3",
+      "date": "2026-07-01",
+      "label": "action: increased"
+    },
+    {
+      "kind": "question",
+      "id": "q-action-v1",
+      "date": "2026-07-01",
+      "label": "How does it change? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "action-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-1",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: increase"
+    },
+    {
+      "kind": "question",
+      "id": "q-endpoint-direction-v1",
+      "date": "2026-07-01",
+      "label": "In which direction does the endpoint go? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "endpoint-direction-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-1",
+      "date": "2026-07-01",
+      "label": "method_type: in_vivo"
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-2",
+      "date": "2026-07-01",
+      "label": "method_type: in_vitro"
+    },
+    {
+      "kind": "question",
+      "id": "q-method-type-v1",
+      "date": "2026-07-01",
+      "label": "What type of method is it? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "method-type-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "method-type-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-1",
+      "date": "2026-07-01",
+      "label": "organ_tissue: lung"
+    },
+    {
+      "kind": "question",
+      "id": "q-organ-tissue-v1",
+      "date": "2026-07-01",
+      "label": "Which organ or tissue? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "organ-tissue-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-1",
+      "date": "2026-07-01",
+      "label": "species: experimental animals; human"
+    },
+    {
+      "kind": "question",
+      "id": "q-species-v1",
+      "date": "2026-07-01",
+      "label": "Which species? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "species-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-1",
+      "date": "2026-07-01",
+      "label": "throughput: low"
+    },
+    {
+      "kind": "question",
+      "id": "q-throughput-v1",
+      "date": "2026-07-01",
+      "label": "What is the throughput? (ASSAY768)",
+      "alternatives": [
+        {
+          "id": "throughput-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

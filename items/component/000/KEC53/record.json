@@ -1,0 +1,55 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC53",
+  "kind": "component",
+  "published_as": "4965ffad-e861-50c1-9072-2ff5c42f5306",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:7e974ff20ad5a463bc86c132685e40955a0c3864ed9791914d5ea1977a6d65c2",
+  "ke": {
+    "id": "KE1668",
+    "title": "Frustrated phagocytosis",
+    "edited": "2022-09-16",
+    "description": "Phagocytosis is the first line of defence of the organism against foreign matter and therefore is essential for the maintenance of the homeostasis [1]. This process, mainly performed by macrophages, is dividing in two steps, first after recognition and internalization of the foreign matter, the phagosome is formed, and second, this structure is mature in a degradative compartment [1]. In the lung tissue, macrophages located in the alveolar space are involved in the clearance of foreign matter inhaled."
+  },
+  "support": 2,
+  "models": [
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "macrophage",
+      "models": 2,
+      "others": [
+        {
+          "value": "high aspect ratio nanoparticle",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "frustrated",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "macrophage",
+      "given": "http://purl.obolibrary.org/obo/CL_0000235",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006905",
+      "check": "not_checked"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY950",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1502",
+    "name": "Pharmacologic inhibition",
+    "key_events": 1
+  },
+  "content_hash": "sha256:796630d58a539ab3e0f14f1a1fdd3694f07cd95ac5af9601677d2508dbb9f404",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Exclusion of specific endocytosis mechanisms is a distinct and powerful technique to elucidate endocytosis.",
+    "This can be achieved, for example, using various pharmacologic inhibitors of endocytosis that include chemical or biological agents or cell mutants (Sahay et al., 2010)."
+  ],
+  "description": "Exclusion of specific endocytosis mechanisms is achieved using pharmacologic inhibitors of endocytosis.",
+  "support": 2,
+  "models": [
+    "google--gemma-3-27b-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Pharmacologic inhibition",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "endocytosis rate",
+      "models": 1,
+      "others": [
+        {
+          "value": "endocytosis rate/mechanism",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "endocytosis",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "arrested",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "endocytosis",
+      "given": "GO_0006629",
+      "check": "corrected",
+      "given_is": "lipid metabolic process",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006897",
+      "suggested_is": "endocytosis"
+    },
+    "ontology_terms[1]": {
+      "name": "inhibitor",
+      "given": "CHEBI_59858",
+      "check": "corrected",
+      "given_is": "benzyl bromide",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_35222",
+      "suggested_is": "inhibitor"
+    },
+    "kec_triple.biological_object": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006629",
+      "check": "corrected",
+      "given_is": "lipid metabolic process",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006897",
+      "suggested_is": "endocytosis"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006629",
+      "check": "corrected",
+      "given_is": "lipid metabolic process",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006897",
+      "suggested_is": "endocytosis"
+    }
+  }
+}

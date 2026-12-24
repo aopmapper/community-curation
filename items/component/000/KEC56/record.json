@@ -1,0 +1,76 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC56",
+  "kind": "component",
+  "published_as": "af696a31-8ae5-537d-b158-9ec85bda9a36",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:5677a5d7b229521737904e9908d65c3a8aa7c0abb4a683f8103234ffa0f46761",
+  "ke": {
+    "id": "KE1669",
+    "title": "Increased, DNA damage and mutation",
+    "edited": "2019-08-13",
+    "description": "DNA damages are alteration of the DNA backbone including abasic site, single or double strand breaks or inter-strand crosslinks. These damages could be recognized and repaired by specialized enzymes. However, if damages persist, mutation in the DNA sequences can occur. Unlike DNA damages, DNA mutations when both strands are modified cannot be repaired and are heritable. Mutations affect the genotype and could affect phenotype. Different mechanisms are implicated in DNA damage such as oxidative burst, DNA repair dysfunction or centrosome amplification and chromosome instability [1]."
+  },
+  "support": 10,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "DNA",
+      "models": 9,
+      "others": [
+        {
+          "value": "deoxyribonucleic acid",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "DNA damage",
+      "models": 8,
+      "others": [
+        {
+          "value": "mutation",
+          "models": 3
+        },
+        {
+          "value": "DNA mutation",
+          "models": 1
+        },
+        {
+          "value": "DNA repair",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 10,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "DNA",
+      "given": "http://purl.obolibrary.org/obo/CHEBI:24430",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "DNA damage",
+      "given": "http://purl.obolibrary.org/obo/GO_0045234",
+      "check": "not_checked"
+    }
+  }
+}

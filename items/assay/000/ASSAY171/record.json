@@ -1,0 +1,136 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY171",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH101",
+    "name": "Amperometry",
+    "key_events": 1
+  },
+  "content_hash": "sha256:8122c95cd3cbecbf6cfcbd6acfd26c26e970800e47380e7db91af37321a24eee",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "The levels of ROS can be quantified using multiple-step amperometry using a stainless steel counter electrode and non-leak Ag|AgCl reference node [Flaherty et al., 2017]."
+  ],
+  "description": "Quantifies ROS levels using multiple-step amperometry with a stainless steel counter electrode and Ag|AgCl reference node.",
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Amperometry",
+      "models": 3,
+      "others": [
+        {
+          "value": "multiple-step amperometry",
+          "models": 1
+        },
+        {
+          "value": "Multiple-step amperometry for ROS",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "ROS levels",
+      "models": 3,
+      "others": [
+        {
+          "value": "ROS concentration",
+          "models": 1
+        },
+        {
+          "value": "ROS levels via amperometry",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "reactive oxygen species",
+      "models": 5,
+      "others": []
+    },
+    "process": {
+      "value": "oxidative stress",
+      "models": 3,
+      "others": [
+        {
+          "value": "oxidation",
+          "models": 1
+        },
+        {
+          "value": "ROS generation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 5,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "reactive oxygen species",
+      "given": "CHEBI_26523",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "reactive oxygen species",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_26523",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidative stress",
+      "given": "http://purl.obolibrary.org/obo/GO_0006979",
+      "check": "review_close",
+      "given_is": "response to oxidative stress",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

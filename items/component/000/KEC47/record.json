@@ -1,0 +1,49 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC47",
+  "kind": "component",
+  "published_as": "b9fc8140-b83c-5ca3-9603-262d757c1d3f",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:1e5fbf25ce12ef917e3c09dfd149f3cbe00bfad4ae3f9d6e23d79044ffaffbcf",
+  "ke": {
+    "id": "KE1595",
+    "title": "Oxidation/denatuation of membrane proteins",
+    "edited": "2019-07-04",
+    "description": "Reactive oxygen species yielded from photoactivated chemicals can cause cross-linking of proteins and oxidation of sulfydryl groups resulting in disulfide cross-links (Dalle Carbonare and Pathak, 1992)."
+  },
+  "support": 3,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "protein",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "protein cross-linking",
+      "models": 3,
+      "others": []
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "protein",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "protein cross-linking",
+      "given": null
+    }
+  }
+}

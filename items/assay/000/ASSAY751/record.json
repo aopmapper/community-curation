@@ -1,0 +1,183 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY751",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH573",
+    "name": "ELISA",
+    "key_events": 103
+  },
+  "content_hash": "sha256:e04d19024e1cf3a6216003c86dd485c3074327d6fdd72d009b8d8b50e7b588af",
+  "ke": {
+    "id": "KE1496",
+    "title": "Increased, secretion of proinflammatory mediators",
+    "edited": "2026-06-22",
+    "description": "Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species. Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors."
+  },
+  "quote": [
+    "Enzyme-linked immunosorbent assays (ELISA) - permit quantitative measurement of antigens in biological samples.",
+    "Both ELISA and qRT-PCR assays are used in vivo and are readily applicable to in vitro cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays."
+  ],
+  "description": "Quantitatively measures antigens in biological samples by detecting specific antigens using antibodies. Can be used to measure pro-inflammatory cytokines in cell culture supernatants or whole cell homogenates.",
+  "support": 4,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "ELISA",
+      "models": 4,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "protein abundance of pro-inflammatory cytokines",
+      "models": 1,
+      "others": [
+        {
+          "value": "cytokine protein levels",
+          "models": 1
+        },
+        {
+          "value": "pro-inflammatory antigen concentration",
+          "models": 1
+        },
+        {
+          "value": "pro-inflammatory cytokine protein abundance",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "protein",
+      "models": 1,
+      "others": [
+        {
+          "value": "pro-inflammatory cytokine",
+          "models": 2
+        },
+        {
+          "value": "cytokine protein",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "cytokine production",
+      "models": 1,
+      "others": [
+        {
+          "value": "cytokine secretion",
+          "models": 1
+        },
+        {
+          "value": "immune response",
+          "models": 1
+        },
+        {
+          "value": "protein biosynthesis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 2,
+      "others": []
+    },
+    "cell_types": {
+      "value": [
+        "lung epithelial cells",
+        "macrophages",
+        "fibroblasts"
+      ],
+      "models": 2,
+      "others": []
+    },
+    "species": {
+      "value": [
+        "mouse",
+        "rat",
+        "human"
+      ],
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "protein",
+      "given": "SO_0000414",
+      "check": "review_ambiguous",
+      "given_is": "invalidated_by_genomic_contamination",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "cytokine",
+      "given": "GO_0001890",
+      "check": "review_ambiguous",
+      "given_is": "placenta development",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[2]": {
+      "name": "antigen detection",
+      "given": "OBI_0000679",
+      "check": "review_no_match",
+      "given_is": "average value",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "protein",
+      "given": "http://purl.obolibrary.org/obo/SO_0000414",
+      "check": "review_ambiguous",
+      "given_is": "invalidated_by_genomic_contamination",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "cytokine production",
+      "given": "http://purl.obolibrary.org/obo/GO_0001816",
+      "check": "ok"
+    }
+  }
+}

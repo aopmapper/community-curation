@@ -1,0 +1,211 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY738",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH995",
+    "name": "Immunohistochemistry",
+    "key_events": 55
+  },
+  "content_hash": "sha256:0546fb09b5e19bd4edeade07524690ca6077d2a9d2e06d430495438c256690ab",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "In vitro, interaction of NMs with the cellular membrane is investigated by assessing their uptake by lysosomes (Chen et al., 2013; Nel et al., 2009; Varela et al., 2012). Immunohistochemistry methods targeting lysosome specific proteins are regularly employed for this purpose.",
+    "A combination of Cytoviva hyperspectral microscope and immunolocalisation (Decan et al., 2016) or confocal microscopy to visualise co-localisation of fluorescence labelled nanoparticles with lysosomal markers have been used."
+  ],
+  "description": "Immunohistochemistry methods targeting lysosome specific proteins are used to assess nanoparticle uptake by lysosomes, often with co-localisation experiments using a LAMP1 antibody.",
+  "support": 8,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "immunohistochemistry",
+      "models": 7,
+      "others": [
+        {
+          "value": "Immunohistochemistry / Lysosomal co-localisation",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "lysosome co-localisation",
+      "models": 1,
+      "others": [
+        {
+          "value": "particle co-localisation with lysosomes",
+          "models": 2
+        },
+        {
+          "value": "cellular uptake and co-localisation of nanoparticles with lysosomes",
+          "models": 1
+        },
+        {
+          "value": "co-localisation of particles with lysosomal markers",
+          "models": 1
+        },
+        {
+          "value": "lysosomal co-localisation of particles",
+          "models": 1
+        },
+        {
+          "value": "lysosome co-localisation with nanoparticles",
+          "models": 1
+        },
+        {
+          "value": "particle-lysosome co-localization",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lysosome",
+      "models": 7,
+      "others": [
+        {
+          "value": "nanoparticle",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "cellular uptake",
+      "models": 3,
+      "others": [
+        {
+          "value": "endocytosis",
+          "models": 3
+        },
+        {
+          "value": "phagocytosis",
+          "models": 2
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 2
+        },
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "disrupted",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": [
+        {
+          "value": "change",
+          "models": 4
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 8,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung epithelial cells",
+            "immune cells"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "human",
+            "animal"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "human",
+            "mouse"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 7,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "immunohistochemistry",
+      "given": "OBI_0000068",
+      "check": "corrected",
+      "given_is": "reporting party role",
+      "suggested": "http://purl.obolibrary.org/obo/OBI_0001986",
+      "suggested_is": "immunohistochemistry"
+    },
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "GO:0005777",
+      "check": "corrected",
+      "given_is": "peroxisome",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0005764",
+      "suggested_is": "lysosome"
+    },
+    "kec_triple.biological_process": {
+      "name": "cellular uptake",
+      "given": "GO:0016372",
+      "check": "review_no_match",
+      "given_is": null,
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

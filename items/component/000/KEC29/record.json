@@ -1,0 +1,55 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC29",
+  "kind": "component",
+  "published_as": "491c8d15-22b0-5d60-8526-014cf79f18c5",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:723d19222a8f50d4c9e5b9ed085bf12aec86a0dc73417ed57bf8a873987924b9",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "support": 2,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "pro-inflammatory mediator",
+      "models": 1,
+      "others": [
+        {
+          "value": "monocytes",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "immune response",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "pro-inflammatory mediator",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_37405",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "immune response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006955",
+      "check": "not_checked"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3667",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH668",
+    "name": "fecal egestion",
+    "key_events": 1
+  },
+  "content_hash": "sha256:534b9730f569102346c5aeb335182f48f71ba0714fb3562800e7ba6c04afa920",
+  "ke": {
+    "id": "KE587",
+    "title": "Reduced, feeding 1",
+    "edited": "2016-11-29",
+    "description": ""
+  },
+  "quote": [
+    "Depending upon the organism and situation (lab or field), feeding rates may be determined by [...] fecal egestion (e.g., Bernot et al., 2005)"
+  ],
+  "description": "Feeding rates are determined by measuring the amount of fecal matter egested by the organism.",
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "fecal egestion",
+      "models": 4,
+      "others": [
+        {
+          "value": "fecal egestion measurement",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "feeding rate",
+      "models": 3,
+      "others": [
+        {
+          "value": "feeding rates",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "organism",
+      "models": 3,
+      "others": [
+        {
+          "value": "animal",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "feeding behavior",
+      "models": 2,
+      "others": [
+        {
+          "value": "feeding",
+          "models": 3
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 3,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 3,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "not_specified",
+      "models": 3,
+      "others": [
+        {
+          "value": "in_vivo",
+          "models": 2
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 5,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "organism",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "feeding behavior",
+      "given": "http://purl.obolibrary.org/obo/GO_0007631",
+      "check": "ok"
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3748",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1201",
+    "name": "Masson Trichrome staining",
+    "key_events": 3
+  },
+  "content_hash": "sha256:f1998083484395a305ec6faaded1c02be59eeae8d0e90de04fe3aad3de38f7b9",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "quote": [
+    "Histological staining with stains such as Masson Trichrome, Picro-sirius red are used to identify the tissue/cellular distribution of collagen, which can be quantified using morphometric analysis both in vivo and in vitro"
+  ],
+  "description": "Histological staining to identify tissue/cellular distribution of collagen, quantified using morphometric analysis.",
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Masson Trichrome staining",
+      "models": 2,
+      "others": [
+        {
+          "value": "Histological staining (Masson Trichrome / Picro-sirius red) with morphometric analysis",
+          "models": 1
+        },
+        {
+          "value": "Masson Trichroma staining",
+          "models": 1
+        },
+        {
+          "value": "Masson Trichrome / Picro-sirius red staining",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "collagen distribution and quantity",
+      "models": 1,
+      "others": [
+        {
+          "value": "collagen deposition (area fraction or intensity)",
+          "models": 1
+        },
+        {
+          "value": "collagen distribution",
+          "models": 1
+        },
+        {
+          "value": "collagen distribution and amount",
+          "models": 1
+        },
+        {
+          "value": "collagen distribution in tissue/cells",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "collagen",
+      "models": 4,
+      "others": [
+        {
+          "value": "collagen type I",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "extracellular matrix organization",
+      "models": 1,
+      "others": [
+        {
+          "value": "collagen biosynthetic process",
+          "models": 2
+        },
+        {
+          "value": "collagen biosynthesis",
+          "models": 1
+        },
+        {
+          "value": "collagen metabolic process",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": [
+        {
+          "value": "morphological change",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 3,
+      "others": [
+        {
+          "value": "in_vitro",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "tissue"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        },
+        {
+          "value": "low",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "Masson Trichrome stain",
+      "given": "OBI_0000385",
+      "check": "review_no_match",
+      "given_is": "ionization function",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "collagen",
+      "given": "GO_0005581",
+      "check": "review_close",
+      "given_is": "collagen trimer",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_3815",
+      "suggested_is": "Collagen"
+    },
+    "kec_triple.biological_object": {
+      "name": "collagen",
+      "given": "http://purl.obolibrary.org/obo/GO_0005581",
+      "check": "review_close",
+      "given_is": "collagen trimer",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_3815",
+      "suggested_is": "Collagen"
+    },
+    "kec_triple.biological_process": {
+      "name": "extracellular matrix organization",
+      "given": "http://purl.obolibrary.org/obo/GO_0030198",
+      "check": "ok"
+    }
+  }
+}

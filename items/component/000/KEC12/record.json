@@ -1,0 +1,72 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC12",
+  "kind": "component",
+  "published_as": "6208e651-a4a4-5737-b96a-125782c69505",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:eabe0184ef194346bc9941a322a91a4590262348b9ec105a100710b7c57efb3d",
+  "ke": {
+    "id": "KE1016",
+    "title": "Inhibition, Feeding",
+    "edited": "2025-01-14",
+    "description": "Inhibition of feeding is caused by appetite suppression from brain signals, a reduced ability to capture prey, increased lethargy, and reduction in locomotion activity (McDonald 2017)."
+  },
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "locomotion activity",
+      "models": 4,
+      "others": [
+        {
+          "value": "locomotion",
+          "models": 2
+        },
+        {
+          "value": "multicellular organism",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "locomotor behavior",
+      "models": 1,
+      "others": [
+        {
+          "value": "locomotion",
+          "models": 5
+        },
+        {
+          "value": "locomotion behavior",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 7,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "locomotion activity",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "locomotor behavior",
+      "given": "http://purl.obolibrary.org/obo/GO_0007626",
+      "check": "not_checked"
+    }
+  }
+}

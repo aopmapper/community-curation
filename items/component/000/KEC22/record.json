@@ -1,0 +1,50 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC22",
+  "kind": "component",
+  "published_as": "1ce300f3-a812-5157-b0e1-191c80209676",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:01fb37f34de392d40afc6f22338ce8188ab5419c3b8797255b8c3a16d71356ef",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "support": 2,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "ibm-granite--granite-4.0-h-small-FP8"
+  ],
+  "fields": {
+    "object": {
+      "value": "alveolar macrophage",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "alveolar macrophage",
+      "given": "http://purl.obolibrary.org/obo/CL_0000235",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006909",
+      "check": "not_checked"
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "format": "sciwalk-draft-5",
+  "title": "ASSAY776",
+  "nodes": [
+    {
+      "kind": "thing",
+      "id": "record-v1",
+      "date": "2026-07-01",
+      "label": "ASSAY776 as extracted, release 2026-07-01"
+    },
+    {
+      "kind": "question",
+      "id": "q-record-v1",
+      "date": "2026-07-01",
+      "label": "Is ASSAY776 right as extracted?",
+      "alternatives": [
+        {
+          "id": "record-v1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-1",
+      "date": "2026-07-01",
+      "label": "assay_name: Trypan blue exclusion assay"
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-2",
+      "date": "2026-07-01",
+      "label": "assay_name: trypan blue exclusion"
+    },
+    {
+      "kind": "question",
+      "id": "q-assay-name-v1",
+      "date": "2026-07-01",
+      "label": "What is the assay called? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "assay-name-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "assay-name-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-1",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: cell viability"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-2",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: cellular viability or cytotoxicity"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-3",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: number of viable (unstained) cells"
+    },
+    {
+      "kind": "question",
+      "id": "q-measured-endpoint-v1",
+      "date": "2026-07-01",
+      "label": "What does the assay measure? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "measured-endpoint-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-1",
+      "date": "2026-07-01",
+      "label": "object: cell membrane"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-2",
+      "date": "2026-07-01",
+      "label": "object: plasma membrane"
+    },
+    {
+      "kind": "question",
+      "id": "q-object-v1",
+      "date": "2026-07-01",
+      "label": "What is the change about (object)? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "object-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-1",
+      "date": "2026-07-01",
+      "label": "process: cell death"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-2",
+      "date": "2026-07-01",
+      "label": "process: cytotoxicity"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-3",
+      "date": "2026-07-01",
+      "label": "process: membrane integrity"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-4",
+      "date": "2026-07-01",
+      "label": "process: cell viability"
+    },
+    {
+      "kind": "question",
+      "id": "q-process-v1",
+      "date": "2026-07-01",
+      "label": "Which process changes? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "process-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-4",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-1",
+      "date": "2026-07-01",
+      "label": "action: disrupted"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-2",
+      "date": "2026-07-01",
+      "label": "action: decreased"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-3",
+      "date": "2026-07-01",
+      "label": "action: morphological change"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-4",
+      "date": "2026-07-01",
+      "label": "action: pathological"
+    },
+    {
+      "kind": "question",
+      "id": "q-action-v1",
+      "date": "2026-07-01",
+      "label": "How does it change? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "action-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-4",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-1",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: decrease"
+    },
+    {
+      "kind": "question",
+      "id": "q-endpoint-direction-v1",
+      "date": "2026-07-01",
+      "label": "In which direction does the endpoint go? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "endpoint-direction-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-1",
+      "date": "2026-07-01",
+      "label": "method_type: in_vitro"
+    },
+    {
+      "kind": "question",
+      "id": "q-method-type-v1",
+      "date": "2026-07-01",
+      "label": "What type of method is it? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "method-type-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-1",
+      "date": "2026-07-01",
+      "label": "organ_tissue: lung"
+    },
+    {
+      "kind": "question",
+      "id": "q-organ-tissue-v1",
+      "date": "2026-07-01",
+      "label": "Which organ or tissue? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "organ-tissue-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "cell-types-v1-1",
+      "date": "2026-07-01",
+      "label": "cell_types: alveolar macrophages; dendritic cells; epithelial cells; neutrophils"
+    },
+    {
+      "kind": "thing",
+      "id": "cell-types-v1-2",
+      "date": "2026-07-01",
+      "label": "cell_types: http://purl.obolibrary.org/obo/CL_0000232; http://purl.obolibrary.org/obo/CL_0000234; http://purl.obolibrary.org/obo/CL_0000066; http://purl.obolibrary.org/obo/CL_0000127"
+    },
+    {
+      "kind": "question",
+      "id": "q-cell-types-v1",
+      "date": "2026-07-01",
+      "label": "Which cell types? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "cell-types-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "cell-types-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-2",
+      "date": "2026-07-01",
+      "label": "species: human; experimental animals"
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-3",
+      "date": "2026-07-01",
+      "label": "species: not_specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-species-v1",
+      "date": "2026-07-01",
+      "label": "Which species? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "species-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "species-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-1",
+      "date": "2026-07-01",
+      "label": "throughput: medium"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-2",
+      "date": "2026-07-01",
+      "label": "throughput: low"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-3",
+      "date": "2026-07-01",
+      "label": "throughput: not_specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-throughput-v1",
+      "date": "2026-07-01",
+      "label": "What is the throughput? (ASSAY776)",
+      "alternatives": [
+        {
+          "id": "throughput-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

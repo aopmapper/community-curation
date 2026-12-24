@@ -1,0 +1,158 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY745",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1927",
+    "name": "Time-lapse microscopy",
+    "key_events": 6
+  },
+  "content_hash": "sha256:94400a127dfb7ea38728c02e854b2027ec023afdf8e287f160ca3d87e0cc8634",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "Frustrated phagocytosis is assessed using microscopic techniques such as time-lapse microscopy, backscatter electron microscopy and others (Donaldson et al., 2010; Murphy et al., 2012; Padmore et al., 2017; Pascolo et al., 2013; Schinwald et al., 2012)."
+  ],
+  "description": "Captures dynamic imaging over time to assess frustrated phagocytosis, indicating incomplete particle engulfment by phagocytic cells.",
+  "support": 3,
+  "models": [
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Time-lapse microscopy",
+      "models": 2,
+      "others": [
+        {
+          "value": "Microscopy",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "frustrated phagocytosis occurrence",
+      "models": 1,
+      "others": [
+        {
+          "value": "frustrated phagocytosis",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "phagosome",
+      "models": 2,
+      "others": [
+        {
+          "value": "phagocyte",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 3,
+      "others": []
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 1,
+      "others": [
+        {
+          "value": "abnormal",
+          "models": 1
+        },
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung epithelial cells",
+            "immune cells"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "human",
+            "animal"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "low",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "phagosome",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": null
+    }
+  }
+}

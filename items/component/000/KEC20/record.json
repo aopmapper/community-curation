@@ -1,0 +1,60 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC20",
+  "kind": "component",
+  "published_as": "8c9382fd-ae8f-585f-9c63-1df5b0760875",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:db69cf4988d88a3a153b249a05f589610939e65761efe66def03382cff185821",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "support": 2,
+  "models": [
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "cell membrane",
+      "models": 1,
+      "others": [
+        {
+          "value": "pattern recognition receptor",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "interaction with pattern recognition receptors",
+      "models": 1,
+      "others": [
+        {
+          "value": "pattern recognition receptor signaling pathway",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "cell membrane",
+      "given": "http://purl.obolibrary.org/obo/GO_0005886",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "interaction with pattern recognition receptors",
+      "given": "http://purl.obolibrary.org/obo/GO_0002224",
+      "check": "not_checked"
+    }
+  }
+}

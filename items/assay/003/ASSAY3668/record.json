@@ -1,0 +1,113 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3668",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1846",
+    "name": "stomach contents analysis",
+    "key_events": 1
+  },
+  "content_hash": "sha256:7e0895e2e14cd1125afc1c217c04471ddf34bace5af91640deafbf0494f9a001",
+  "ke": {
+    "id": "KE587",
+    "title": "Reduced, feeding 1",
+    "edited": "2016-11-29",
+    "description": ""
+  },
+  "quote": [
+    "Depending upon the organism and situation (lab or field), feeding rates may be determined by … stomach contents (review by Cortes 1997)."
+  ],
+  "description": "Feeding rates are determined by analyzing stomach contents, as reviewed by Cortes (1997).",
+  "support": 3,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "stomach content analysis",
+      "models": 2,
+      "others": [
+        {
+          "value": "stomach contents analysis",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "stomach content quantity",
+      "models": 1,
+      "others": [
+        {
+          "value": "stomach contents",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "stomach",
+      "models": 2,
+      "others": [
+        {
+          "value": "organism",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "digestion",
+      "models": 1,
+      "others": [
+        {
+          "value": "feeding",
+          "models": 2
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "stomach"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "stomach",
+      "given": "UBERON:0002228",
+      "check": "corrected",
+      "given_is": "rib",
+      "suggested": "http://purl.obolibrary.org/obo/UBERON_0000945",
+      "suggested_is": "stomach"
+    },
+    "kec_triple.biological_process": {
+      "name": "digestion",
+      "given": null
+    }
+  }
+}

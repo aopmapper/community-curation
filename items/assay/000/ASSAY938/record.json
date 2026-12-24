@@ -1,0 +1,111 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY938",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH492",
+    "name": "Density gradient subcellular fractionation",
+    "key_events": 1
+  },
+  "content_hash": "sha256:4198bb59bb36c98a71ce970abdcb00f1977cef3c82589457fe22427c990967f4",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "We describe a single-step density gradient subcellular fractionation method combined with fluorescent detection analysis that provides a new tool for characterisation of endocytic traffic of polymer therapeutics for an understanding of intracellular trafficking pathways (Manunta et al., 2007)."
+  ],
+  "description": "Separates subcellular fractions using a density gradient and analyzes fluorescently labeled components to characterize endocytic traffic.",
+  "support": 2,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Density gradient subcellular fractionation",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "distribution of fluorescently labeled components in subcellular fractions",
+      "models": 1,
+      "others": [
+        {
+          "value": "subcellular distribution",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "endocytic vesicle",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "change",
+      "models": 1,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 1,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "subcellular fractionation",
+      "given": "OBI_0000268",
+      "check": "review_no_match",
+      "given_is": "organism feature identification objective",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "endocytosis",
+      "given": "GO_0006897",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "endocytic vesicle",
+      "given": "http://purl.obolibrary.org/obo/GO_0030139",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006897",
+      "check": "ok"
+    }
+  }
+}

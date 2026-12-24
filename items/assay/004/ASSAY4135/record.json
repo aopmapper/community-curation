@@ -1,0 +1,90 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY4135",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH693",
+    "name": "Flow cytometry",
+    "key_events": 33
+  },
+  "content_hash": "sha256:4a967bff6fcfe7de31cc07d21c4d6e2e82123e13021cf954b55f8daf0752520e",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "quote": [
+    "This is followed by flow cytometry (Zhao et al., 2001), static cytofluometry or flow cytofluometry (Antunes et al., 2001)."
+  ],
+  "description": "Flow cytometry is used to quantify changes observed after acridine orange staining, providing a quantitative assessment of lysosomal content and acidity.",
+  "support": 3,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "flow cytometry",
+      "models": 3,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "fluorescence intensity",
+      "models": 3,
+      "others": []
+    },
+    "object": {
+      "value": "lysosome",
+      "models": 1,
+      "others": []
+    },
+    "process": {
+      "value": "pH regulation",
+      "models": 1,
+      "others": []
+    },
+    "action": {
+      "value": "abnormal",
+      "models": 1,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "high",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "CL:0000272",
+      "check": "review_suggested",
+      "given_is": "obsolete cambial initial",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0005764",
+      "suggested_is": "lysosome"
+    },
+    "kec_triple.biological_process": {
+      "name": "pH regulation",
+      "given": "GO:0000305",
+      "check": "review_no_match",
+      "given_is": "response to oxygen radical",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

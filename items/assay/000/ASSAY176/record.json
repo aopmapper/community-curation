@@ -1,0 +1,159 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY176",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH828",
+    "name": "H2-DCF-DA fluorescent dye assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:0e60a383262e70256af38a5a1119c87afa46ed5268420b316efa32ab0c40d9f5",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "Yuan, Yan, et al., (2013) described ROS monitoring by using H2-DCF-DA, a redox-sensitive fluorescent dye. Briefly, the harvested cells were incubated with H2-DCF-DA (50 µmol/L final concentration) for 30 min in the dark at 37°C. After treatment, cells were immediately washed twice, re-suspended in PBS, and analyzed on a BD-FACS Aria flow cytometry. ROS generation was based on fluorescent intensity which was recorded by excitation at 504 nm and emission at 529 nm."
+  ],
+  "description": "Measures ROS generation in cells using a redox-sensitive fluorescent dye, H2-DCF-DA, analyzed by flow cytometry.",
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "H2-DCF-DA fluorescent dye assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "DCF-DA fluorescence flow cytometry",
+          "models": 1
+        },
+        {
+          "value": "H2-DCF-DA",
+          "models": 1
+        },
+        {
+          "value": "H2-DCF-DA flow cytometry",
+          "models": 1
+        },
+        {
+          "value": "H2-DCF-DA ROS flow cytometry",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "ROS generation",
+      "models": 2,
+      "others": [
+        {
+          "value": "fluorescent intensity proportional to ROS generation",
+          "models": 1
+        },
+        {
+          "value": "intracellular ROS",
+          "models": 1
+        },
+        {
+          "value": "ROS generation via fluorescent intensity",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "reactive oxygen species",
+      "models": 4,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "oxidative stress",
+      "models": 4,
+      "others": [
+        {
+          "value": "ROS generation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 5,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 5,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 5,
+      "others": []
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "harvested cells"
+          ],
+          "models": 2
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "reactive oxygen species",
+      "given": "CHEBI_26523",
+      "check": "ok"
+    },
+    "ontology_terms[1]": {
+      "name": "flow cytometry",
+      "given": "OBI_0000269",
+      "check": "review_ambiguous",
+      "given_is": "number of lost events computer",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "reactive oxygen species",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_26523",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidative stress",
+      "given": "http://purl.obolibrary.org/obo/GO_0006979",
+      "check": "review_close",
+      "given_is": "response to oxidative stress",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

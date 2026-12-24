@@ -1,0 +1,122 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY951",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1503",
+    "name": "Pharmacological inhibition assay",
+    "key_events": 2
+  },
+  "content_hash": "sha256:8c52ec63063bf85fdc78dfe6df822bfa10bcc9814cf2e4ce499d26407e014520",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Exclusion of specific endocytosis mechanisms is a distinct and powerful technique to elucidate endocytosis. This can be achieved, for example, using various pharmacologic inhibitors of endocytosis that include chemical or biological agents or cell mutants (Sahay et al., 2010)."
+  ],
+  "description": "Uses chemical or biological inhibitors or cell mutants to exclude specific endocytosis mechanisms.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-4-26B-A4B-it",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Pharmacologic inhibitor assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "Pharmacologic inhibition",
+          "models": 2
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "endocytosis mechanism exclusion",
+      "models": 1,
+      "others": [
+        {
+          "value": "endocytosis inhibition",
+          "models": 1
+        },
+        {
+          "value": "exclusion of endocytosis mechanisms",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "endocytosis pathway",
+      "models": 1,
+      "others": [
+        {
+          "value": "endocytosis",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 3,
+      "others": []
+    },
+    "action": {
+      "value": "arrested",
+      "models": 2,
+      "others": [
+        {
+          "value": "decreased",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "arrested",
+      "models": 1,
+      "others": [
+        {
+          "value": "decrease",
+          "models": 2
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "endocytosis",
+      "given": "GO_0006897",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "endocytosis pathway",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006897",
+      "check": "ok"
+    }
+  }
+}

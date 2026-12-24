@@ -1,0 +1,116 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY184",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1784",
+    "name": "Singlet oxygen bleaching assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:535901a8cc1e3ed86094398b0177b9b109c6e7f4a0cc36d12f9bd42f186416d4",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "・Singlet oxygen can be measured by monitoring the bleaching of\np\n-nitrosodimethylaniline at 440 nm using a spectrophotometer with imidazole as a selective acceptor of singlet oxygen [Onoue et al., 2014]."
+  ],
+  "description": "Measures singlet oxygen by monitoring bleaching of p-nitrosodimethylaniline at 440 nm using spectrophotometer with imidazole as acceptor.",
+  "support": 3,
+  "models": [
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Singlet oxygen bleaching assay",
+      "models": 2,
+      "others": [
+        {
+          "value": "singlet oxygen spectrophotometry",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "singlet oxygen concentration (via bleaching)",
+      "models": 1,
+      "others": [
+        {
+          "value": "singlet oxygen detection",
+          "models": 1
+        },
+        {
+          "value": "Singlet oxygen via p-nitrosodimethylaniline bleaching",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "singlet oxygen",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "oxidative stress",
+      "models": 2,
+      "others": [
+        {
+          "value": "ROS generation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 1,
+      "others": [
+        {
+          "value": "increased",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 1,
+      "others": [
+        {
+          "value": "increase",
+          "models": 2
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "singlet oxygen",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidative stress",
+      "given": null
+    }
+  }
+}

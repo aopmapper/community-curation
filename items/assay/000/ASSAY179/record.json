@@ -1,0 +1,124 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY179",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1337",
+    "name": "NBT reduction assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:a4a7b5b76513580090ca37269bc1cab66d13bd109538262c6de93bdcaf232532",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "Chattopadhyay, Sukumar, et al. (2002) assayed the generation of free radicals within the cells and their extracellular release in the medium by addition of yellow NBT salt solution (Park et al., 1968).",
+    "Extracellular release of ROS converted NBT to a purple colored formazan.",
+    "The product formed was assayed at 550 nm in an Anthos 2001 plate reader."
+  ],
+  "description": "Measures the generation of free radicals and their extracellular release by monitoring the conversion of NBT to a purple formazan using a plate reader at 550 nm.",
+  "support": 2,
+  "models": [
+    "google--gemma-3-27b-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "NBT assay",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "formazan production",
+      "models": 2,
+      "others": []
+    },
+    "object": {
+      "value": "free radical",
+      "models": 1,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "generation",
+      "models": 1,
+      "others": [
+        {
+          "value": "reactive oxygen species production",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "cell_types": {
+      "value": [
+        "cells"
+      ],
+      "models": 1,
+      "others": [
+        {
+          "value": [
+            "explants"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "free radical",
+      "given": "CHEBI_35479",
+      "check": "review_no_match",
+      "given_is": "alkali metal salt",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "free radical",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_35479",
+      "check": "review_no_match",
+      "given_is": "alkali metal salt",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "generation",
+      "given": null
+    }
+  }
+}

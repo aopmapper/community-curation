@@ -1,0 +1,366 @@
+{
+  "format": "sciwalk-draft-5",
+  "title": "ASSAY3748",
+  "nodes": [
+    {
+      "kind": "thing",
+      "id": "record-v1",
+      "date": "2026-07-01",
+      "label": "ASSAY3748 as extracted, release 2026-07-01"
+    },
+    {
+      "kind": "question",
+      "id": "q-record-v1",
+      "date": "2026-07-01",
+      "label": "Is ASSAY3748 right as extracted?",
+      "alternatives": [
+        {
+          "id": "record-v1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-1",
+      "date": "2026-07-01",
+      "label": "assay_name: Masson Trichrome staining"
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-2",
+      "date": "2026-07-01",
+      "label": "assay_name: Histological staining (Masson Trichrome / Picro-sirius red) with morphometric analysis"
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-3",
+      "date": "2026-07-01",
+      "label": "assay_name: Masson Trichroma staining"
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-4",
+      "date": "2026-07-01",
+      "label": "assay_name: Masson Trichrome / Picro-sirius red staining"
+    },
+    {
+      "kind": "question",
+      "id": "q-assay-name-v1",
+      "date": "2026-07-01",
+      "label": "What is the assay called? (ASSAY3748)",
+      "alternatives": [
+        {
+          "id": "assay-name-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "assay-name-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "assay-name-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "assay-name-v1-4",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-1",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: collagen distribution and quantity"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-2",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: collagen deposition (area fraction or intensity)"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-3",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: collagen distribution"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-4",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: collagen distribution and amount"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-5",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: collagen distribution in tissue/cells"
+    },
+    {
+      "kind": "question",
+      "id": "q-measured-endpoint-v1",
+      "date": "2026-07-01",
+      "label": "What does the assay measure? (ASSAY3748)",
+      "alternatives": [
+        {
+          "id": "measured-endpoint-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-4",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-5",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-1",
+      "date": "2026-07-01",
+      "label": "object: collagen"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-2",
+      "date": "2026-07-01",
+      "label": "object: collagen type I"
+    },
+    {
+      "kind": "question",
+      "id": "q-object-v1",
+      "date": "2026-07-01",
+      "label": "What is the change about (object)? (ASSAY3748)",
+      "alternatives": [
+        {
+          "id": "object-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-1",
+      "date": "2026-07-01",
+      "label": "process: extracellular matrix organization"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-2",
+      "date": "2026-07-01",
+      "label": "process: collagen biosynthetic process"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-3",
+      "date": "2026-07-01",
+      "label": "process: collagen biosynthesis"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-4",
+      "date": "2026-07-01",
+      "label": "process: collagen metabolic process"
+    },
+    {
+      "kind": "question",
+      "id": "q-process-v1",
+      "date": "2026-07-01",
+      "label": "Which process changes? (ASSAY3748)",
+      "alternatives": [
+        {
+          "id": "process-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-4",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-1",
+      "date": "2026-07-01",
+      "label": "action: increased"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-2",
+      "date": "2026-07-01",
+      "label": "action: morphological change"
+    },
+    {
+      "kind": "question",
+      "id": "q-action-v1",
+      "date": "2026-07-01",
+      "label": "How does it change? (ASSAY3748)",
+      "alternatives": [
+        {
+          "id": "action-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-1",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: increase"
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-2",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: change"
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-3",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: not_specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-endpoint-direction-v1",
+      "date": "2026-07-01",
+      "label": "In which direction does the endpoint go? (ASSAY3748)",
+      "alternatives": [
+        {
+          "id": "endpoint-direction-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "endpoint-direction-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "endpoint-direction-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-1",
+      "date": "2026-07-01",
+      "label": "method_type: in_vivo"
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-2",
+      "date": "2026-07-01",
+      "label": "method_type: in_vitro"
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-3",
+      "date": "2026-07-01",
+      "label": "method_type: not_specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-method-type-v1",
+      "date": "2026-07-01",
+      "label": "What type of method is it? (ASSAY3748)",
+      "alternatives": [
+        {
+          "id": "method-type-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "method-type-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "method-type-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-2",
+      "date": "2026-07-01",
+      "label": "organ_tissue: tissue"
+    },
+    {
+      "kind": "question",
+      "id": "q-organ-tissue-v1",
+      "date": "2026-07-01",
+      "label": "Which organ or tissue? (ASSAY3748)",
+      "alternatives": [
+        {
+          "id": "organ-tissue-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-1",
+      "date": "2026-07-01",
+      "label": "throughput: medium"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-2",
+      "date": "2026-07-01",
+      "label": "throughput: not_specified"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-3",
+      "date": "2026-07-01",
+      "label": "throughput: low"
+    },
+    {
+      "kind": "question",
+      "id": "q-throughput-v1",
+      "date": "2026-07-01",
+      "label": "What is the throughput? (ASSAY3748)",
+      "alternatives": [
+        {
+          "id": "throughput-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1291",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1411",
+    "name": "OECD TG 451",
+    "key_events": 1
+  },
+  "content_hash": "sha256:ea112b590b910ffb0bfb70b236b73640050dc057d7b814b29153af751c8644e2",
+  "ke": {
+    "id": "KE1670",
+    "title": "Lung cancer",
+    "edited": "2019-08-13",
+    "description": "Lung cancer is one of the most prevalent cancer in the world. This cancer occur mainly at the level of bronchial cells and affect more rarely at the level of alveoli. Lung cancer affects more men rather than women because of tabacco consumption (trend is reversing). This disease is at the first place on terms of mortality due to the late detection (Cancer League, WHO)."
+  },
+  "quote": [
+    "the OECD guidelines n°451 provide the procedure for the study of carcinogenesis development"
+  ],
+  "description": "Procedure for the study of carcinogenesis development in animal experiments.",
+  "support": 6,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "OECD TG 451",
+      "models": 4,
+      "others": [
+        {
+          "value": "OECD TG 451 (Chronic toxicity study with carcinogenicity assessment)",
+          "models": 1
+        },
+        {
+          "value": "OECD TG 451 carcinogenicity assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "carcinogenesis development",
+      "models": 3,
+      "others": [
+        {
+          "value": "carcinogenesis",
+          "models": 1
+        },
+        {
+          "value": "development of carcinogenesis and tumor incidence",
+          "models": 1
+        },
+        {
+          "value": "tumor incidence (carcinogenesis development)",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "organism",
+      "models": 3,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        },
+        {
+          "value": "lung",
+          "models": 1
+        },
+        {
+          "value": "lung tissue",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "carcinogenesis",
+      "models": 6,
+      "others": []
+    },
+    "action": {
+      "value": "abnormal",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 3
+        },
+        {
+          "value": "increased",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "increase",
+          "models": 5
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 6,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/UBERON_0002048"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "animal"
+          ],
+          "models": 2
+        },
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "guideline": {
+      "value": "OECD TG 451",
+      "models": 6,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 5,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "carcinogenesis",
+      "given": "GO_0001660",
+      "check": "review_no_match",
+      "given_is": "fever generation",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "organism",
+      "given": "http://purl.obolibrary.org/obo/NCBITaxon_1",
+      "check": "review_suggested",
+      "given_is": "root",
+      "suggested": "http://www.bioassayontology.org/bao#BAO_0000551",
+      "suggested_is": "organism"
+    },
+    "kec_triple.biological_process": {
+      "name": "carcinogenesis",
+      "given": "http://purl.obolibrary.org/obo/GO_0001660",
+      "check": "review_no_match",
+      "given_is": "fever generation",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

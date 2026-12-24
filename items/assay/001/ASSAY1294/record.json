@@ -1,0 +1,115 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1294",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1832",
+    "name": "Sputum cytology",
+    "key_events": 1
+  },
+  "content_hash": "sha256:4471ba7e3c00b9eda44906d021b2d2cb96c24838b120b6d548974803e3ca00dd",
+  "ke": {
+    "id": "KE1670",
+    "title": "Lung cancer",
+    "edited": "2019-08-13",
+    "description": "Lung cancer is one of the most prevalent cancer in the world. This cancer occur mainly at the level of bronchial cells and affect more rarely at the level of alveoli. Lung cancer affects more men rather than women because of tabacco consumption (trend is reversing). This disease is at the first place on terms of mortality due to the late detection (Cancer League, WHO)."
+  },
+  "quote": [
+    "Lung cancer can be measured in human by analysis of the sputum cytology"
+  ],
+  "description": "Microscopic examination of expectorated sputum to identify malignant or pre-malignant cells indicative of lung cancer.",
+  "support": 2,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Sputum cytology",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "presence of malignant cells in sputum",
+      "models": 1,
+      "others": [
+        {
+          "value": "presence of malignant cells",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lung epithelial cell",
+      "models": 1,
+      "others": [
+        {
+          "value": "lung",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "carcinogenesis",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "abnormal",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "ex_vivo",
+      "models": 2,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 2,
+      "others": []
+    },
+    "species": {
+      "value": [
+        "human"
+      ],
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lung",
+      "given": "UBERON_0002048",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "lung epithelial cell",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "carcinogenesis",
+      "given": null
+    }
+  }
+}

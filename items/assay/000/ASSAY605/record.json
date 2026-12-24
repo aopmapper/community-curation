@@ -1,0 +1,145 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY605",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1144",
+    "name": "Lipid hydroperoxide assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:ec45cb1690b15cc1e5971d5b6fc64f4fa012e998c314311256f8e4d9c78ebbfe",
+  "ke": {
+    "id": "KE1445",
+    "title": "Increase, Lipid peroxidation",
+    "edited": "2026-06-23",
+    "description": "Lipid peroxidation is an oxidative degradation process affecting lipids, particularly polyunsaturated fatty acids in cellular and organelle membranes. The process is initiated when oxidants, including free radicals and reactive oxygen species, abstract hydrogen atoms from susceptible lipid chains. This generates lipid radicals that react with molecular oxygen to form lipid peroxyl radicals and lipid hydroperoxides."
+  },
+  "quote": [
+    "FOX assay; iodometric assays; commercial lipid hydroperoxide kits"
+  ],
+  "description": "Detects primary lipid hydroperoxides using FOX assay, iodometric assays, or commercial kits.",
+  "support": 9,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Lipid hydroperoxide assay",
+      "models": 6,
+      "others": [
+        {
+          "value": "Lipid hydroperoxide assays",
+          "models": 2
+        },
+        {
+          "value": "Lipid hydroperoxide FOX assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "lipid hydroperoxides",
+      "models": 3,
+      "others": [
+        {
+          "value": "Primary lipid hydroperoxides",
+          "models": 4
+        },
+        {
+          "value": "lipid hydroperoxide concentration",
+          "models": 1
+        },
+        {
+          "value": "lipid hydroperoxide levels",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lipid",
+      "models": 6,
+      "others": [
+        {
+          "value": "lipid hydroperoxide",
+          "models": 3
+        }
+      ]
+    },
+    "process": {
+      "value": "lipid peroxidation",
+      "models": 9,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 9,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 9,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 4
+        },
+        {
+          "value": "low",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lipid hydroperoxide",
+      "given": "CHEBI_25203",
+      "check": "corrected",
+      "given_is": "CHEBI_25203",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_61051",
+      "suggested_is": "lipid hydroperoxide"
+    },
+    "kec_triple.biological_object": {
+      "name": "lipid",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_18423",
+      "check": "corrected",
+      "given_is": null,
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_18059",
+      "suggested_is": "lipid"
+    },
+    "kec_triple.biological_process": {
+      "name": "lipid peroxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0046491",
+      "check": "review_no_match",
+      "given_is": "L-methylmalonyl-CoA metabolic process",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC3",
+  "kind": "component",
+  "published_as": "548e6121-ac4a-55e3-9ccf-f1ba3cddacf7",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:85238b6a1a946b2663a32ef8aca4e4759e6cda100e613de28bdc5d9bd284f173",
+  "ke": {
+    "id": "KE587",
+    "title": "Reduced, feeding 1",
+    "edited": "2016-11-29",
+    "description": ""
+  },
+  "support": 10,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "feeding",
+      "models": 2,
+      "others": [
+        {
+          "value": "feeding behavior",
+          "models": 6
+        },
+        {
+          "value": "food intake",
+          "models": 1
+        },
+        {
+          "value": "multicellular organism",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "feeding",
+      "models": 4,
+      "others": [
+        {
+          "value": "feeding behavior",
+          "models": 4
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 10,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "feeding",
+      "given": "http://purl.obolibrary.org/obo/GO_0000123",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "feeding",
+      "given": "http://purl.obolibrary.org/obo/GO_0000123",
+      "check": "not_checked"
+    }
+  }
+}

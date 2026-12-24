@@ -1,0 +1,104 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1277",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1501",
+    "name": "phagocytic receptor expression analysis",
+    "key_events": 1
+  },
+  "content_hash": "sha256:4f8bb547546847d76467ce61648f1caa2d451bdf35c054c47a85bba16797d37e",
+  "ke": {
+    "id": "KE1668",
+    "title": "Frustrated phagocytosis",
+    "edited": "2022-09-16",
+    "description": "Phagocytosis is the first line of defence of the organism against foreign matter and therefore is essential for the maintenance of the homeostasis [1]. This process, mainly performed by macrophages, is dividing in two steps, first after recognition and internalization of the foreign matter, the phagosome is formed, and second, this structure is mature in a degradative compartment [1]. In the lung tissue, macrophages located in the alveolar space are involved in the clearance of foreign matter inhaled."
+  },
+  "quote": [
+    "The analysis of phagocytic receptor expression such as MARCO, MSR-1, CD36, TLR4 is an indirect measurement [6]."
+  ],
+  "description": "Indirect measurement of frustrated phagocytosis by analyzing the expression of receptors such as MARCO, MSR-1, CD36, and TLR4.",
+  "support": 2,
+  "models": [
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "phagocytic receptor expression analysis",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "expression of MARCO, MSR-1, CD36, TLR4",
+      "models": 2,
+      "others": []
+    },
+    "object": {
+      "value": "phagocytic receptor",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 1,
+      "others": [
+        {
+          "value": "receptor expression",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "functional change",
+      "models": 1,
+      "others": [
+        {
+          "value": "abnormal",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": [
+        "macrophages"
+      ],
+      "models": 1,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "phagocytic receptor",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006909",
+      "check": "ok"
+    }
+  }
+}

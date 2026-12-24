@@ -1,0 +1,69 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC11",
+  "kind": "component",
+  "published_as": "5cc9eeff-47ef-5cee-b77b-e7d2bed5f419",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:81452144ff73e851ea4c93fe9e7ecd42453dac6ed43defa89bcbe70a5459069c",
+  "ke": {
+    "id": "KE1016",
+    "title": "Inhibition, Feeding",
+    "edited": "2025-01-14",
+    "description": "Inhibition of feeding is caused by appetite suppression from brain signals, a reduced ability to capture prey, increased lethargy, and reduction in locomotion activity (McDonald 2017)."
+  },
+  "support": 4,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "prey capture",
+      "models": 1,
+      "others": [
+        {
+          "value": "prey capture ability",
+          "models": 2
+        },
+        {
+          "value": "multicellular organism",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "predation",
+      "models": 1,
+      "others": [
+        {
+          "value": "predatory behavior",
+          "models": 2
+        },
+        {
+          "value": "hunting behavior",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "prey capture",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "predation",
+      "given": "http://purl.obolibrary.org/obo/GO_0030155",
+      "check": "not_checked"
+    }
+  }
+}

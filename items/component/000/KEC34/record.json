@@ -1,0 +1,61 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC34",
+  "kind": "component",
+  "published_as": "082ae6a5-1146-55ea-8b8b-b38a2ea6bce6",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:d6b7791942adb1db6fd80368103e68b3720a521103c345fd20470621c9fb8f1f",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "support": 4,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "alveolar epithelium",
+      "models": 2,
+      "others": [
+        {
+          "value": "alveolar epithelial cell",
+          "models": 1
+        },
+        {
+          "value": "pulmonary surfactant",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "surfactant production",
+      "models": 4,
+      "others": []
+    },
+    "action": {
+      "value": "decreased",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "alveolar epithelium",
+      "given": "http://purl.obolibrary.org/obo/CL_0000066",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "surfactant production",
+      "given": "http://purl.obolibrary.org/obo/GO_0032370",
+      "check": "not_checked"
+    }
+  }
+}

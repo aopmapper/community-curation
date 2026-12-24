@@ -1,0 +1,121 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY947",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1055",
+    "name": "Inductively coupled plasma mass spectrometry (ICP-MS)",
+    "key_events": 1
+  },
+  "content_hash": "sha256:c239b1b47a095a53091a5d1f2bae95db504680dce7331ef52e39cf1adf6bb9e6",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Quantitative cellular uptake of AuNPs was performed by inductively coupled plasma mass spectrometry (ICPMS), a type of mass spectrometry capable of detecting metals and several non-metals at very low concentrations.",
+    "This is achieved by ionizing the sample with inductively coupled plasma and then using a mass spectrometer to separate and quantify those ions"
+  ],
+  "description": "Quantifies cellular uptake of metal nanoparticles (e.g., AuNPs) by ionizing the sample with plasma and separating/quantifying ions via mass spectrometry.",
+  "support": 3,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Inductively coupled plasma mass spectrometry (ICP-MS)",
+      "models": 1,
+      "others": [
+        {
+          "value": "Inductively Coupled Plasma Mass Spectrometry (ICPMS)",
+          "models": 2
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "quantitative cellular uptake of AuNPs",
+      "models": 3,
+      "others": []
+    },
+    "object": {
+      "value": "cell",
+      "models": 2,
+      "others": [
+        {
+          "value": "nanoparticle",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 3,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "inductively coupled plasma mass spectrometry",
+      "given": "OBI_0000387",
+      "check": "review_suggested",
+      "given_is": "cool function",
+      "suggested": "http://purl.obolibrary.org/obo/CHMO_0000538",
+      "suggested_is": "inductively coupled plasma mass spectrometry"
+    },
+    "kec_triple.biological_object": {
+      "name": "cell",
+      "given": "http://purl.obolibrary.org/obo/CL_0000000",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0015031",
+      "check": "corrected",
+      "given_is": "protein transport",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006897",
+      "suggested_is": "endocytosis"
+    }
+  }
+}

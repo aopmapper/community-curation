@@ -1,0 +1,139 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY741",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1250",
+    "name": "Microscopy Examination",
+    "key_events": 6
+  },
+  "content_hash": "sha256:c2dce5fb1baa2b48b1d90516387e2051500a66a6cf7eeb6f76e8c7c39b642335",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "In vitro interaction of NMs with the cellular membrane is investigated by assessing their uptake by lysosomes... Immunohistochemistry methods targeting lysosome specific proteins are regularly employed for this purpose... Frustrated phagocytosis is assessed using microscopic techniques such as time-lapse microscopy, backscatter electron microscopy and others."
+  ],
+  "description": "Assessment of cellular uptake, frustrated phagocytosis, and interaction of nanoparticles with lung epithelium using time-lapse microscopy, backscatter electron microscopy, confocal microscopy, and darkfield microscopy.",
+  "support": 2,
+  "models": [
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Microscopy",
+      "models": 1,
+      "others": [
+        {
+          "value": "Confocal microscopy",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "nanoparticle-cell interaction",
+      "models": 1,
+      "others": [
+        {
+          "value": "nanoparticle-lysosome co-localisation",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cell",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosome",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 1,
+      "others": [
+        {
+          "value": "phagocytosis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 1,
+      "others": []
+    },
+    "species": {
+      "value": [
+        "human",
+        "mouse"
+      ],
+      "models": 1,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "cell",
+      "given": "CL_0000000",
+      "check": "ok"
+    },
+    "ontology_terms[1]": {
+      "name": "nanoparticle",
+      "given": "CHEBI_23367",
+      "check": "corrected",
+      "given_is": "molecular entity",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_50803",
+      "suggested_is": "nanoparticle"
+    },
+    "kec_triple.biological_object": {
+      "name": "cell",
+      "given": "http://purl.obolibrary.org/obo/CL_0000000",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006915",
+      "check": "corrected",
+      "given_is": "apoptotic process",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006897",
+      "suggested_is": "endocytosis"
+    }
+  }
+}

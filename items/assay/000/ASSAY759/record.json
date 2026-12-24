@@ -1,0 +1,132 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY759",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH995",
+    "name": "Immunohistochemistry",
+    "key_events": 55
+  },
+  "content_hash": "sha256:08e8050f9492250f20477b762b1704f55ac53f73f8cc1e79e671af1aabb07545",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "quote": [
+    "a suit of pro-inflammatory mediators specific to cell types are assessed using the same techniques mentioned above (real-time reverse transcription-polymerase chain reaction [qRT-PCR], enzyme-linked immunosorbent assays [ELISA], immunohistochemistry) in cell culture models, as indicative of recruitment of cells into the lungs."
+  ],
+  "description": "Detects the presence and localization of pro-inflammatory mediators in cell culture models as an indicator of inflammatory cell recruitment.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "immunohistochemistry",
+      "models": 3,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "localization of pro-inflammatory mediators",
+      "models": 1,
+      "others": [
+        {
+          "value": "localization and abundance of pro-inflammatory mediators",
+          "models": 1
+        },
+        {
+          "value": "presence and localization of pro-inflammatory mediators",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "pro-inflammatory mediator",
+      "models": 2,
+      "others": [
+        {
+          "value": "pro-inflammatory mediators",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 2,
+      "others": [
+        {
+          "value": "cellular localization",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "immunohistochemistry",
+      "given": "OBI_0000466",
+      "check": "corrected",
+      "given_is": "thermal conductivity detector",
+      "suggested": "http://purl.obolibrary.org/obo/OBI_0001986",
+      "suggested_is": "immunohistochemistry"
+    },
+    "kec_triple.biological_object": {
+      "name": "pro-inflammatory mediator",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006954",
+      "check": "ok"
+    }
+  }
+}

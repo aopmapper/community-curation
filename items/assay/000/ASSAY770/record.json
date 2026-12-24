@@ -1,0 +1,159 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY770",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH573",
+    "name": "ELISA",
+    "key_events": 103
+  },
+  "content_hash": "sha256:f22cc752f093cd271abc508c2a170226498b7d0e98d8ee4554bed48899abefcf",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "quote": [
+    "The other methods include targeted reverse transcription polymerase chain reaction (RT-PCR) or enzyme-linked immunosorbent assays (ELISA) for tight junction proteins, cell adhesion molecules and inflammatory mediators such as Interferon gamma (IFN-γ), IL-10, and IL-13."
+  ],
+  "description": "Measures protein levels of tight junction proteins, cell adhesion molecules, and inflammatory mediators.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-4-26B-A4B-it",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "ELISA",
+      "models": 3,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "protein concentration",
+      "models": 2,
+      "others": [
+        {
+          "value": "protein levels",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "tight junction",
+      "models": 1,
+      "others": [
+        {
+          "value": "protein",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "barrier integrity",
+      "models": 1,
+      "others": [
+        {
+          "value": "inflammation",
+          "models": 1
+        },
+        {
+          "value": "protein level",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "cell_types": {
+      "value": [
+        "alveolar macrophages",
+        "dendritic cells",
+        "epithelial cells",
+        "neutrophils"
+      ],
+      "models": 1,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/CL_0000232",
+            "http://purl.obolibrary.org/obo/CL_0000234",
+            "http://purl.obolibrary.org/obo/CL_0000066",
+            "http://purl.obolibrary.org/obo/CL_0000127"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": [
+        "human",
+        "experimental animals"
+      ],
+      "models": 1,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "protein quantification",
+      "given": "GO_0050792",
+      "check": "review_no_match",
+      "given_is": "regulation of viral process",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "tight junction",
+      "given": "http://purl.obolibrary.org/obo/GO_0005911",
+      "check": "corrected",
+      "given_is": "cell-cell junction",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0070160",
+      "suggested_is": "tight junction"
+    },
+    "kec_triple.biological_process": {
+      "name": "barrier integrity",
+      "given": "http://purl.obolibrary.org/obo/GO_0008361",
+      "check": "review_no_match",
+      "given_is": "regulation of cell size",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

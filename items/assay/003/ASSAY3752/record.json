@@ -1,0 +1,119 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3752",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1554",
+    "name": "Precision cut tissue slices",
+    "key_events": 1
+  },
+  "content_hash": "sha256:bff59cd23766f245f83bda6f8672d99045ca44518f8335d6da09a74d9c5c9431",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "quote": [
+    "Ex vivo precision cut tissue slices mimic the whole organ response and allow histological assessment, an endpoint of interest in regulatory decision making"
+  ],
+  "description": "Ex vivo technique using precision cut tissue slices to mimic whole organ response and allow histological assessment.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Precision cut tissue slices",
+      "models": 2,
+      "others": [
+        {
+          "value": "Ex vivo precision cut tissue slices",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "histological changes",
+      "models": 1,
+      "others": [
+        {
+          "value": "histological assessment of organ response",
+          "models": 1
+        },
+        {
+          "value": "histological tissue response",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": "organ",
+          "models": 1
+        },
+        {
+          "value": "tissue architecture",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": "organ response",
+          "models": 1
+        },
+        {
+          "value": "tissue remodeling",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 1
+        },
+        {
+          "value": "increased",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 2
+        }
+      ]
+    },
+    "method_type": {
+      "value": "ex_vivo",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {}
+}

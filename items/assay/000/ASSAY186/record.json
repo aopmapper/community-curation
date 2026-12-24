@@ -1,0 +1,152 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY186",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1826",
+    "name": "SPION-based biosensor",
+    "key_events": 1
+  },
+  "content_hash": "sha256:460e82be13e0b6a75e407cfb6a9ecc97ed40ba5c821579d13b7242ccc0fade5c",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "ROS in the blood can be detected using superparamagnetic iron oxide nanoparticles (SPION)-based biosensor [Lee et al., 2020]."
+  ],
+  "description": "Detects ROS in blood using superparamagnetic iron oxide nanoparticles (SPION)-based biosensor.",
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "SPION-based biosensor",
+      "models": 4,
+      "others": [
+        {
+          "value": "SPION-based biosensor for ROS detection",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "ROS levels",
+      "models": 2,
+      "others": [
+        {
+          "value": "ROS detection in blood",
+          "models": 1
+        },
+        {
+          "value": "ROS in blood",
+          "models": 1
+        },
+        {
+          "value": "ROS level in blood",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "reactive oxygen species",
+      "models": 5,
+      "others": []
+    },
+    "process": {
+      "value": "oxidative stress",
+      "models": 4,
+      "others": [
+        {
+          "value": "ROS generation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": [
+        {
+          "value": "ex_vivo",
+          "models": 2
+        },
+        {
+          "value": "in_vivo",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": [
+        "blood"
+      ],
+      "models": 4,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        },
+        {
+          "value": "high",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "reactive oxygen species",
+      "given": "CHEBI_26523",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "reactive oxygen species",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_26523",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidative stress",
+      "given": "http://purl.obolibrary.org/obo/GO_0006979",
+      "check": "review_close",
+      "given_is": "response to oxidative stress",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

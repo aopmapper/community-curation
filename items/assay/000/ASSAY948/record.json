@@ -1,0 +1,106 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY948",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1055",
+    "name": "Inductively coupled plasma mass spectrometry (ICP-MS)",
+    "key_events": 1
+  },
+  "content_hash": "sha256:12846fd8b234bb5c73beac6b6a6185274ea6cb982015bf8358294a279e12c650",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Quantitative cellular uptake of AuNPs was performed by inductively coupled plasma mass spectrometry (ICPMS), a type of mass spectrometry capable of detecting metals and several non-metals at very low concentrations.",
+    "This is achieved by ionizing the sample with inductively coupled plasma and then using a mass spectrometer to separate and quantify those ions (Ng et al., 2015)."
+  ],
+  "description": "ICPMS is a type of mass spectrometry used to detect and quantify metals and non-metals at very low concentrations.",
+  "support": 2,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Inductively coupled plasma mass spectrometry (ICPMS)",
+      "models": 1,
+      "others": [
+        {
+          "value": "ICPMS",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "metal concentration",
+      "models": 2,
+      "others": []
+    },
+    "object": {
+      "value": "metal",
+      "models": 1,
+      "others": [
+        {
+          "value": "nanoparticle",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "cellular uptake",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "metal",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "cellular uptake",
+      "given": "GO:0006629",
+      "check": "review_no_match",
+      "given_is": "lipid metabolic process",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

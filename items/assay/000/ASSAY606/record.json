@@ -1,0 +1,126 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY606",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1891",
+    "name": "TBARS assay",
+    "key_events": 6
+  },
+  "content_hash": "sha256:2890f62a6d38e2dfb908d5f520f53e80d2db41a1f6bb066208b6760880ad2cb1",
+  "ke": {
+    "id": "KE1445",
+    "title": "Increase, Lipid peroxidation",
+    "edited": "2026-06-23",
+    "description": "Lipid peroxidation is an oxidative degradation process affecting lipids, particularly polyunsaturated fatty acids in cellular and organelle membranes. The process is initiated when oxidants, including free radicals and reactive oxygen species, abstract hydrogen atoms from susceptible lipid chains. This generates lipid radicals that react with molecular oxygen to form lipid peroxyl radicals and lipid hydroperoxides."
+  },
+  "quote": [
+    "TBARS assay; spectrophotometric or fluorometric MDA assays"
+  ],
+  "description": "Measures thiobarbituric acid reactive substances, often interpreted as MDA or MDA-like products using spectrophotometric or fluorometric methods.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "TBARS assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "TBARS / MDA assay",
+          "models": 1
+        },
+        {
+          "value": "TBARS / MDA assays",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "MDA or MDA-like products",
+      "models": 2,
+      "others": [
+        {
+          "value": "Thiobarbituric acid reactive substances / MDA or MDA-like products",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lipid",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "lipid peroxidation",
+      "models": 3,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "high",
+      "models": 1,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "malondialdehyde",
+      "given": "CHEBI_15354",
+      "check": "review_no_match",
+      "given_is": "choline",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "lipid",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_18423",
+      "check": "corrected",
+      "given_is": null,
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_18059",
+      "suggested_is": "lipid"
+    },
+    "kec_triple.biological_process": {
+      "name": "lipid peroxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0046491",
+      "check": "review_no_match",
+      "given_is": "L-methylmalonyl-CoA metabolic process",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

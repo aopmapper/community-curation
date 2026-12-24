@@ -1,0 +1,125 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY4136",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH693",
+    "name": "Flow cytometry",
+    "key_events": 33
+  },
+  "content_hash": "sha256:403238a6daaa47c9d86c96d613d1bc5625cf606ffc9c31234599fbc3912ab523",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "quote": [
+    "Changes in morphology can be observed by using acridine orange (AO), a weak base that accumulates in the acidic compartment of the cell mainly composed of lysosomes. This is followed by flow cytometry (Zhao et al., 2001), static cytofluometry or flow cytofluometry (Antunes et al., 2001).",
+    "Lysotracker green (200 nM) is regularly used to assess lysosomal acidification; Anguissola and colleagues reported that it was excited through a 475+/240 nm band pass filter and fluorescence emission was collected through a 515+/220 nm band pass filter. Analysis is performed using microscopical methods such as High Content Analysis (Anguissola et al., 2014).",
+    "More specific staining can be achieved by staining with antibodies against lysosomal membrane proteins (Kroemer and Jäättelä, 2005)."
+  ],
+  "description": "Quantitative analysis of lysosomal changes using flow cytometry with dyes such as acridine orange, LysoTracker Green, or LysoSensor probes.",
+  "support": 2,
+  "models": [
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "flow cytometry",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "lysosomal acidification and permeability",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosomal acidification and morphology",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lysosome",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "lysosomal acidification and permeability",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosome acidification",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "change",
+      "models": 1,
+      "others": [
+        {
+          "value": "disrupted",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "high",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lysosome",
+      "given": "GO_0005764",
+      "check": "ok"
+    },
+    "ontology_terms[1]": {
+      "name": "lysosomal acidification",
+      "given": "GO_0043303",
+      "check": "review_no_match",
+      "given_is": "mast cell degranulation",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[2]": {
+      "name": "lysosomal membrane permeability",
+      "given": "GO_0016328",
+      "check": "review_no_match",
+      "given_is": "lateral plasma membrane",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0005764",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "lysosomal acidification and permeability",
+      "given": null
+    }
+  }
+}

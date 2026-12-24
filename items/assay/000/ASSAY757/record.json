@@ -1,0 +1,178 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY757",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH184",
+    "name": "BALF cellularity assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:044a76ec6df567be37e4d91643c215a6cca1933ad5c35b135b07b3a13592439b",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "quote": [
+    "In vivo, recruitment of pro-inflammatory cells is measured using BALF cellularity assay.",
+    "BALF is assessed quantitatively for types of infiltrating cells, levels and types of cytokines and chemokines.",
+    "For NMs, in vivo BALF assessment is recommended as a mandatory test (discussed in ENV/JM/MONO(2012)40 and also in OECD inhalation test guideline for NMs)."
+  ],
+  "description": "The fluid lining the lung epithelium is lavaged (BALF) and its composition is assessed as a marker of lung immune response. BALF is assessed quantitatively for types of infiltrating cells, levels and types of cytokines and chemokines.",
+  "support": 6,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "BALF cellularity assay",
+      "models": 6,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "types of infiltrating cells, levels and types of cytokines and chemokines",
+      "models": 4,
+      "others": [
+        {
+          "value": "cell count, cytokine levels, chemokine levels",
+          "models": 1
+        },
+        {
+          "value": "types and levels of infiltrating cells, cytokines, and chemokines",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lung",
+      "models": 1,
+      "others": [
+        {
+          "value": "inflammatory cell",
+          "models": 3
+        },
+        {
+          "value": "inflammatory cells",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 2,
+      "others": [
+        {
+          "value": "immune response",
+          "models": 2
+        },
+        {
+          "value": "leukocyte migration",
+          "models": 1
+        },
+        {
+          "value": "recruitment",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 5,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": [
+        {
+          "value": "change",
+          "models": 4
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 6,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 5,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/UBERON_0002048"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "guideline": {
+      "value": "OECD inhalation test guideline for NMs",
+      "models": 5,
+      "others": [
+        {
+          "value": "ENV/JM/MONO(2012)40, OECD inhalation test guideline for NMs",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 4,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lung",
+      "given": "UBERON:0000208",
+      "check": "corrected",
+      "given_is": "obsolete cellular lens",
+      "suggested": "http://purl.obolibrary.org/obo/UBERON_0002048",
+      "suggested_is": "lung"
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "GO:0006954",
+      "check": "ok"
+    }
+  }
+}

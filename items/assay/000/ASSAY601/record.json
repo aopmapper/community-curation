@@ -1,0 +1,133 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY601",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH244",
+    "name": "BODIPY 581/591 C11 fluorescence assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:d87304788bdad223a17e2ed9d69c372d3081a4668006f7caabdd7ab49734c04a",
+  "ke": {
+    "id": "KE1445",
+    "title": "Increase, Lipid peroxidation",
+    "edited": "2026-06-23",
+    "description": "Lipid peroxidation is an oxidative degradation process affecting lipids, particularly polyunsaturated fatty acids in cellular and organelle membranes. The process is initiated when oxidants, including free radicals and reactive oxygen species, abstract hydrogen atoms from susceptible lipid chains. This generates lipid radicals that react with molecular oxygen to form lipid peroxyl radicals and lipid hydroperoxides."
+  },
+  "quote": [
+    "Fluorescent probes and imaging",
+    "Oxidation-sensitive fluorescent signal in cellular lipids",
+    "BODIPY 581/591 C11 and related lipid oxidation probes",
+    "Useful for cell-based or imaging applications and spatial localization, but probe specificity, photoxidation and calibration must be considered. Best used with complementary biochemical or analytical endpoints."
+  ],
+  "description": "Uses the oxidation-sensitive fluorescent probe BODIPY 581/591 C11 to detect lipid oxidation in cellular lipids, enabling spatial localization of peroxidation signals.",
+  "support": 5,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "BODIPY 581/591 C11 fluorescence assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "BODIPY 581/591 C11 fluorescent probe assay",
+          "models": 2
+        },
+        {
+          "value": "BODIPY 581/591 C11 probe",
+          "models": 2
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "oxidation-sensitive fluorescent signal",
+      "models": 2,
+      "others": [
+        {
+          "value": "Oxidation-sensitive fluorescent signal in cellular lipids",
+          "models": 2
+        },
+        {
+          "value": "fluorescent signal of lipid oxidation",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lipid",
+      "models": 3,
+      "others": [
+        {
+          "value": "cellular lipid",
+          "models": 1
+        },
+        {
+          "value": "cellular lipids",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "lipid peroxidation",
+      "models": 5,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 5,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "in_vitro",
+          "models": 4
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "medium",
+          "models": 3
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lipid",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "lipid peroxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0016168",
+      "check": "review_no_match",
+      "given_is": "chlorophyll binding",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

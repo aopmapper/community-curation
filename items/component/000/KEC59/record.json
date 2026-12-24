@@ -1,0 +1,90 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC59",
+  "kind": "component",
+  "published_as": "93be18f5-ea0f-5ade-8e19-2856bd19547c",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:3e6e2d744b90cb4a37604032fefbd0c8757b7b80be4aac6c1a4236b071c61904",
+  "ke": {
+    "id": "KE1670",
+    "title": "Lung cancer",
+    "edited": "2019-08-13",
+    "description": "Lung cancer is one of the most prevalent cancer in the world. This cancer occur mainly at the level of bronchial cells and affect more rarely at the level of alveoli. Lung cancer affects more men rather than women because of tabacco consumption (trend is reversing). This disease is at the first place on terms of mortality due to the late detection (Cancer League, WHO)."
+  },
+  "support": 8,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "lung",
+      "models": 5,
+      "others": [
+        {
+          "value": "bronchial cell",
+          "models": 2
+        },
+        {
+          "value": "bronchial cells",
+          "models": 2
+        },
+        {
+          "value": "alveolar cell",
+          "models": 1
+        },
+        {
+          "value": "alveolar cells",
+          "models": 1
+        },
+        {
+          "value": "alveolar epithelial cell",
+          "models": 1
+        },
+        {
+          "value": "alveoli",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "carcinogenesis",
+      "models": 2,
+      "others": [
+        {
+          "value": "cancer",
+          "models": 3
+        },
+        {
+          "value": "neoplasia",
+          "models": 3
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 8,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lung",
+      "given": "http://purl.obolibrary.org/obo/UBERON_0002096",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "carcinogenesis",
+      "given": "http://purl.obolibrary.org/obo/GO_0042531",
+      "check": "not_checked"
+    }
+  }
+}

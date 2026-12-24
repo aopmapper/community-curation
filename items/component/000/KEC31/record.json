@@ -1,0 +1,56 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC31",
+  "kind": "component",
+  "published_as": "316f9ddf-8cc1-549e-bbfb-aa1efd3899d8",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:92a7f2004b4297259909af3c3749b239be3d04eb1e1ba1e929ee2bc63b3ea3bc",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "support": 3,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "alveolar-capillary membrane",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "membrane permeability",
+      "models": 2,
+      "others": [
+        {
+          "value": "permeability",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "alveolar-capillary membrane",
+      "given": "http://purl.obolibrary.org/obo/UBERON_0002101",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "membrane permeability",
+      "given": "http://purl.obolibrary.org/obo/GO_0005514",
+      "check": "not_checked"
+    }
+  }
+}

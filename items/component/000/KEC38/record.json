@@ -1,0 +1,88 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC38",
+  "kind": "component",
+  "published_as": "746166b4-4313-5018-a6ea-86d644dd9e21",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:d9d6aab4c5a07330a1a8235bb33a5baef2135f4638d34cce8f9d7874009a752f",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "support": 6,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "plasma membrane",
+      "models": 5,
+      "others": [
+        {
+          "value": "lysosome",
+          "models": 3
+        },
+        {
+          "value": "clathrin",
+          "models": 2
+        },
+        {
+          "value": "clathrin-coated vesicle",
+          "models": 1
+        },
+        {
+          "value": "lysosomotropic agent",
+          "models": 1
+        },
+        {
+          "value": "vesicle",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 5,
+      "others": [
+        {
+          "value": "clathrin-mediated endocytosis",
+          "models": 3
+        },
+        {
+          "value": "endocytotic lysosomal uptake",
+          "models": 1
+        },
+        {
+          "value": "invagination",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 6,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "plasma membrane",
+      "given": "http://purl.obolibrary.org/obo/GO_0005634",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0016134",
+      "check": "not_checked"
+    }
+  }
+}

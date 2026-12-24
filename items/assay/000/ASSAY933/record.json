@@ -1,0 +1,132 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY933",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH160",
+    "name": "Atomic force microscopy",
+    "key_events": 2
+  },
+  "content_hash": "sha256:28ed908ef9362d28973be07c5936ddf4d0055f0f91948f9baf7f47ba6695cd71",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Atomic Force Microscopy (AFM) has also been used recently to demonstrate the interactions of nanomaterials with the cell membrane (Sahay et al., 2010)."
+  ],
+  "description": "Demonstrates interactions of nanomaterials with the cell membrane.",
+  "support": 4,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Atomic Force Microscopy",
+      "models": 1,
+      "others": [
+        {
+          "value": "Atomic Force Microscopy (AFM)",
+          "models": 3
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "nanomaterial-cell membrane interactions",
+      "models": 2,
+      "others": [
+        {
+          "value": "nanomaterial-cell membrane interaction",
+          "models": 1
+        },
+        {
+          "value": "nanomaterial-membrane interaction",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cell membrane",
+      "models": 4,
+      "others": []
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 3,
+      "others": [
+        {
+          "value": "nanomaterial interaction",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 2,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 1
+        },
+        {
+          "value": "morphological change",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "occurrence",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 2
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 4,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "cell membrane",
+      "given": "GO_0005886",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "cell membrane",
+      "given": "http://purl.obolibrary.org/obo/GO_0005886",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006897",
+      "check": "ok"
+    }
+  }
+}

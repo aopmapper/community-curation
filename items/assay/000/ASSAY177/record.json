@@ -1,0 +1,135 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY177",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH831",
+    "name": "H2DCF-DA fluorescence assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:9aded6eddeeae12e6cbad0e50c95ee0a0dcb667ac55eddc0dc365ea27aa256f7",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "Yuan, Yan, et al., (2013) described ROS monitoring by using H2-DCF-DA, a redox-sensitive fluorescent dye.",
+    "ROS generation was based on fluorescent intensity which was recorded by excitation at 504 nm and emission at 529 nm."
+  ],
+  "description": "Measures ROS generation by incubating cells with the redox-sensitive fluorescent dye H2DCF-DA and analyzing the resulting fluorescent intensity via flow cytometry.",
+  "support": 3,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "H2DCF-DA fluorescence assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "H2-DCF-DA assay",
+          "models": 1
+        },
+        {
+          "value": "H2-DCF-DA Flow Cytometry",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "fluorescent intensity",
+      "models": 3,
+      "others": []
+    },
+    "object": {
+      "value": "reactive oxygen species",
+      "models": 2,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "oxidative stress",
+      "models": 2,
+      "others": [
+        {
+          "value": "reactive oxygen species production",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "harvested cells"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "flow cytometry",
+      "given": "OBI_0001461",
+      "check": "review_ambiguous",
+      "given_is": "ELISA measuring epitope specific granzyme B release by T cells",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "reactive oxygen species",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_41311",
+      "check": "corrected",
+      "given_is": null,
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_26523",
+      "suggested_is": "reactive oxygen species"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidative stress",
+      "given": "http://purl.obolibrary.org/obo/GO_0006979",
+      "check": "review_close",
+      "given_is": "response to oxidative stress",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

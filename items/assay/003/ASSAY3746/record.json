@@ -1,0 +1,126 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3746",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH942",
+    "name": "Hydroxyproline assay",
+    "key_events": 3
+  },
+  "content_hash": "sha256:f8e15328c294d638f01dc86c167754a6812a04bc45e48881a178f4bf2ed3a5b0",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "quote": [
+    "Hydroxyproline is a non-proteinogenic amino acid formed by the prolyl-4-hydroxylase. Hydroxyproline is only found in collagen and thus, it serves as a direct measure of the amount of collagen present in cells or tissues. Colorimetric methods are readily available and have been extensively used to quantify collagen using this assay"
+  ],
+  "description": "Colorimetric methods to quantify collagen using the presence of hydroxyproline, a non-proteinogenic amino acid found only in collagen.",
+  "support": 3,
+  "models": [
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Hydroxyproline assay",
+      "models": 3,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "collagen content",
+      "models": 1,
+      "others": [
+        {
+          "value": "amount of collagen",
+          "models": 1
+        },
+        {
+          "value": "amount of collagen present in cells or tissues",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "collagen",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "collagen biosynthetic process",
+      "models": 1,
+      "others": [
+        {
+          "value": "collagen accumulation",
+          "models": 2
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "high",
+      "models": 1,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "hydroxyproline",
+      "given": "CHEBI_28872",
+      "check": "corrected",
+      "given_is": "o-toluate",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_24741",
+      "suggested_is": "hydroxyproline"
+    },
+    "kec_triple.biological_object": {
+      "name": "collagen",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_18268",
+      "check": "corrected",
+      "given_is": "D-glucurono-6,3-lactone",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_3815",
+      "suggested_is": "Collagen"
+    },
+    "kec_triple.biological_process": {
+      "name": "collagen biosynthetic process",
+      "given": "http://purl.obolibrary.org/obo/GO_0032990",
+      "check": "corrected",
+      "given_is": "obsolete cell part morphogenesis",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0032964",
+      "suggested_is": "collagen biosynthetic process"
+    }
+  }
+}

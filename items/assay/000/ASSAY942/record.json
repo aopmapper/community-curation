@@ -1,0 +1,153 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY942",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH708",
+    "name": "Fluorescence Correlation Spectroscopy (FCS)",
+    "key_events": 2
+  },
+  "content_hash": "sha256:54a271a3336ed8b9064ab870b8778245297e15ad84cf41db168f740e5c9b0a44",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Fluorescence Correlation Spectroscopy is a correlation analysis of fluctuation of the fluorescence intensity (Villamil Giraldo et al., 2016)."
+  ],
+  "description": "Analyzes fluctuations in fluorescence intensity to study molecular dynamics.",
+  "support": 6,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Fluorescence Correlation Spectroscopy",
+      "models": 5,
+      "others": [
+        {
+          "value": "Fluorescence Correlation Spectroscopy (FCS)",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "fluorescence intensity fluctuations",
+      "models": 2,
+      "others": [
+        {
+          "value": "fluorescence intensity fluctuation",
+          "models": 3
+        },
+        {
+          "value": "fluorescence intensity fluctuation correlation",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "fluorophore",
+      "models": 2,
+      "others": [
+        {
+          "value": "fluorescence",
+          "models": 1
+        },
+        {
+          "value": "fluorescently labeled molecule",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 1,
+      "others": [
+        {
+          "value": "diffusion",
+          "models": 1
+        },
+        {
+          "value": "intracellular trafficking",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "change",
+      "models": 1,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 2
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        },
+        {
+          "value": "high",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "fluorescence",
+      "given": "GO_0005886",
+      "check": "review_suggested",
+      "given_is": "plasma membrane",
+      "suggested": "http://purl.obolibrary.org/obo/PATO_0000018",
+      "suggested_is": "fluorescence"
+    },
+    "kec_triple.biological_object": {
+      "name": "fluorophore",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006897",
+      "check": "ok"
+    }
+  }
+}

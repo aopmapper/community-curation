@@ -1,0 +1,60 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC37",
+  "kind": "component",
+  "published_as": "4204bd12-487b-5b3e-bc7b-44c6f9047ce1",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:4fc2bdbef7dcf5f76d49fc43bacf6f931b7d262fc69ef9bddaf7e060ed891536",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "support": 3,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "poolside--Laguna-S-2.1-NVFP4"
+  ],
+  "fields": {
+    "object": {
+      "value": "E-cadherin",
+      "models": 3,
+      "others": [
+        {
+          "value": "Aquaporin-5",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "expression",
+      "models": 1,
+      "others": [
+        {
+          "value": "protein expression",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "E-cadherin",
+      "given": "http://purl.obolibrary.org/obo/PR_000004741",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "expression",
+      "given": null
+    }
+  }
+}

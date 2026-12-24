@@ -1,0 +1,108 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC1",
+  "kind": "component",
+  "published_as": "1703379f-da72-567d-8807-a3bcf18ff66c",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:b8b73ef99600a20ea4015fe12632e456230682e6d36c6b900a07ab287ee8a881",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "support": 10,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "collagen",
+      "models": 9,
+      "others": [
+        {
+          "value": "fibroblast",
+          "models": 3
+        },
+        {
+          "value": "extracellular matrix",
+          "models": 2
+        },
+        {
+          "value": "type I collagen",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "collagen synthesis",
+      "models": 2,
+      "others": [
+        {
+          "value": "collagen biosynthetic process",
+          "models": 4
+        },
+        {
+          "value": "collagen deposition",
+          "models": 3
+        },
+        {
+          "value": "extracellular matrix organization",
+          "models": 3
+        },
+        {
+          "value": "collagen metabolic process",
+          "models": 2
+        },
+        {
+          "value": "collagen accumulation",
+          "models": 1
+        },
+        {
+          "value": "collagen biosynthesis",
+          "models": 1
+        },
+        {
+          "value": "collagen fibril formation",
+          "models": 1
+        },
+        {
+          "value": "positive regulation of collagen biosynthetic process",
+          "models": 1
+        },
+        {
+          "value": "protein deposition",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 10,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "collagen",
+      "given": "http://purl.obolibrary.org/obo/PR_0000001",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "collagen synthesis",
+      "given": "http://purl.obolibrary.org/obo/GO_0008465",
+      "check": "not_checked"
+    }
+  }
+}

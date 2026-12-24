@@ -1,0 +1,117 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY4132",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH53",
+    "name": "acridine orange staining",
+    "key_events": 1
+  },
+  "content_hash": "sha256:60d913591a2c0adb41143ea66ab06157aab973c1752829d594412955d9405c92",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "quote": [
+    "Changes in morphology can be observed by using acridine orange (AO), a weak base that accumulates in the acidic compartment of the cell mainly composed of lysosomes.",
+    "This is followed by flow cytometry (Zhao et al., 2001), static cytofluometry or flow cytofluometry (Antunes et al., 2001)."
+  ],
+  "description": "This assay uses acridine orange (AO), a weak base that accumulates in acidic compartments, to visualize lysosomal morphology and acidification via fluorescence microscopy or flow cytometry.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "acridine orange staining",
+      "models": 2,
+      "others": [
+        {
+          "value": "Acridine Orange staining with flow cytometry",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "lysosomal acidification and morphology",
+      "models": 2,
+      "others": [
+        {
+          "value": "lysosomal acidity and morphology (red/green fluorescence ratio)",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lysosome",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "lysosomal acidification",
+      "models": 2,
+      "others": [
+        {
+          "value": "lysosome acidification",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lysosome",
+      "given": "GO_0005764",
+      "check": "ok"
+    },
+    "ontology_terms[1]": {
+      "name": "acridine orange",
+      "given": "CHEBI_22438",
+      "check": "corrected",
+      "given_is": "CHEBI_22438",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_51739",
+      "suggested_is": "acridine orange"
+    },
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0005764",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "lysosomal acidification",
+      "given": null
+    }
+  }
+}

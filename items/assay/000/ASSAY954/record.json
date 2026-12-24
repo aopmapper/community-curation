@@ -1,0 +1,161 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY954",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1986",
+    "name": "Transmission electron microscopy (TEM)",
+    "key_events": 4
+  },
+  "content_hash": "sha256:37de88eb26d3267464b0f2b66667656b8e1a2eb1fdb9b60f4824348459a6ea21",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Transmission electron microscopy (TEM) is an appropriate technique to use for visualizing NPs inside cells, since light microscopy fails to resolve them at a single particle level.",
+    "TEM is a microscopy technique in which a beam of electrons is transmitted through a specimen to form an image (Brandenberger et al., 2010; Villamil Giraldo et al., 2016)."
+  ],
+  "description": "TEM is used to visualize NPs inside cells, as light microscopy cannot resolve them at a single particle level.",
+  "support": 6,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Transmission electron microscopy (TEM)",
+      "models": 5,
+      "others": [
+        {
+          "value": "Electron Microscopy",
+          "models": 2
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "nanoparticle localization",
+      "models": 2,
+      "others": [
+        {
+          "value": "intracellular localization of nanoparticles",
+          "models": 1
+        },
+        {
+          "value": "nanomaterial localization",
+          "models": 1
+        },
+        {
+          "value": "NP cellular uptake/localization",
+          "models": 1
+        },
+        {
+          "value": "NP localization inside cells",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "nanoparticle",
+      "models": 4,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        },
+        {
+          "value": "nanomaterial",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "intracellular transport",
+      "models": 1,
+      "others": [
+        {
+          "value": "endocytosis",
+          "models": 3
+        },
+        {
+          "value": "cellular uptake",
+          "models": 1
+        },
+        {
+          "value": "intracellular localization",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "functional change",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 3
+        },
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "morphological change",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        },
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "nanoparticle",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "intracellular transport",
+      "given": "http://purl.obolibrary.org/obo/GO_0006646",
+      "check": "corrected",
+      "given_is": "phosphatidylethanolamine biosynthetic process",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0046907",
+      "suggested_is": "intracellular transport"
+    }
+  }
+}

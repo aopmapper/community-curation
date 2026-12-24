@@ -1,0 +1,199 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1286",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH2168",
+    "name": "γH2AX analysis",
+    "key_events": 1
+  },
+  "content_hash": "sha256:22f169ab30b03d276833f619f8abf5a9ee03945b46f81091cc29b4b84e0eca1b",
+  "ke": {
+    "id": "KE1669",
+    "title": "Increased, DNA damage and mutation",
+    "edited": "2019-08-13",
+    "description": "DNA damages are alteration of the DNA backbone including abasic site, single or double strand breaks or inter-strand crosslinks. These damages could be recognized and repaired by specialized enzymes. However, if damages persist, mutation in the DNA sequences can occur. Unlike DNA damages, DNA mutations when both strands are modified cannot be repaired and are heritable. Mutations affect the genotype and could affect phenotype. Different mechanisms are implicated in DNA damage such as oxidative burst, DNA repair dysfunction or centrosome amplification and chromosome instability [1]."
+  },
+  "quote": [
+    "γH2AX for the analysis of DNA strand breaks"
+  ],
+  "description": "An assay used to analyze DNA strand breaks by measuring the phosphorylation of the histone variant H2AX.",
+  "support": 7,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "γH2AX analysis",
+      "models": 1,
+      "others": [
+        {
+          "value": "γH2AX",
+          "models": 3
+        },
+        {
+          "value": "γH2AX assay",
+          "models": 3
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "DNA strand breaks",
+      "models": 6,
+      "others": [
+        {
+          "value": "DNA double-strand breaks",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "DNA",
+      "models": 7,
+      "others": []
+    },
+    "process": {
+      "value": "DNA damage",
+      "models": 3,
+      "others": [
+        {
+          "value": "DNA repair",
+          "models": 2
+        },
+        {
+          "value": "DNA damage response",
+          "models": 1
+        },
+        {
+          "value": "DNA strand break",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 1,
+      "others": [
+        {
+          "value": "increased",
+          "models": 5
+        },
+        {
+          "value": "decreased",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 1,
+      "others": [
+        {
+          "value": "increase",
+          "models": 6
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 5,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "guideline": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": "not specified",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 6,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "DNA strand break",
+      "given": "GO_0006246",
+      "check": "review_no_match",
+      "given_is": "dTDP catabolic process",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "DNA",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_35221",
+      "check": "review_ambiguous",
+      "given_is": "antimetabolite",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "DNA damage",
+      "given": "http://purl.obolibrary.org/obo/GO_0006246",
+      "check": "review_no_match",
+      "given_is": "dTDP catabolic process",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

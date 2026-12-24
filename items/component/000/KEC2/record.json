@@ -1,0 +1,66 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC2",
+  "kind": "component",
+  "published_as": "82d99f22-a37d-5c96-9842-cf01aafdcc97",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:c2b7ef5703f2454fe8287809dfa292a2dd1e8de72a73bf23dc66680a7739fa30",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "support": 4,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "collagen",
+      "models": 2,
+      "others": [
+        {
+          "value": "extracellular matrix",
+          "models": 1
+        },
+        {
+          "value": "type I collagen",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "collagen catabolic process",
+      "models": 3,
+      "others": [
+        {
+          "value": "collagen catabolism",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "collagen",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_17879",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "collagen catabolic process",
+      "given": "http://purl.obolibrary.org/obo/GO_0030574",
+      "check": "not_checked"
+    }
+  }
+}

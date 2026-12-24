@@ -1,0 +1,195 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY183",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1517",
+    "name": "Photocolorimetric ROS assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:c90e5b673e7482de53928911fe858e02bd5f6c78ec7c7e694e6b07cf7bd2ef77",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "On the basis of the pathogenesis of drug-induced phototoxicity, a reactive oxygen species (ROS) assay was proposed to evaluate the phototoxic risk of chemicals. The ROS assay can monitor generation of ROS, such as singlet oxygen and superoxide, from photoirradiated chemicals, and the ROS data can be used to evaluate the photoreactivity of chemicals (Onoue et al. , 2014, Onoue et al. , 2013, Onoue and Tsuda, 2006). The ROS assay is a recommended approach by guidelines to evaluate the phototoxic risk of chemicals (ICH, 2014, PCPC, 2014)."
+  ],
+  "description": "Measures ROS generation from photoirradiated chemicals to evaluate phototoxic risk, as recommended by guidelines.",
+  "support": 6,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Photocolorimetric ROS assay",
+      "models": 2,
+      "others": [
+        {
+          "value": "Photocolorimetric assay",
+          "models": 2
+        },
+        {
+          "value": "Fluorescent probe ROS detection",
+          "models": 1
+        },
+        {
+          "value": "phototoxicity ROS assay",
+          "models": 1
+        },
+        {
+          "value": "ROS assay",
+          "models": 1
+        },
+        {
+          "value": "ROS phototoxic risk assay",
+          "models": 1
+        },
+        {
+          "value": "ROS phototoxicity assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "ROS generation",
+      "models": 3,
+      "others": [
+        {
+          "value": "ROS generation (singlet oxygen, superoxide)",
+          "models": 2
+        },
+        {
+          "value": "ROS",
+          "models": 1
+        },
+        {
+          "value": "ROS generation (photocolorimetric signal)",
+          "models": 1
+        },
+        {
+          "value": "ROS generation from photoirradiated chemicals",
+          "models": 1
+        },
+        {
+          "value": "ROS levels",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "reactive oxygen species",
+      "models": 5,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        },
+        {
+          "value": "chemical",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "oxidative stress",
+      "models": 5,
+      "others": [
+        {
+          "value": "generation",
+          "models": 1
+        },
+        {
+          "value": "photoreaction",
+          "models": 1
+        },
+        {
+          "value": "ROS generation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 6,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 6,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "guideline": {
+      "value": "ICH, 2014; PCPC, 2014",
+      "models": 3,
+      "others": [
+        {
+          "value": "ICH 2014, PCPC 2014",
+          "models": 1
+        },
+        {
+          "value": "ICH, 2014, PCPC, 2014",
+          "models": 1
+        },
+        {
+          "value": "ICH, PCPC",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 4
+        },
+        {
+          "value": "high",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "reactive oxygen species",
+      "given": "CHEBI_26523",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "reactive oxygen species",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_26523",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidative stress",
+      "given": "http://purl.obolibrary.org/obo/GO_0006979",
+      "check": "review_close",
+      "given_is": "response to oxidative stress",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

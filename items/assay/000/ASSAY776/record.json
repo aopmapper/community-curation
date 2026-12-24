@@ -1,0 +1,190 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY776",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH2000",
+    "name": "Trypan Blue Exclusion",
+    "key_events": 4
+  },
+  "content_hash": "sha256:517eb56dab5d87f8ba426fc47dbab2188b5e7dab9f11f054d8040d7a5d8fb920",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "quote": [
+    "Cellular viability or cytotoxicity assays are the most commonly used endpoints to assess the leaky or compromised cell membrane. The most commonly employed method is the trypan blue exclusion assay – a dye exclusion assay where cells with intact membrane do not permit entry of the dye into cells and thus remain clear, whereas the dye diffuses into cells with damaged membrane turning them to blue colour."
+  ],
+  "description": "A dye exclusion assay where cells with intact membranes remain clear, while cells with damaged membranes take up the dye and turn blue, indicating cytotoxicity.",
+  "support": 6,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Trypan blue exclusion assay",
+      "models": 5,
+      "others": [
+        {
+          "value": "trypan blue exclusion",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "cell viability",
+      "models": 4,
+      "others": [
+        {
+          "value": "cellular viability or cytotoxicity",
+          "models": 1
+        },
+        {
+          "value": "number of viable (unstained) cells",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cell membrane",
+      "models": 5,
+      "others": [
+        {
+          "value": "plasma membrane",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "cell death",
+      "models": 1,
+      "others": [
+        {
+          "value": "cytotoxicity",
+          "models": 2
+        },
+        {
+          "value": "membrane integrity",
+          "models": 2
+        },
+        {
+          "value": "cell viability",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 1,
+      "others": [
+        {
+          "value": "decreased",
+          "models": 3
+        },
+        {
+          "value": "morphological change",
+          "models": 1
+        },
+        {
+          "value": "pathological",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 6,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "cell_types": {
+      "value": [
+        "alveolar macrophages",
+        "dendritic cells",
+        "epithelial cells",
+        "neutrophils"
+      ],
+      "models": 4,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/CL_0000232",
+            "http://purl.obolibrary.org/obo/CL_0000234",
+            "http://purl.obolibrary.org/obo/CL_0000066",
+            "http://purl.obolibrary.org/obo/CL_0000127"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "human",
+            "experimental animals"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "low",
+          "models": 2
+        },
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "cell membrane",
+      "given": "CL:0005099",
+      "check": "review_suggested",
+      "given_is": null,
+      "suggested": "http://purl.obolibrary.org/obo/GO_0005886",
+      "suggested_is": "plasma membrane"
+    },
+    "kec_triple.biological_process": {
+      "name": "cell death",
+      "given": "GO:0008219",
+      "check": "ok"
+    }
+  }
+}

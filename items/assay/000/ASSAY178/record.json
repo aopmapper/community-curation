@@ -1,0 +1,142 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY178",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1145",
+    "name": "lipid peroxidation assay",
+    "key_events": 3
+  },
+  "content_hash": "sha256:a3051ded39955f4519892370765c47a62e425d7bd56b398732c1f4058be3d894",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "Lipid peroxidation (LPO) can be measured as an indicator of oxidative stress damage Yen, Cheng Chien, et al., (2013)."
+  ],
+  "description": "Measures lipid peroxidation as an indicator of oxidative stress damage.",
+  "support": 5,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "lipid peroxidation assay",
+      "models": 3,
+      "others": [
+        {
+          "value": "Lipid peroxidation (LPO) assay",
+          "models": 2
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "lipid peroxidation",
+      "models": 3,
+      "others": [
+        {
+          "value": "lipid peroxidation levels",
+          "models": 1
+        },
+        {
+          "value": "lipid peroxidation products (e.g., MDA)",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lipid",
+      "models": 3,
+      "others": [
+        {
+          "value": "lipid peroxidation products",
+          "models": 1
+        },
+        {
+          "value": "lipids",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "oxidation",
+      "models": 1,
+      "others": [
+        {
+          "value": "lipid peroxidation",
+          "models": 3
+        },
+        {
+          "value": "oxidative stress",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": [
+        {
+          "value": "pathological",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 5,
+      "others": []
+    },
+    "method_type": {
+      "value": "not_specified",
+      "models": 3,
+      "others": [
+        {
+          "value": "in_vitro",
+          "models": 2
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 5,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lipid peroxidation",
+      "given": "GO_0032934",
+      "check": "review_no_match",
+      "given_is": "sterol binding",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "lipid",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_36009",
+      "check": "corrected",
+      "given_is": "omega-6 fatty acid",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_18059",
+      "suggested_is": "lipid"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0042441",
+      "check": "review_no_match",
+      "given_is": "eye pigment metabolic process",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

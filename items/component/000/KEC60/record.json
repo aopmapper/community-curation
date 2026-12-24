@@ -1,0 +1,64 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC60",
+  "kind": "component",
+  "published_as": "f60e592c-cd63-57c4-ad46-9ff10b1a0f48",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:03d8d24c6ed719505e455dddf99ca3c2302f697abc87a93d3235e2c6a7b0c19b",
+  "ke": {
+    "id": "KE1670",
+    "title": "Lung cancer",
+    "edited": "2019-08-13",
+    "description": "Lung cancer is one of the most prevalent cancer in the world. This cancer occur mainly at the level of bronchial cells and affect more rarely at the level of alveoli. Lung cancer affects more men rather than women because of tabacco consumption (trend is reversing). This disease is at the first place on terms of mortality due to the late detection (Cancer League, WHO)."
+  },
+  "support": 3,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
+  ],
+  "fields": {
+    "object": {
+      "value": "bronchial epithelial cell",
+      "models": 2,
+      "others": [
+        {
+          "value": "alveolar epithelial cell",
+          "models": 2
+        },
+        {
+          "value": "alveolar cells",
+          "models": 1
+        },
+        {
+          "value": "bronchial cells",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "cell proliferation",
+      "models": 3,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "bronchial epithelial cell",
+      "given": "http://purl.obolibrary.org/obo/CL_0000094",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "cell proliferation",
+      "given": "http://purl.obolibrary.org/obo/GO_0008283",
+      "check": "not_checked"
+    }
+  }
+}

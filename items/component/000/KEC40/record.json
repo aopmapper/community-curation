@@ -1,0 +1,61 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC40",
+  "kind": "component",
+  "published_as": "550026bd-0dde-5ddc-b74d-292da019150a",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:edadc26ab7142496d7587767faddd03ff9eb91dca47b43f5d77af8360b0f25e3",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "support": 4,
+  "models": [
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "plasma membrane",
+      "models": 2,
+      "others": [
+        {
+          "value": "Lysosome",
+          "models": 2
+        },
+        {
+          "value": "vesicle",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 4,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "plasma membrane",
+      "given": "http://purl.obolibrary.org/obo/GO_0005886",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006897",
+      "check": "not_checked"
+    }
+  }
+}

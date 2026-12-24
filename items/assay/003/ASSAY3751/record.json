@@ -1,0 +1,128 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3751",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1555",
+    "name": "Precision cut tissue slices (ex vivo)",
+    "key_events": 1
+  },
+  "content_hash": "sha256:1f249f9a1ccabc18979cad3ab6c0d161c3ad5055aa957de3c08cba827390f7c0",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "quote": [
+    "Ex vivo precision cut tissue slices Precision cut tissue slices mimic the whole organ response and allow histological assessment, an endpoint of interest in regulatory decision making."
+  ],
+  "description": "Prepares thin slices of tissue that maintain organ-like architecture, enabling histological assessment of collagen deposition as an endpoint for regulatory decision-making.",
+  "support": 3,
+  "models": [
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Precision cut tissue slices (ex vivo)",
+      "models": 1,
+      "others": [
+        {
+          "value": "Ex vivo precision cut tissue slices",
+          "models": 1
+        },
+        {
+          "value": "Precision cut tissue slices",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "histological assessment of collagen in tissue slices",
+      "models": 1,
+      "others": [
+        {
+          "value": "collagen content",
+          "models": 1
+        },
+        {
+          "value": "tissue-level collagen accumulation (histological assessment)",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "collagen type I",
+      "models": 1,
+      "others": [
+        {
+          "value": "collagen",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "collagen biosynthetic process",
+      "models": 2,
+      "others": [
+        {
+          "value": "collagen biosynthesis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "ex_vivo",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "tissue"
+      ],
+      "models": 1,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "collagen type I",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "collagen biosynthetic process",
+      "given": "http://purl.obolibrary.org/obo/GO_0032964",
+      "check": "ok"
+    }
+  }
+}

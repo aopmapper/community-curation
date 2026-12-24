@@ -1,0 +1,166 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1126",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1752",
+    "name": "SDS-PAGE",
+    "key_events": 1
+  },
+  "content_hash": "sha256:d8437e0d9bf4416a38fd8a1a2b0ea013f905520cffc52e4cc1ff25c216793740",
+  "ke": {
+    "id": "KE1595",
+    "title": "Oxidation/denatuation of membrane proteins",
+    "edited": "2019-07-04",
+    "description": "Reactive oxygen species yielded from photoactivated chemicals can cause cross-linking of proteins and oxidation of sulfydryl groups resulting in disulfide cross-links (Dalle Carbonare and Pathak, 1992)."
+  },
+  "quote": [
+    "sodium dodecylsulfate polyacrylamide gel electrophoresis (SDS-PAGE) and other gel electrophoresis methodologies can detect denaturation of proteins"
+  ],
+  "description": "Detects denaturation of proteins using sodium dodecylsulfate polyacrylamide gel electrophoresis.",
+  "support": 10,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "SDS-PAGE",
+      "models": 10,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "protein denaturation",
+      "models": 10,
+      "others": []
+    },
+    "object": {
+      "value": "membrane protein",
+      "models": 5,
+      "others": [
+        {
+          "value": "protein",
+          "models": 3
+        },
+        {
+          "value": "membrane proteins",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "protein denaturation",
+      "models": 7,
+      "others": [
+        {
+          "value": "protein folding",
+          "models": 2
+        },
+        {
+          "value": "protein unfolding",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "abnormal",
+      "models": 2,
+      "others": [
+        {
+          "value": "disrupted",
+          "models": 3
+        },
+        {
+          "value": "functional change",
+          "models": 2
+        },
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "increased",
+          "models": 1
+        },
+        {
+          "value": "pathological",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 6
+        },
+        {
+          "value": "increase",
+          "models": 3
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 10,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 4
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "sodium dodecyl sulfate polyacrylamide gel electrophoresis",
+      "given": "OBI_0000368",
+      "check": "review_suggested",
+      "given_is": "record function",
+      "suggested": "http://purl.obolibrary.org/obo/CHMO_0001027",
+      "suggested_is": "sodium dodecyl sulfate polyacrylamide gel electrophoresis"
+    },
+    "ontology_terms[1]": {
+      "name": "protein denaturation",
+      "given": "GO_0034620",
+      "check": "corrected",
+      "given_is": "cellular response to unfolded protein",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0030164",
+      "suggested_is": "protein denaturation"
+    },
+    "kec_triple.biological_object": {
+      "name": "membrane protein",
+      "given": "http://purl.obolibrary.org/obo/GO_0016021",
+      "check": "review_suggested",
+      "given_is": "GO_0016021",
+      "suggested": "http://www.bioassayontology.org/bao#BAO_0000367",
+      "suggested_is": "membrane protein"
+    },
+    "kec_triple.biological_process": {
+      "name": "protein denaturation",
+      "given": "http://purl.obolibrary.org/obo/GO_0034620",
+      "check": "corrected",
+      "given_is": "cellular response to unfolded protein",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0030164",
+      "suggested_is": "protein denaturation"
+    }
+  }
+}

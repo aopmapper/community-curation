@@ -1,0 +1,432 @@
+{
+  "format": "sciwalk-draft-5",
+  "title": "ASSAY754",
+  "nodes": [
+    {
+      "kind": "thing",
+      "id": "record-v1",
+      "date": "2026-07-01",
+      "label": "ASSAY754 as extracted, release 2026-07-01"
+    },
+    {
+      "kind": "question",
+      "id": "q-record-v1",
+      "date": "2026-07-01",
+      "label": "Is ASSAY754 right as extracted?",
+      "alternatives": [
+        {
+          "id": "record-v1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-1",
+      "date": "2026-07-01",
+      "label": "assay_name: immunohistochemistry"
+    },
+    {
+      "kind": "question",
+      "id": "q-assay-name-v1",
+      "date": "2026-07-01",
+      "label": "What is the assay called? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "assay-name-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-1",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: presence of immune cells producing proinflammatory mediators"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-2",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: immune cell presence"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-3",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: immune cell presence and mediator production"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-4",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: immune cell types and pro-inflammatory mediators"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-5",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: immune cell types producing pro-inflammatory mediators"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-6",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: presence and localization of pro-inflammatory mediators"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-7",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: presence of pro-inflammatory mediator producing cells"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-8",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: presence of pro-inflammatory mediators and producing immune cells"
+    },
+    {
+      "kind": "question",
+      "id": "q-measured-endpoint-v1",
+      "date": "2026-07-01",
+      "label": "What does the assay measure? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "measured-endpoint-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-4",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-5",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-6",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-7",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-8",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-1",
+      "date": "2026-07-01",
+      "label": "object: immune cell"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-2",
+      "date": "2026-07-01",
+      "label": "object: immune cells"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-3",
+      "date": "2026-07-01",
+      "label": "object: macrophage"
+    },
+    {
+      "kind": "question",
+      "id": "q-object-v1",
+      "date": "2026-07-01",
+      "label": "What is the change about (object)? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "object-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-1",
+      "date": "2026-07-01",
+      "label": "process: immune response"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-2",
+      "date": "2026-07-01",
+      "label": "process: inflammatory response"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-3",
+      "date": "2026-07-01",
+      "label": "process: inflammation"
+    },
+    {
+      "kind": "question",
+      "id": "q-process-v1",
+      "date": "2026-07-01",
+      "label": "Which process changes? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "process-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-1",
+      "date": "2026-07-01",
+      "label": "action: increased"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-2",
+      "date": "2026-07-01",
+      "label": "action: occurrence"
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-3",
+      "date": "2026-07-01",
+      "label": "action: change"
+    },
+    {
+      "kind": "question",
+      "id": "q-action-v1",
+      "date": "2026-07-01",
+      "label": "How does it change? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "action-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "action-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-1",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: increase"
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-2",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: change"
+    },
+    {
+      "kind": "question",
+      "id": "q-endpoint-direction-v1",
+      "date": "2026-07-01",
+      "label": "In which direction does the endpoint go? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "endpoint-direction-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "endpoint-direction-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-1",
+      "date": "2026-07-01",
+      "label": "method_type: in_vivo"
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-2",
+      "date": "2026-07-01",
+      "label": "method_type: not_specified"
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-3",
+      "date": "2026-07-01",
+      "label": "method_type: ex_vivo"
+    },
+    {
+      "kind": "question",
+      "id": "q-method-type-v1",
+      "date": "2026-07-01",
+      "label": "What type of method is it? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "method-type-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "method-type-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "method-type-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-2",
+      "date": "2026-07-01",
+      "label": "organ_tissue: lung"
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-3",
+      "date": "2026-07-01",
+      "label": "organ_tissue: tissue"
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-4",
+      "date": "2026-07-01",
+      "label": "organ_tissue: lung; other tissues"
+    },
+    {
+      "kind": "question",
+      "id": "q-organ-tissue-v1",
+      "date": "2026-07-01",
+      "label": "Which organ or tissue? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "organ-tissue-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "organ-tissue-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "organ-tissue-v1-4",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "cell-types-v1-2",
+      "date": "2026-07-01",
+      "label": "cell_types: immune cell types"
+    },
+    {
+      "kind": "thing",
+      "id": "cell-types-v1-3",
+      "date": "2026-07-01",
+      "label": "cell_types: immune cells"
+    },
+    {
+      "kind": "question",
+      "id": "q-cell-types-v1",
+      "date": "2026-07-01",
+      "label": "Which cell types? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "cell-types-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "cell-types-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-2",
+      "date": "2026-07-01",
+      "label": "species: human"
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-3",
+      "date": "2026-07-01",
+      "label": "species: mouse; rat; human"
+    },
+    {
+      "kind": "question",
+      "id": "q-species-v1",
+      "date": "2026-07-01",
+      "label": "Which species? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "species-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "species-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-1",
+      "date": "2026-07-01",
+      "label": "throughput: low"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-2",
+      "date": "2026-07-01",
+      "label": "throughput: not_specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-throughput-v1",
+      "date": "2026-07-01",
+      "label": "What is the throughput? (ASSAY754)",
+      "alternatives": [
+        {
+          "id": "throughput-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

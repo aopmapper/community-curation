@@ -1,0 +1,432 @@
+{
+  "format": "sciwalk-draft-5",
+  "title": "ASSAY3753",
+  "nodes": [
+    {
+      "kind": "thing",
+      "id": "record-v1",
+      "date": "2026-07-01",
+      "label": "ASSAY3753 as extracted, release 2026-07-01"
+    },
+    {
+      "kind": "question",
+      "id": "q-record-v1",
+      "date": "2026-07-01",
+      "label": "Is ASSAY3753 right as extracted?",
+      "alternatives": [
+        {
+          "id": "record-v1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-1",
+      "date": "2026-07-01",
+      "label": "assay_name: Real-time polymerase chain reaction"
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-2",
+      "date": "2026-07-01",
+      "label": "assay_name: real-time PCR"
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-3",
+      "date": "2026-07-01",
+      "label": "assay_name: qPCR"
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-4",
+      "date": "2026-07-01",
+      "label": "assay_name: RT-PCR"
+    },
+    {
+      "kind": "thing",
+      "id": "assay-name-v1-5",
+      "date": "2026-07-01",
+      "label": "assay_name: RT-qPCR"
+    },
+    {
+      "kind": "question",
+      "id": "q-assay-name-v1",
+      "date": "2026-07-01",
+      "label": "What is the assay called? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "assay-name-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "assay-name-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "assay-name-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "assay-name-v1-4",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "assay-name-v1-5",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-1",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: alpha1(I) collagen mRNA levels"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-2",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: alpha1(I) collagen mRNA expression"
+    },
+    {
+      "kind": "thing",
+      "id": "measured-endpoint-v1-3",
+      "date": "2026-07-01",
+      "label": "measured_endpoint: alpha1(I) collagen mRNA level"
+    },
+    {
+      "kind": "question",
+      "id": "q-measured-endpoint-v1",
+      "date": "2026-07-01",
+      "label": "What does the assay measure? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "measured-endpoint-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "measured-endpoint-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-1",
+      "date": "2026-07-01",
+      "label": "object: collagen type I mRNA"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-2",
+      "date": "2026-07-01",
+      "label": "object: alpha1(I) collagen mRNA"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-3",
+      "date": "2026-07-01",
+      "label": "object: collagen mRNA"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-4",
+      "date": "2026-07-01",
+      "label": "object: collagen type I"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-5",
+      "date": "2026-07-01",
+      "label": "object: collagen type I alpha 1 chain"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-6",
+      "date": "2026-07-01",
+      "label": "object: collagen type I alpha1 chain"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-7",
+      "date": "2026-07-01",
+      "label": "object: collagen type I alpha1 chain mRNA"
+    },
+    {
+      "kind": "question",
+      "id": "q-object-v1",
+      "date": "2026-07-01",
+      "label": "What is the change about (object)? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "object-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-4",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-5",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-6",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-7",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-1",
+      "date": "2026-07-01",
+      "label": "process: collagen biosynthetic process"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-2",
+      "date": "2026-07-01",
+      "label": "process: transcription"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-3",
+      "date": "2026-07-01",
+      "label": "process: gene expression"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-4",
+      "date": "2026-07-01",
+      "label": "process: collagen biosynthesis"
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-5",
+      "date": "2026-07-01",
+      "label": "process: collagen metabolic process"
+    },
+    {
+      "kind": "question",
+      "id": "q-process-v1",
+      "date": "2026-07-01",
+      "label": "Which process changes? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "process-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-4",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "process-v1-5",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-1",
+      "date": "2026-07-01",
+      "label": "action: increased"
+    },
+    {
+      "kind": "question",
+      "id": "q-action-v1",
+      "date": "2026-07-01",
+      "label": "How does it change? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "action-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-1",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: increase"
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-2",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: change"
+    },
+    {
+      "kind": "thing",
+      "id": "endpoint-direction-v1-3",
+      "date": "2026-07-01",
+      "label": "endpoint_direction: not_specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-endpoint-direction-v1",
+      "date": "2026-07-01",
+      "label": "In which direction does the endpoint go? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "endpoint-direction-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "endpoint-direction-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "endpoint-direction-v1-3",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "method-type-v1-1",
+      "date": "2026-07-01",
+      "label": "method_type: in_vitro"
+    },
+    {
+      "kind": "question",
+      "id": "q-method-type-v1",
+      "date": "2026-07-01",
+      "label": "What type of method is it? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "method-type-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "organ-tissue-v1-2",
+      "date": "2026-07-01",
+      "label": "organ_tissue: not specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-organ-tissue-v1",
+      "date": "2026-07-01",
+      "label": "Which organ or tissue? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "organ-tissue-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "cell-types-v1-2",
+      "date": "2026-07-01",
+      "label": "cell_types: not specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-cell-types-v1",
+      "date": "2026-07-01",
+      "label": "Which cell types? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "cell-types-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "species-v1-2",
+      "date": "2026-07-01",
+      "label": "species: not specified"
+    },
+    {
+      "kind": "question",
+      "id": "q-species-v1",
+      "date": "2026-07-01",
+      "label": "Which species? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "species-v1-2",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-1",
+      "date": "2026-07-01",
+      "label": "throughput: medium"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-2",
+      "date": "2026-07-01",
+      "label": "throughput: not_specified"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-3",
+      "date": "2026-07-01",
+      "label": "throughput: high"
+    },
+    {
+      "kind": "thing",
+      "id": "throughput-v1-4",
+      "date": "2026-07-01",
+      "label": "throughput: low"
+    },
+    {
+      "kind": "question",
+      "id": "q-throughput-v1",
+      "date": "2026-07-01",
+      "label": "What is the throughput? (ASSAY3753)",
+      "alternatives": [
+        {
+          "id": "throughput-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "throughput-v1-4",
+          "added": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

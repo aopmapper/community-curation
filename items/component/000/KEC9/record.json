@@ -1,0 +1,60 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC9",
+  "kind": "component",
+  "published_as": "66e05a49-b740-5cb9-b32a-84a8eb90d0a0",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:88976d76acb7e9191af474e6e1df12662d5a395cd678bfceb03909d5c3e50104",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "support": 2,
+  "models": [
+    "google--gemma-3-27b-it",
+    "poolside--Laguna-S-2.1-NVFP4"
+  ],
+  "fields": {
+    "object": {
+      "value": "glutathione",
+      "models": 1,
+      "others": [
+        {
+          "value": "GSH",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "oxidative stress response",
+      "models": 1,
+      "others": [
+        {
+          "value": "antioxidant activity",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "glutathione",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_17478",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidative stress response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006979",
+      "check": "not_checked"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1275",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1043",
+    "name": "In vivo rodent phagocytosis and clearance assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:12830619cf2c93157ff04284b9bd4163d87240f22f239d876491a7ce5d0ecd84",
+  "ke": {
+    "id": "KE1668",
+    "title": "Frustrated phagocytosis",
+    "edited": "2022-09-16",
+    "description": "Phagocytosis is the first line of defence of the organism against foreign matter and therefore is essential for the maintenance of the homeostasis [1]. This process, mainly performed by macrophages, is dividing in two steps, first after recognition and internalization of the foreign matter, the phagosome is formed, and second, this structure is mature in a degradative compartment [1]. In the lung tissue, macrophages located in the alveolar space are involved in the clearance of foreign matter inhaled."
+  },
+  "quote": [
+    "or in vivo after exposure of rodents to different type of high aspect ratio nanoparticles and analysis of the remaining quantity of material in the body or the ability of macrophages to phagocyte foreign matter."
+  ],
+  "description": "Evaluation of macrophage phagocytosis ability and remaining nanoparticle quantity in the body after in vivo exposure of rodents to high aspect ratio nanoparticles.",
+  "support": 2,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "In vivo rodent phagocytosis and clearance assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "in vivo phagocytosis analysis",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "Remaining quantity of material in the body / ability of macrophages to phagocyte foreign matter",
+      "models": 1,
+      "others": [
+        {
+          "value": "remaining quantity of material / phagocytic ability",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "macrophage",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 2,
+      "others": []
+    },
+    "cell_types": {
+      "value": [
+        "macrophages"
+      ],
+      "models": 2,
+      "others": []
+    },
+    "species": {
+      "value": [
+        "rodents"
+      ],
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "phagocytosis",
+      "given": "GO_0006909",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "macrophage",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006909",
+      "check": "ok"
+    }
+  }
+}

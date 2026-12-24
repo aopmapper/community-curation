@@ -1,0 +1,117 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY935",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH427",
+    "name": "Confocal Laser Scanning Microscopy",
+    "key_events": 1
+  },
+  "content_hash": "sha256:84b6d252abaa5f3f1aaea0eea6a1c94d93c380e34c31fe7b47d32f8c6e2a0615",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Evaluation of NP cellular uptake by confocal laser scanning microscopy (CLSM).",
+    "CLSM combines high-resolution optical imaging with depth selectivity which allows optical sectioning.",
+    "The CLSM works by passing a laser beam through a light source aperture which is focused by an objective lens into a small area on the surface of the sample and an image is built up pixel-by-pixel by collecting the emitted photons from the fluorophores in the sample (Harush-Frenkel et al., 2006; Zhang and Monteiro-Riviere, 2009)."
+  ],
+  "description": "CLSM combines high-resolution optical imaging with depth selectivity to build an image pixel-by-pixel from emitted photons.",
+  "support": 2,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Confocal laser scanning microscopy (CLSM)",
+      "models": 1,
+      "others": [
+        {
+          "value": "Confocal microscopy",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "fluorescence emission",
+      "models": 1,
+      "others": [
+        {
+          "value": "fluorescence distribution or FRET",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "fluorophore",
+      "models": 1,
+      "others": [
+        {
+          "value": "nanomaterial",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "cellular uptake",
+      "models": 1,
+      "others": [
+        {
+          "value": "intracellular trafficking",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "functional change",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "low",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "fluorophore",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "cellular uptake",
+      "given": "GO:0006629",
+      "check": "review_no_match",
+      "given_is": "lipid metabolic process",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

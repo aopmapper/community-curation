@@ -1,0 +1,129 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY182",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1458",
+    "name": "p-methoxy-phenol derivative fluorescent probe",
+    "key_events": 1
+  },
+  "content_hash": "sha256:2f213d7ecaaa65be307d0a7c92433ca5a3af960ab396f9e966d2d94a5133bcbf",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "ROS can be detected by fluorescent probes such as p-methoxy-phenol derivative [Ashoka et al., 2020]."
+  ],
+  "description": "Detects ROS using a specific fluorescent probe, p-methoxy-phenol derivative.",
+  "support": 4,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "p-methoxy-phenol derivative fluorescent probe",
+      "models": 3,
+      "others": [
+        {
+          "value": "p-methoxy-phenol derivative",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "ROS levels",
+      "models": 1,
+      "others": [
+        {
+          "value": "ROS detection",
+          "models": 1
+        },
+        {
+          "value": "ROS detection via fluorescence",
+          "models": 1
+        },
+        {
+          "value": "ROS via fluorescent probe",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "reactive oxygen species",
+      "models": 4,
+      "others": []
+    },
+    "process": {
+      "value": "oxidative stress",
+      "models": 3,
+      "others": [
+        {
+          "value": "ROS generation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 4,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "reactive oxygen species",
+      "given": "CHEBI_26523",
+      "check": "ok"
+    },
+    "ontology_terms[1]": {
+      "name": "fluorescence microscopy",
+      "given": "OBI_0000218",
+      "check": "review_ambiguous",
+      "given_is": "investigation results report",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "reactive oxygen species",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_26523",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidative stress",
+      "given": "http://purl.obolibrary.org/obo/GO_0006979",
+      "check": "review_close",
+      "given_is": "response to oxidative stress",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

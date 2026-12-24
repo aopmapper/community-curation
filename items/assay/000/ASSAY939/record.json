@@ -1,0 +1,136 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY939",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH492",
+    "name": "Density gradient subcellular fractionation",
+    "key_events": 1
+  },
+  "content_hash": "sha256:d3b3a8d884df5adc39e62a7335c3a284731b9e5e10750bc5daac5982a3d9ded5",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "We describe a single-step density gradient subcellular fractionation method combined with fluorescent detection analysis that provides a new tool for characterisation of endocytic traffic of polymer therapeutics for an understanding of intracellular trafficking pathways"
+  ],
+  "description": "A single-step method combined with fluorescent detection to characterize endocytic traffic and intracellular trafficking pathways.",
+  "support": 3,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Density gradient subcellular fractionation",
+      "models": 3,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "endocytic traffic/intracellular trafficking",
+      "models": 1,
+      "others": [
+        {
+          "value": "endocytic traffic",
+          "models": 1
+        },
+        {
+          "value": "endocytic traffic distribution",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "polymer therapeutics",
+      "models": 1,
+      "others": [
+        {
+          "value": "endocytic vesicle",
+          "models": 1
+        },
+        {
+          "value": "polymer therapeutic",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "intracellular trafficking",
+      "models": 2,
+      "others": [
+        {
+          "value": "endocytic traffic",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "functional change",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 2
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "intracellular trafficking",
+      "given": "GO_0051012",
+      "check": "review_no_match",
+      "given_is": "microtubule sliding",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "polymer therapeutics",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "intracellular trafficking",
+      "given": "http://purl.obolibrary.org/obo/GO_0051012",
+      "check": "review_no_match",
+      "given_is": "microtubule sliding",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

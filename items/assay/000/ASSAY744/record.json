@@ -1,0 +1,118 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY744",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1927",
+    "name": "Time-lapse microscopy",
+    "key_events": 6
+  },
+  "content_hash": "sha256:40db9f9132017cd98bef9cfecb8b795292002b4b4ef9b7e8e84764d9340ae357",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "Frustrated phagocytosis is assessed using microscopic techniques such as time-lapse microscopy, backscatter electron microscopy and others (Donaldson et al., 2010; Murphy et al., 2012; Padmore et al., 2017; Pascolo et al., 2013; Schinwald et al., 2012)."
+  ],
+  "description": "Real-time observation of cellular processes using continuous imaging.",
+  "support": 2,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "time-lapse microscopy",
+      "models": 1,
+      "others": [
+        {
+          "value": "microscopy",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "cellular behavior",
+      "models": 1,
+      "others": [
+        {
+          "value": "cellular morphology",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "phagosome",
+      "models": 1,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "phagocytosis",
+      "given": "GO_0006909",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "phagosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0000323",
+      "check": "review_suggested",
+      "given_is": "lytic vacuole",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0045335",
+      "suggested_is": "phagocytic vesicle"
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006909",
+      "check": "ok"
+    }
+  }
+}

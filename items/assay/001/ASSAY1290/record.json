@@ -1,0 +1,142 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1290",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH346",
+    "name": "chest x-ray",
+    "key_events": 2
+  },
+  "content_hash": "sha256:6e8e03ed973820405f294a2b5497bdfd446cbbe2a6971e1f89ee5d3edeb94fa2",
+  "ke": {
+    "id": "KE1670",
+    "title": "Lung cancer",
+    "edited": "2019-08-13",
+    "description": "Lung cancer is one of the most prevalent cancer in the world. This cancer occur mainly at the level of bronchial cells and affect more rarely at the level of alveoli. Lung cancer affects more men rather than women because of tabacco consumption (trend is reversing). This disease is at the first place on terms of mortality due to the late detection (Cancer League, WHO)."
+  },
+  "quote": [
+    "Lung cancer can be measured in human by analysis of the sputum cytology, the chest X-ray and all the techniques usually used in this medical field."
+  ],
+  "description": "Radiographic imaging of the chest to identify pulmonary nodules or masses suggestive of lung cancer.",
+  "support": 3,
+  "models": [
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "chest X-ray",
+      "models": 3,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "presence of pulmonary nodules or masses",
+      "models": 1,
+      "others": [
+        {
+          "value": "presence of lung tumors",
+          "models": 1
+        },
+        {
+          "value": "pulmonary lesions/tumors",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lung tissue",
+      "models": 1,
+      "others": [
+        {
+          "value": "lung",
+          "models": 1
+        },
+        {
+          "value": "lung carcinoma cells",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "tumor formation",
+      "models": 1,
+      "others": [
+        {
+          "value": "cancer cell presence",
+          "models": 1
+        },
+        {
+          "value": "carcinogenesis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "species": {
+      "value": [
+        "human"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "low",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lung tissue",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "tumor formation",
+      "given": null
+    }
+  }
+}

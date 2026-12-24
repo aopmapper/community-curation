@@ -1,0 +1,212 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1274",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1032",
+    "name": "in vitro phagocytosis assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:65ce22404782bf6a9816d7087ba466d19971dfc652070e5f2ed51f9c6ff57ac9",
+  "ke": {
+    "id": "KE1668",
+    "title": "Frustrated phagocytosis",
+    "edited": "2022-09-16",
+    "description": "Phagocytosis is the first line of defence of the organism against foreign matter and therefore is essential for the maintenance of the homeostasis [1]. This process, mainly performed by macrophages, is dividing in two steps, first after recognition and internalization of the foreign matter, the phagosome is formed, and second, this structure is mature in a degradative compartment [1]. In the lung tissue, macrophages located in the alveolar space are involved in the clearance of foreign matter inhaled."
+  },
+  "quote": [
+    "The study of the capacity of macrophages to complete phagocytosis process could be performed in vitro using different type of macrophage cell lines (THP-1, NR8383, RAW267) and analysis by microscopy or gene expression"
+  ],
+  "description": "This assay measures the capacity of macrophages to complete the phagocytosis process using different macrophage cell lines (THP-1, NR8383, RAW267) and analysis by microscopy or gene expression.",
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "in vitro phagocytosis assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "in vitro macrophage phagocytosis assay",
+          "models": 1
+        },
+        {
+          "value": "In vitro macrophage phagocytosis capacity assay",
+          "models": 1
+        },
+        {
+          "value": "in vivo phagocytosis capacity",
+          "models": 1
+        },
+        {
+          "value": "phagocytosis capacity study",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "phagocytosis completion",
+      "models": 1,
+      "others": [
+        {
+          "value": "capacity of macrophages to complete phagocytosis",
+          "models": 1
+        },
+        {
+          "value": "capacity of macrophages to complete phagocytosis process",
+          "models": 1
+        },
+        {
+          "value": "Capacity to complete phagocytosis process",
+          "models": 1
+        },
+        {
+          "value": "phagocytosis capacity",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "macrophage",
+      "models": 4,
+      "others": [
+        {
+          "value": "macrophages",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 5,
+      "others": []
+    },
+    "action": {
+      "value": "arrested",
+      "models": 2,
+      "others": [
+        {
+          "value": "abnormal",
+          "models": 1
+        },
+        {
+          "value": "decreased",
+          "models": 1
+        },
+        {
+          "value": "disrupted",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "change",
+          "models": 2
+        },
+        {
+          "value": "decreased",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": [
+        {
+          "value": "in_vivo",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lungs",
+            "spleen",
+            "liver"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": [
+        "THP-1",
+        "NR8383",
+        "RAW267"
+      ],
+      "models": 4,
+      "others": [
+        {
+          "value": [
+            "macrophages"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "rodents"
+          ],
+          "models": 2
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "low",
+          "models": 2
+        },
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "phagocytosis",
+      "given": "GO_0006909",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "macrophage",
+      "given": "http://purl.obolibrary.org/obo/CL_0000235",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006909",
+      "check": "ok"
+    }
+  }
+}

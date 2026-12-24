@@ -1,0 +1,158 @@
+{
+  "format": "sciwalk-draft-5",
+  "title": "KEC16",
+  "nodes": [
+    {
+      "kind": "thing",
+      "id": "record-v1",
+      "date": "2026-07-01",
+      "label": "KEC16 as extracted, release 2026-07-01"
+    },
+    {
+      "kind": "question",
+      "id": "q-record-v1",
+      "date": "2026-07-01",
+      "label": "Is KEC16 right as extracted?",
+      "alternatives": [
+        {
+          "id": "record-v1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-1",
+      "date": "2026-07-01",
+      "label": "object: lipid"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-2",
+      "date": "2026-07-01",
+      "label": "object: malondialdehyde"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-3",
+      "date": "2026-07-01",
+      "label": "object: 4-hydroxy-2-nonenal"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-4",
+      "date": "2026-07-01",
+      "label": "object: lipid hydroperoxide"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-5",
+      "date": "2026-07-01",
+      "label": "object: 4-hydroxynonenal"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-6",
+      "date": "2026-07-01",
+      "label": "object: lipid hydroperoxides"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-7",
+      "date": "2026-07-01",
+      "label": "object: lipids"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-8",
+      "date": "2026-07-01",
+      "label": "object: polyunsaturated fatty acid"
+    },
+    {
+      "kind": "thing",
+      "id": "object-v1-9",
+      "date": "2026-07-01",
+      "label": "object: polyunsaturated fatty acids"
+    },
+    {
+      "kind": "question",
+      "id": "q-object-v1",
+      "date": "2026-07-01",
+      "label": "What is the change about (object)? (KEC16)",
+      "alternatives": [
+        {
+          "id": "object-v1-1",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-2",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-3",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-4",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-5",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-6",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-7",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-8",
+          "added": "2026-07-01"
+        },
+        {
+          "id": "object-v1-9",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "process-v1-1",
+      "date": "2026-07-01",
+      "label": "process: lipid peroxidation"
+    },
+    {
+      "kind": "question",
+      "id": "q-process-v1",
+      "date": "2026-07-01",
+      "label": "Which process changes? (KEC16)",
+      "alternatives": [
+        {
+          "id": "process-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "kind": "thing",
+      "id": "action-v1-1",
+      "date": "2026-07-01",
+      "label": "action: increased"
+    },
+    {
+      "kind": "question",
+      "id": "q-action-v1",
+      "date": "2026-07-01",
+      "label": "How does it change? (KEC16)",
+      "alternatives": [
+        {
+          "id": "action-v1-1",
+          "added": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY767",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH185",
+    "name": "BALF protein content",
+    "key_events": 1
+  },
+  "content_hash": "sha256:a948aba82319b56f76d7b28ff577805fe4c0d2f083c8f2965e8352a2ce979bb2",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "quote": [
+    "Compromised ACM barrier integrity in vivo can be measured by measuring total protein or total albumin content in the BALF derived from experimental animals exposed to lung toxicants or in human patients suffering from lung fibrosis."
+  ],
+  "description": "Measures total protein or albumin content in bronchoalveolar lavage fluid (BALF) to assess alveolar capillary membrane integrity loss.",
+  "support": 6,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "BALF protein content",
+      "models": 4,
+      "others": [
+        {
+          "value": "BALF protein/albumin/urea content measurement",
+          "models": 1
+        },
+        {
+          "value": "total albumin BALF assay",
+          "models": 1
+        },
+        {
+          "value": "total protein BALF assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "total protein or albumin content in BALF",
+      "models": 2,
+      "others": [
+        {
+          "value": "protein content in BALF",
+          "models": 1
+        },
+        {
+          "value": "total albumin content in BALF",
+          "models": 1
+        },
+        {
+          "value": "total protein content in BALF",
+          "models": 1
+        },
+        {
+          "value": "total protein or total albumin content",
+          "models": 1
+        },
+        {
+          "value": "total protein, albumin, or urea content in BALF",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "alveolar capillary membrane",
+      "models": 6,
+      "others": []
+    },
+    "process": {
+      "value": "barrier integrity",
+      "models": 4,
+      "others": [
+        {
+          "value": "membrane integrity",
+          "models": 1
+        },
+        {
+          "value": "vascular permeability",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 2,
+      "others": [
+        {
+          "value": "decreased",
+          "models": 3
+        },
+        {
+          "value": "increased",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 6,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 5,
+      "others": [
+        {
+          "value": "in_vitro",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 5,
+      "others": [
+        {
+          "value": [
+            "http://pul.obolibrary.org/obo/UBERON_0002048"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": [
+        "experimental animals",
+        "human"
+      ],
+      "models": 4,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 5,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "albumin",
+      "given": "CHEBI_17405",
+      "check": "review_no_match",
+      "given_is": "4-pyridoxic acid",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "alveolar capillary membrane",
+      "given": "http://purl.obolibrary.org/obo/UBERON_0002048",
+      "check": "review_no_match",
+      "given_is": "lung",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "barrier integrity",
+      "given": "http://purl.obolibrary.org/obo/GO_0008361",
+      "check": "review_no_match",
+      "given_is": "regulation of cell size",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

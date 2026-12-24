@@ -1,0 +1,50 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC46",
+  "kind": "component",
+  "published_as": "ac46c87c-2b87-55d6-8a4f-e14b0a6b4a2e",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:b23636b7247061b1aa62657166c48104806984d96737cb457ef0c55d0fdf6279",
+  "ke": {
+    "id": "KE1595",
+    "title": "Oxidation/denatuation of membrane proteins",
+    "edited": "2019-07-04",
+    "description": "Reactive oxygen species yielded from photoactivated chemicals can cause cross-linking of proteins and oxidation of sulfydryl groups resulting in disulfide cross-links (Dalle Carbonare and Pathak, 1992)."
+  },
+  "support": 2,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "sulfhydryl group",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "oxidation",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "sulfhydryl group",
+      "given": "http://purl.obolibrary.org/obo/CHEBI:24453",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0015024",
+      "check": "not_checked"
+    }
+  }
+}

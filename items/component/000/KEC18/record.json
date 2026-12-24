@@ -1,0 +1,75 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC18",
+  "kind": "component",
+  "published_as": "d411837f-3201-54c2-9957-401ccd6b2021",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:39ca005c86e4631dd2ba759967a3b6efa0788a3b4c8bd5c2f188625a48260e6d",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "support": 6,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "cell membrane",
+      "models": 3,
+      "others": [
+        {
+          "value": "plasma membrane",
+          "models": 2
+        },
+        {
+          "value": "cellular membrane",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "cell injury",
+      "models": 3,
+      "others": [
+        {
+          "value": "cell membrane integrity",
+          "models": 1
+        },
+        {
+          "value": "membrane integrity",
+          "models": 1
+        },
+        {
+          "value": "phagocytosis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 6,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "cell membrane",
+      "given": "http://purl.obolibrary.org/obo/GO_0005886",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "cell injury",
+      "given": null
+    }
+  }
+}

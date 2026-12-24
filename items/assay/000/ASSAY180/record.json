@@ -1,0 +1,153 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY180",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1337",
+    "name": "NBT reduction assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:7a8cccddc9e5cd6ee45a1d7dd5205965df882890d461e290080064364cc71ec6",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "Chattopadhyay, Sukumar, et al. (2002) assayed the generation of free radicals within the cells and their extracellular release in the medium by addition of yellow NBT salt solution (Park et al., 1968).",
+    "Extracellular release of ROS converted NBT to a purple colored formazan."
+  ],
+  "description": "Detects ROS (free radicals) by adding yellow NBT salt solution, which is converted to a purple colored formazan by extracellular ROS.",
+  "support": 4,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "NBT reduction assay",
+      "models": 2,
+      "others": [
+        {
+          "value": "NBT Assay",
+          "models": 1
+        },
+        {
+          "value": "NBT salt solution assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "absorbance of purple formazan at 550 nm",
+      "models": 1,
+      "others": [
+        {
+          "value": "absorbance at 550 nm",
+          "models": 1
+        },
+        {
+          "value": "Extracellular ROS via formazan product at 550 nm",
+          "models": 1
+        },
+        {
+          "value": "formazan formation (absorbance at 550 nm) proportional to extracellular ROS",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "reactive oxygen species",
+      "models": 4,
+      "others": []
+    },
+    "process": {
+      "value": "oxidation",
+      "models": 1,
+      "others": [
+        {
+          "value": "oxidative stress",
+          "models": 2
+        },
+        {
+          "value": "extracellular release of ROS",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 1,
+      "others": [
+        {
+          "value": "increased",
+          "models": 3
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 4,
+      "others": []
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "cells"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": [
+        {
+          "value": "medium",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "absorbance",
+      "given": "OBI_0000233",
+      "check": "review_suggested",
+      "given_is": "obsolete_defined_material",
+      "suggested": "http://www.bioassayontology.org/bao#BAO_0000070",
+      "suggested_is": "absorbance"
+    },
+    "kec_triple.biological_object": {
+      "name": "reactive oxygen species",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_41311",
+      "check": "corrected",
+      "given_is": null,
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_26523",
+      "suggested_is": "reactive oxygen species"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0016464",
+      "check": "review_no_match",
+      "given_is": "chloroplast protein-transporting ATPase activity",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

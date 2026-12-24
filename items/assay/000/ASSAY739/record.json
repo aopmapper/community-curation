@@ -1,0 +1,99 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY739",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1249",
+    "name": "Microscopic techniques",
+    "key_events": 1
+  },
+  "content_hash": "sha256:b724bc370a3727ea52e30083316e2fbaf76dae498f5eba0b1bb05a54b90c771a",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "Frustrated phagocytosis is assessed using microscopic techniques such as time-lapse microscopy, backscatter electron microscopy and others"
+  ],
+  "description": "Use of time-lapse, backscatter electron, or other microscopy to assess frustrated phagocytosis.",
+  "support": 2,
+  "models": [
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Microscopic techniques",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "frustrated phagocytosis",
+      "models": 2,
+      "others": []
+    },
+    "object": {
+      "value": "cell",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "abnormal",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "phagocytosis",
+      "given": "GO_0002239",
+      "check": "corrected",
+      "given_is": "response to oomycetes",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006909",
+      "suggested_is": "phagocytosis"
+    },
+    "kec_triple.biological_object": {
+      "name": "cell",
+      "given": "http://purl.obolibrary.org/obo/CL_0000000",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0002239",
+      "check": "corrected",
+      "given_is": "response to oomycetes",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006909",
+      "suggested_is": "phagocytosis"
+    }
+  }
+}

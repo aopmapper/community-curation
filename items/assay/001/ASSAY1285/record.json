@@ -1,0 +1,116 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1285",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1326",
+    "name": "Mutant frequency assay",
+    "key_events": 2
+  },
+  "content_hash": "sha256:8fd553b7cb9995bd2e971d56a016ef2b4f63c3fb87139711e768cd2850a78dcb",
+  "ke": {
+    "id": "KE1669",
+    "title": "Increased, DNA damage and mutation",
+    "edited": "2019-08-13",
+    "description": "DNA damages are alteration of the DNA backbone including abasic site, single or double strand breaks or inter-strand crosslinks. These damages could be recognized and repaired by specialized enzymes. However, if damages persist, mutation in the DNA sequences can occur. Unlike DNA damages, DNA mutations when both strands are modified cannot be repaired and are heritable. Mutations affect the genotype and could affect phenotype. Different mechanisms are implicated in DNA damage such as oxidative burst, DNA repair dysfunction or centrosome amplification and chromosome instability [1]."
+  },
+  "quote": [
+    "via the analysis of frequencies of mutations (OECD n°471)"
+  ],
+  "description": "Measurement of the frequency of mutations occurring in a population of cells or organisms.",
+  "support": 4,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "mutation frequency analysis",
+      "models": 4,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "frequencies of mutations",
+      "models": 3,
+      "others": [
+        {
+          "value": "mutation frequency",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "DNA",
+      "models": 4,
+      "others": []
+    },
+    "process": {
+      "value": "mutation",
+      "models": 4,
+      "others": []
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 1,
+      "others": [
+        {
+          "value": "increased",
+          "models": 3
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": []
+    },
+    "method_type": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "in_vitro",
+          "models": 2
+        }
+      ]
+    },
+    "guideline": {
+      "value": "OECD n°471",
+      "models": 2,
+      "others": [
+        {
+          "value": "OECD TG 471",
+          "models": 2
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "DNA",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_35221",
+      "check": "review_ambiguous",
+      "given_is": "antimetabolite",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "mutation",
+      "given": "http://purl.obolibrary.org/obo/GO_0007092",
+      "check": "review_no_match",
+      "given_is": "GO_0007092",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

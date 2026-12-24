@@ -1,0 +1,152 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1272",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH182",
+    "name": "backscatter electron microscopy",
+    "key_events": 1
+  },
+  "content_hash": "sha256:8bf3d18100af724cc51ee6ecbd7e9b2939711b38a890d772f6f76fca6169acd9",
+  "ke": {
+    "id": "KE1668",
+    "title": "Frustrated phagocytosis",
+    "edited": "2022-09-16",
+    "description": "Phagocytosis is the first line of defence of the organism against foreign matter and therefore is essential for the maintenance of the homeostasis [1]. This process, mainly performed by macrophages, is dividing in two steps, first after recognition and internalization of the foreign matter, the phagosome is formed, and second, this structure is mature in a degradative compartment [1]. In the lung tissue, macrophages located in the alveolar space are involved in the clearance of foreign matter inhaled."
+  },
+  "quote": [
+    "the analysis of interaction between HARN and cells could be performed in time-lapse microscopy [7] or backscatter electron microscopy [8]",
+    "The frustrated phagocytosis could be measure by different type of microscopy analysis allowing a direct measurement. For examples, [...] backscatter electron microscopy [8] are used in the literature."
+  ],
+  "description": "This assay uses backscatter electron microscopy to directly measure the interaction between high aspect ratio nanoparticles (HARN) and cells, such as macrophages or epithelial cells, to assess frustrated phagocytosis.",
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "backscatter electron microscopy",
+      "models": 4,
+      "others": [
+        {
+          "value": "scanning electron microscopy",
+          "models": 6
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "frustrated phagocytosis",
+      "models": 5,
+      "others": [
+        {
+          "value": "Interaction between HARN and cells / frustrated phagocytosis",
+          "models": 1
+        },
+        {
+          "value": "phagocytic events",
+          "models": 1
+        },
+        {
+          "value": "phagocytic interaction between HARN and cells",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "macrophage",
+      "models": 6,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 7,
+      "others": []
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 5,
+      "others": [
+        {
+          "value": "abnormal",
+          "models": 1
+        },
+        {
+          "value": "frustrated",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "not_specified",
+      "models": 3,
+      "others": [
+        {
+          "value": "change",
+          "models": 4
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 7,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": [
+        "macrophages",
+        "epithelial cells"
+      ],
+      "models": 5,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "backscatter electron microscopy",
+      "given": "OBI_0000455",
+      "check": "review_no_match",
+      "given_is": "consume data function",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "macrophage",
+      "given": "http://purl.obolibrary.org/obo/CL_0000235",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006909",
+      "check": "ok"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY934",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH380",
+    "name": "Pulse-chase co-localization assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:79fe5090edacb3203939ec0fa68201deec001ff0959bca25a972f0ae4b24adba",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Co-localization studies of nanomaterials with specific endocytosis markers and structures “pulse-chase” design: proteins, such as transferrin or cholera toxin B (CTB), with known trafficking pathways are exposed to cells simultaneously or before the nanomaterial (“pulse”) and their inclusion or exclusion from the same vesicles is detected at different time points (“chase”)"
+  ],
+  "description": "Exposes cells to proteins with known trafficking pathways (e.g., transferrin) and nanomaterials to detect inclusion or exclusion from vesicles at different time points.",
+  "support": 2,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Co-localization pulse-chase",
+      "models": 1,
+      "others": [
+        {
+          "value": "Pulse-Chase Co-localization",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "inclusion or exclusion from vesicles",
+      "models": 2,
+      "others": []
+    },
+    "object": {
+      "value": "nanomaterial",
+      "models": 1,
+      "others": [
+        {
+          "value": "vesicle",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "vesicular transport",
+      "models": 1,
+      "others": [
+        {
+          "value": "endocytosis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "vesicle",
+      "given": "GO_0005737",
+      "check": "corrected",
+      "given_is": "cytoplasm",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0031982",
+      "suggested_is": "vesicle"
+    },
+    "kec_triple.biological_object": {
+      "name": "nanomaterial",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "vesicular transport",
+      "given": "http://purl.obolibrary.org/obo/GO_0006831",
+      "check": "review_suggested",
+      "given_is": "GO_0006831",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0016192",
+      "suggested_is": "vesicle-mediated transport"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY758",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH573",
+    "name": "ELISA",
+    "key_events": 103
+  },
+  "content_hash": "sha256:99fbdfb9ef9702a1d1bcf587a6fb485a23c3cee71294278dd62200389d0808ed",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "quote": [
+    "a suit of pro-inflammatory mediators specific to cell types are assessed using the same techniques mentioned above (real-time reverse transcription-polymerase chain reaction [qRT-PCR], enzyme-linked immunosorbent assays [ELISA], immunohistochemistry) in cell culture models, as indicative of recruitment of cells into the lungs."
+  ],
+  "description": "Measures protein levels of pro-inflammatory mediators in cell culture models as an indicator of inflammatory cell recruitment.",
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "ELISA",
+      "models": 7,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "protein levels of pro-inflammatory mediators",
+      "models": 2,
+      "others": [
+        {
+          "value": "pro-inflammatory mediators",
+          "models": 3
+        },
+        {
+          "value": "levels of pro-inflammatory mediators",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "pro-inflammatory mediator",
+      "models": 2,
+      "others": [
+        {
+          "value": "pro-inflammatory mediators",
+          "models": 3
+        },
+        {
+          "value": "cytokine",
+          "models": 1
+        },
+        {
+          "value": "protein",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 5,
+      "others": [
+        {
+          "value": "inflammation",
+          "models": 1
+        },
+        {
+          "value": "protein secretion",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 7,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": [
+        {
+          "value": "change",
+          "models": 4
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 7,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 3
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 5,
+      "others": [
+        {
+          "value": "high",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "protein",
+      "given": "CHEBI_36080",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "pro-inflammatory mediator",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006954",
+      "check": "ok"
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY774",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1899",
+    "name": "TEER",
+    "key_events": 5
+  },
+  "content_hash": "sha256:f638c0a1d2b9c8724e6553d2274d5c5e3a22a64b27d43f1592929b96fb554ad2",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "quote": [
+    "Transepithelial/transendothelial electrical resistance (TEER) is an accepted quantitative technique that measures the integrity of tight junctions in cell culture models of endothelial and epithelial cell monolayers.",
+    "Advanced in vitro co-culture models, like the EpiAlveolar model system, and other similar systems present an intact capillary membrane that can be used to assess loss in the membrane integrity (via TEER) after exposure to pro-fibrotic stressors like crystalline silica and Transforming growth factor beta (TGF-β) (Barasova et al., 2020, Kasper et al., 2011)."
+  ],
+  "description": "Measures transepithelial/transendothelial electrical resistance to assess tight junction integrity in cell monolayers.",
+  "support": 9,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "TEER",
+      "models": 6,
+      "others": [
+        {
+          "value": "Transepithelial/transendothelial electrical resistance (TEER)",
+          "models": 2
+        },
+        {
+          "value": "TEER assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "electrical resistance",
+      "models": 4,
+      "others": [
+        {
+          "value": "transepithelial/transendothelial electrical resistance",
+          "models": 2
+        },
+        {
+          "value": "ohmic resistance or impedance",
+          "models": 1
+        },
+        {
+          "value": "ohmic resistance/impedance",
+          "models": 1
+        },
+        {
+          "value": "transcellular electrical resistance (ohms·cm²) or impedance",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "tight junction",
+      "models": 9,
+      "others": []
+    },
+    "process": {
+      "value": "barrier integrity",
+      "models": 5,
+      "others": [
+        {
+          "value": "tight junction integrity",
+          "models": 3
+        },
+        {
+          "value": "cell adhesion",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 5,
+      "others": [
+        {
+          "value": "decreased",
+          "models": 4
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 8,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 9,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 4
+        }
+      ]
+    },
+    "cell_types": {
+      "value": [
+        "epithelial cells",
+        "endothelial cells"
+      ],
+      "models": 6,
+      "others": [
+        {
+          "value": [
+            "endothelial cell monolayers",
+            "epithelial cell monolayers"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/CL_0000066",
+            "http://purl.obolibrary.org/obo/CL_0000127"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": [
+        "human",
+        "experimental animals"
+      ],
+      "models": 3,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        },
+        {
+          "value": "low",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "tight junction",
+      "given": "GO_0005911",
+      "check": "corrected",
+      "given_is": "cell-cell junction",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0070160",
+      "suggested_is": "tight junction"
+    },
+    "kec_triple.biological_object": {
+      "name": "tight junction",
+      "given": "http://purl.obolibrary.org/obo/GO_0005911",
+      "check": "corrected",
+      "given_is": "cell-cell junction",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0070160",
+      "suggested_is": "tight junction"
+    },
+    "kec_triple.biological_process": {
+      "name": "barrier integrity",
+      "given": "http://purl.obolibrary.org/obo/GO_0008361",
+      "check": "review_no_match",
+      "given_is": "regulation of cell size",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

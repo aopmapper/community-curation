@@ -1,0 +1,138 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY768",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH186",
+    "name": "BALF urea content",
+    "key_events": 1
+  },
+  "content_hash": "sha256:d0dcdebd9917d885efe4a2b6d8c7cc1ca476f8c0c18d36b9677113e5e2e682d8",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "quote": [
+    "In addition to albumin, the total urea in BALF is also a good indicator of the ACM integrity loss (Schmekel et al., 1992)."
+  ],
+  "description": "Measures total urea in bronchoalveolar lavage fluid (BALF) as an indicator of alveolar capillary membrane integrity loss.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "BALF urea content",
+      "models": 2,
+      "others": [
+        {
+          "value": "total urea BALF assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "total urea content in BALF",
+      "models": 3,
+      "others": []
+    },
+    "object": {
+      "value": "alveolar capillary membrane",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "barrier integrity",
+      "models": 1,
+      "others": [
+        {
+          "value": "membrane integrity",
+          "models": 1
+        },
+        {
+          "value": "vascular permeability",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 1,
+      "others": [
+        {
+          "value": "decreased",
+          "models": 1
+        },
+        {
+          "value": "increased",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 2,
+      "others": [
+        {
+          "value": "in_vitro",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "species": {
+      "value": [
+        "experimental animals",
+        "human"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "urea",
+      "given": "CHEBI_16199",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "alveolar capillary membrane",
+      "given": "http://purl.obolibrary.org/obo/UBERON_0002048",
+      "check": "review_no_match",
+      "given_is": "lung",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "barrier integrity",
+      "given": "http://purl.obolibrary.org/obo/GO_0008361",
+      "check": "review_no_match",
+      "given_is": "regulation of cell size",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

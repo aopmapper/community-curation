@@ -1,0 +1,179 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY756",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH184",
+    "name": "BALF cellularity assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:2c4f29411ef867e3e7722c64a36070998638ed98fff47ebdd57da2f95e178fbb",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "quote": [
+    "recruitment of pro-inflammatory cells is measured using BALF cellularity assay. The fluid lining the lung epithelium is lavaged (BALF) and its composition is assessed as marker of lung immune response to the toxic substances or pathogens. BALF is assessed quantitatively for types of infiltrating cells, levels and types of cytokines and chemokines.",
+    "For NMs, in vivo BALF assessment is recommended as a mandatory test (discussed in ENV/JM/MONO(2012)40 and also in OECD inhalation test guideline for NMs)."
+  ],
+  "description": "Measures the composition of bronchoalveolar lavage fluid (BALF) to assess lung immune response, including infiltrating cell types, cytokines, and chemokines.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "BALF cellularity assay",
+      "models": 3,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "BALF cellular composition",
+      "models": 1,
+      "others": [
+        {
+          "value": "BALF cellularity (infiltrating immune cell counts and cytokine/chemokine levels)",
+          "models": 1
+        },
+        {
+          "value": "types and levels of infiltrating cells, cytokines, and chemokines in BALF",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lung epithelium",
+      "models": 1,
+      "others": [
+        {
+          "value": "inflammatory cell",
+          "models": 1
+        },
+        {
+          "value": "inflammatory cells",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "immune response",
+      "models": 1,
+      "others": [
+        {
+          "value": "leukocyte migration",
+          "models": 1
+        },
+        {
+          "value": "recruitment",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 1,
+      "others": [
+        {
+          "value": "increase",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "guideline": {
+      "value": "OECD inhalation test guideline for NMs",
+      "models": 1,
+      "others": [
+        {
+          "value": "OECD inhalation test guideline for nanomaterials (NMs)",
+          "models": 1
+        },
+        {
+          "value": "OECD inhalation test guideline for NMs; ENV/JM/MONO(2012)40",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "bronchoalveolar lavage fluid",
+      "given": "UBERON_0001005",
+      "check": "review_no_match",
+      "given_is": "respiratory airway",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "immune response",
+      "given": "GO_0006955",
+      "check": "ok"
+    },
+    "ontology_terms[2]": {
+      "name": "cytokine",
+      "given": "GO_0005125",
+      "check": "review_close",
+      "given_is": "cytokine activity",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[3]": {
+      "name": "chemokine",
+      "given": "GO_0008009",
+      "check": "review_close",
+      "given_is": "chemokine activity",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "lung epithelium",
+      "given": "http://purl.obolibrary.org/obo/UBERON_0002188",
+      "check": "corrected",
+      "given_is": "respiratory bronchiole",
+      "suggested": "http://purl.obolibrary.org/obo/UBERON_0000115",
+      "suggested_is": "lung epithelium"
+    },
+    "kec_triple.biological_process": {
+      "name": "immune response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006955",
+      "check": "ok"
+    }
+  }
+}

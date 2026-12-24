@@ -1,0 +1,132 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1125",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1917",
+    "name": "thiobarbituric acid assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:ef93d8be3002d90b1b04a07449d5784e72a90efe710ab37c8db1e6450a6d0063",
+  "ke": {
+    "id": "KE1594",
+    "title": "Oxidation of membrane lipids",
+    "edited": "2019-07-04",
+    "description": "Lipid peroxidation of membrane lipids has been considered to be one of the major mechanisms in phototoxic skin responses induced by photoreactive chemicals (Castell et al., 1994, Girotti, 1990, 2001, Onoue et al., 2011, Onoue and Tsuda, 2006, Seto et al., 2013)."
+  },
+  "quote": [
+    "An in vitro system using thiobarbituric acid can monitor lipid peroxidation by photoactivated chemicals (Onoue et al., 2011, Onoue and Tsuda, 2006)."
+  ],
+  "description": "An in vitro system using thiobarbituric acid to monitor lipid peroxidation by photoactivated chemicals.",
+  "support": 6,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "thiobarbituric acid assay",
+      "models": 4,
+      "others": [
+        {
+          "value": "thiobarbituric acid (TBA) assay",
+          "models": 1
+        },
+        {
+          "value": "thiobarbituric acid reactive substances (TBARS) assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "lipid peroxidation",
+      "models": 6,
+      "others": []
+    },
+    "object": {
+      "value": "membrane lipid",
+      "models": 1,
+      "others": [
+        {
+          "value": "membrane lipids",
+          "models": 5
+        }
+      ]
+    },
+    "process": {
+      "value": "lipid oxidation",
+      "models": 1,
+      "others": [
+        {
+          "value": "lipid peroxidation",
+          "models": 5
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 5,
+      "others": [
+        {
+          "value": "pathological",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 5,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 5
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lipid peroxidation",
+      "given": "GO_0006649",
+      "check": "review_no_match",
+      "given_is": "phospholipid transfer to membrane",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "membrane lipid",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_25805",
+      "check": "review_no_match",
+      "given_is": "oxygen atom",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "lipid oxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0034440",
+      "check": "ok"
+    }
+  }
+}

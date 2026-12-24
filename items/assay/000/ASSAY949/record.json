@@ -1,0 +1,124 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY949",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1180",
+    "name": "Lysosomal Trapping assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:f6f57ca2b9b04fa8300bc42f4f7ed7ac3048ba6ad7b17646e833743510157ece",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Lysosomal Trapping assay: A fluorescent dye, LysoTracker Red DND-99, which accumulates in lysosomes, is used for detecting lysosomotropism. There is a gradual decrease in the LysoTracker staining with increasing concentrations of lysosomotropic compounds."
+  ],
+  "description": "Uses LysoTracker Red DND-99, a fluorescent dye that accumulates in lysosomes, to detect lysosomotropism by measuring the decrease in staining with increasing concentrations of lysosomotropic compounds.",
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Lysosomal Trapping assay",
+      "models": 4,
+      "others": [
+        {
+          "value": "Lysosomal Trapping",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "lysosomal staining intensity",
+      "models": 1,
+      "others": [
+        {
+          "value": "LysoTracker staining intensity",
+          "models": 4
+        }
+      ]
+    },
+    "object": {
+      "value": "lysosome",
+      "models": 5,
+      "others": []
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosomotropism",
+          "models": 2
+        },
+        {
+          "value": "lysosomal transport",
+          "models": 1
+        },
+        {
+          "value": "lysosomal trapping",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 2,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 3
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 5,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 5,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 4
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lysosome",
+      "given": "GO_0005764",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0005764",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006897",
+      "check": "ok"
+    }
+  }
+}

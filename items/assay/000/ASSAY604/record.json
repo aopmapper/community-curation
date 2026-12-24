@@ -1,0 +1,125 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY604",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1119",
+    "name": "LC-MS lipidomics",
+    "key_events": 1
+  },
+  "content_hash": "sha256:e391073646012dacb5bf2c49a01e9c27e28346e2a774e920a32525647021eae7",
+  "ke": {
+    "id": "KE1445",
+    "title": "Increase, Lipid peroxidation",
+    "edited": "2026-06-23",
+    "description": "Lipid peroxidation is an oxidative degradation process affecting lipids, particularly polyunsaturated fatty acids in cellular and organelle membranes. The process is initiated when oxidants, including free radicals and reactive oxygen species, abstract hydrogen atoms from susceptible lipid chains. This generates lipid radicals that react with molecular oxygen to form lipid peroxyl radicals and lipid hydroperoxides."
+  },
+  "quote": [
+    "Chromatography and mass spectrometry",
+    "Specific oxidized fatty acids, oxidized phospholipids, oxylipins or oxidized lipid classes",
+    "HPLC, GC, LC-MS/MS, lipidomics"
+  ],
+  "description": "Quantifies specific oxidized fatty acids, oxidized phospholipids, oxylipins or oxidized lipid classes using chromatography and mass spectrometry.",
+  "support": 4,
+  "models": [
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "LC-MS lipidomics",
+      "models": 1,
+      "others": [
+        {
+          "value": "Lipidomics",
+          "models": 2
+        },
+        {
+          "value": "LC-MS/MS lipidomics",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "oxidized lipid species concentration",
+      "models": 1,
+      "others": [
+        {
+          "value": "oxidized lipid species",
+          "models": 2
+        },
+        {
+          "value": "Specific oxidized lipid species",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lipid",
+      "models": 4,
+      "others": []
+    },
+    "process": {
+      "value": "lipid peroxidation",
+      "models": 4,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lipid peroxidation",
+      "given": "GO_0042542",
+      "check": "review_no_match",
+      "given_is": "response to hydrogen peroxide",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "lipid",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "lipid peroxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0042542",
+      "check": "review_no_match",
+      "given_is": "response to hydrogen peroxide",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

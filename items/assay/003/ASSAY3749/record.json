@@ -1,0 +1,172 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3749",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1387",
+    "name": "Nuclear run-on assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:339831e6bd86219323c5a32faf2dc05db802517785a0138e00e00fb3db21ff12",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "quote": [
+    "methods to determine the transcriptional regulation of alpha1(I) collagen using a nuclear run-on assay"
+  ],
+  "description": "Determines the transcriptional regulation of alpha1(I) collagen.",
+  "support": 9,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Nuclear run-on assay",
+      "models": 9,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "transcriptional activity of alpha1(I) collagen gene",
+      "models": 1,
+      "others": [
+        {
+          "value": "transcriptional regulation of alpha1(I) collagen",
+          "models": 5
+        },
+        {
+          "value": "alpha1(I) collagen transcription rate",
+          "models": 2
+        },
+        {
+          "value": "transcriptional activity of alpha1(I) collagen",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "alpha1(I) collagen gene",
+      "models": 3,
+      "others": [
+        {
+          "value": "collagen type I",
+          "models": 2
+        },
+        {
+          "value": "collagen type I alpha1 chain",
+          "models": 2
+        },
+        {
+          "value": "collagen gene",
+          "models": 1
+        },
+        {
+          "value": "collagen type I gene",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "transcription",
+      "models": 3,
+      "others": [
+        {
+          "value": "transcriptional regulation",
+          "models": 2
+        },
+        {
+          "value": "collagen biosynthesis",
+          "models": 1
+        },
+        {
+          "value": "collagen biosynthetic process",
+          "models": 1
+        },
+        {
+          "value": "gene expression",
+          "models": 1
+        },
+        {
+          "value": "transcription, DNA-templated",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 7,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 5,
+      "others": [
+        {
+          "value": "change",
+          "models": 3
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 9,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "nuclear run-on assay",
+      "given": "OBI_0000623",
+      "check": "review_no_match",
+      "given_is": "NMR spectroscopy assay",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "transcription",
+      "given": "GO_0006351",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "alpha1(I) collagen gene",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "transcription",
+      "given": "http://purl.obolibrary.org/obo/GO_0006351",
+      "check": "ok"
+    }
+  }
+}

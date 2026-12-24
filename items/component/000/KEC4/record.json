@@ -1,0 +1,65 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC4",
+  "kind": "component",
+  "published_as": "0eaf5c4c-f768-5e69-a3eb-029b8ddb903b",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:dcb956d49aa2f370ecd6967f0fea2f4c1b2168635f19b28b466341458b880613",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "support": 4,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "lysosome",
+      "models": 3,
+      "others": [
+        {
+          "value": "lysosomal membrane",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": "apoptotic process",
+          "models": 1
+        },
+        {
+          "value": "disruption",
+          "models": 1
+        },
+        {
+          "value": "lysosomal membrane integrity",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0005778",
+      "check": "not_checked"
+    }
+  }
+}

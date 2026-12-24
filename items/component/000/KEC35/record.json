@@ -1,0 +1,66 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC35",
+  "kind": "component",
+  "published_as": "418258e7-812f-5c8b-944c-cc5efea718df",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:ea7a9b6370ba1fb9b55fada405c7b6657131ea466e30e875e85931f66e9d27fe",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "support": 4,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "Intercellular adhesion molecule-1",
+      "models": 3,
+      "others": [
+        {
+          "value": "ICAM-1",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "cell adhesion",
+      "models": 1,
+      "others": [
+        {
+          "value": "protein expression",
+          "models": 2
+        },
+        {
+          "value": "expression",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "Intercellular adhesion molecule-1",
+      "given": "http://purl.obolibrary.org/obo/PR_000001107",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "cell adhesion",
+      "given": "http://purl.obolibrary.org/obo/GO_0007155",
+      "check": "not_checked"
+    }
+  }
+}

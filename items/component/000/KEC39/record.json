@@ -1,0 +1,60 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC39",
+  "kind": "component",
+  "published_as": "04899840-68f6-5f7d-8fc1-2e7cff35faf5",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:501e9dbb8ef19906992f3f8b57a382d1749f21e4f759100da53bb9abde6ed383",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "caveolin",
+      "models": 2,
+      "others": [
+        {
+          "value": "caveola",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "caveolae-mediated endocytosis",
+      "models": 2,
+      "others": [
+        {
+          "value": "caveola-mediated endocytosis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "caveolin",
+      "given": "http://purl.obolibrary.org/obo/PR_000000002",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "caveolae-mediated endocytosis",
+      "given": null
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1287",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH2168",
+    "name": "γH2AX analysis",
+    "key_events": 1
+  },
+  "content_hash": "sha256:48aa9b20192313513fc31b53b9ae4f0ddf372ff22df4ebab3da7fff08295e987",
+  "ke": {
+    "id": "KE1669",
+    "title": "Increased, DNA damage and mutation",
+    "edited": "2019-08-13",
+    "description": "DNA damages are alteration of the DNA backbone including abasic site, single or double strand breaks or inter-strand crosslinks. These damages could be recognized and repaired by specialized enzymes. However, if damages persist, mutation in the DNA sequences can occur. Unlike DNA damages, DNA mutations when both strands are modified cannot be repaired and are heritable. Mutations affect the genotype and could affect phenotype. Different mechanisms are implicated in DNA damage such as oxidative burst, DNA repair dysfunction or centrosome amplification and chromosome instability [1]."
+  },
+  "quote": [
+    "γH2AX for the analysis of DNA strand breaks"
+  ],
+  "description": "Analyzes DNA strand breaks by detecting phosphorylated H2AX histone.",
+  "support": 2,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "γH2AX assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "γH2AX staining",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "γH2AX levels",
+      "models": 2,
+      "others": []
+    },
+    "object": {
+      "value": "H2AX",
+      "models": 1,
+      "others": [
+        {
+          "value": "DNA",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "DNA damage response",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 1,
+      "others": [
+        {
+          "value": "disrupted",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "low",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "H2AX",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "DNA damage response",
+      "given": null
+    }
+  }
+}

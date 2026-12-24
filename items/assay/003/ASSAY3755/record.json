@@ -1,0 +1,208 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3755",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH2112",
+    "name": "Western blot",
+    "key_events": 101
+  },
+  "content_hash": "sha256:bd18d00c5ad193ee8ab2670fc9a734dffcca104f96da72abe7b52c68ad51874e",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "quote": [
+    "Western immunoblotting of intact alpha1(I) collagen using antibodies directed to alpha1(I) collagen amino and carboxyl propeptides"
+  ],
+  "description": "Measures intact alpha1(I) collagen using antibodies directed to alpha1(I) collagen amino and carboxyl propeptides.",
+  "support": 10,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Western immunoblotting",
+      "models": 7,
+      "others": [
+        {
+          "value": "Western blot",
+          "models": 3
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "alpha1(I) collagen protein levels",
+      "models": 8,
+      "others": [
+        {
+          "value": "alpha1(I) collagen protein abundance",
+          "models": 1
+        },
+        {
+          "value": "alpha1(I) collagen protein level",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "collagen type I",
+      "models": 4,
+      "others": [
+        {
+          "value": "collagen",
+          "models": 2
+        },
+        {
+          "value": "collagen type I alpha1 chain",
+          "models": 2
+        },
+        {
+          "value": "alpha1(I) collagen",
+          "models": 1
+        },
+        {
+          "value": "collagen type I alpha 1 chain",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "collagen biosynthetic process",
+      "models": 3,
+      "others": [
+        {
+          "value": "collagen metabolic process",
+          "models": 2
+        },
+        {
+          "value": "collagen accumulation",
+          "models": 1
+        },
+        {
+          "value": "collagen biosynthesis",
+          "models": 1
+        },
+        {
+          "value": "collagen production",
+          "models": 1
+        },
+        {
+          "value": "collagen synthesis",
+          "models": 1
+        },
+        {
+          "value": "protein biosynthesis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 10,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 8,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 10,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 4
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "collagen type I",
+      "given": "PR_P02452",
+      "check": "review_no_match",
+      "given_is": "collagen alpha-1(I) chain (human)",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "collagen type I",
+      "given": "http://purl.obolibrary.org/obo/PR_P02452",
+      "check": "review_no_match",
+      "given_is": "collagen alpha-1(I) chain (human)",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "collagen biosynthetic process",
+      "given": "http://purl.obolibrary.org/obo/GO_0032964",
+      "check": "ok"
+    }
+  }
+}

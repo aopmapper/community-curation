@@ -1,0 +1,202 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY755",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1614",
+    "name": "Quantitative RT-PCR",
+    "key_events": 26
+  },
+  "content_hash": "sha256:e072ade9c897b3a276eaea96ebe1c1ff305faa84c0a5abec9f118b7f08d9b1fe",
+  "ke": {
+    "id": "KE1496",
+    "title": "Increased, secretion of proinflammatory mediators",
+    "edited": "2026-06-22",
+    "description": "Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species. Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors."
+  },
+  "quote": [
+    "Real-time reverse transcription-polymerase chain reaction (qRT-PCR) – will measure the abundance of cytokine mRNA in a given sample.",
+    "The number of cycles required per sample to reach a certain threshold of fluorescence (set by the user – usually set in the linear phase of the amplification, and the observed difference in samples to cross the set threshold reflects the initial amount available for amplification) is used to quantify the relative amount in the samples."
+  ],
+  "description": "Measures the abundance of cytokine mRNA in a sample using reverse transcription, PCR amplification, and real-time fluorescence detection.",
+  "support": 10,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "qRT-PCR",
+      "models": 10,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "cytokine mRNA abundance",
+      "models": 6,
+      "others": [
+        {
+          "value": "abundance of cytokine mRNA",
+          "models": 2
+        },
+        {
+          "value": "cytokine mRNA levels",
+          "models": 1
+        },
+        {
+          "value": "mRNA abundance of pro-inflammatory cytokines",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "mRNA",
+      "models": 3,
+      "others": [
+        {
+          "value": "cytokine mRNA",
+          "models": 7
+        }
+      ]
+    },
+    "process": {
+      "value": "gene expression",
+      "models": 5,
+      "others": [
+        {
+          "value": "inflammatory response",
+          "models": 2
+        },
+        {
+          "value": "cytokine production",
+          "models": 1
+        },
+        {
+          "value": "inflammation",
+          "models": 1
+        },
+        {
+          "value": "proinflammatory mediator expression",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 10,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 7,
+      "others": [
+        {
+          "value": "change",
+          "models": 3
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 5,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 5
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 3
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung epithelial cells",
+            "macrophages",
+            "fibroblasts"
+          ],
+          "models": 3
+        },
+        {
+          "value": [
+            "lung epithelial cells",
+            "macrophages",
+            "fibroblasts",
+            "epithelial cells",
+            "endothelial cells",
+            "immortalized human alveolar epithelial cells",
+            "idiopathic pulmonary fibrosis patient derived fibroblasts"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": [
+        "mouse",
+        "rat",
+        "human"
+      ],
+      "models": 10,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 7,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "mRNA",
+      "given": "SO_0000234",
+      "check": "ok"
+    },
+    "ontology_terms[1]": {
+      "name": "fluorescence",
+      "given": "PATO_0000356",
+      "check": "corrected",
+      "given_is": "obsolete concentration value",
+      "suggested": "http://purl.obolibrary.org/obo/PATO_0000018",
+      "suggested_is": "fluorescence"
+    },
+    "kec_triple.biological_object": {
+      "name": "mRNA",
+      "given": "http://purl.obolibrary.org/obo/SO_0000234",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "gene expression",
+      "given": "http://purl.obolibrary.org/obo/GO_0010467",
+      "check": "ok"
+    }
+  }
+}

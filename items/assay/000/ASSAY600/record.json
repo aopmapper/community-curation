@@ -1,0 +1,170 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY600",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH27",
+    "name": "4-HNE assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:616470a3f81e2c9497358e142f054ff55aa980b00265ee55cdcb032e42bf843d",
+  "ke": {
+    "id": "KE1445",
+    "title": "Increase, Lipid peroxidation",
+    "edited": "2026-06-23",
+    "description": "Lipid peroxidation is an oxidative degradation process affecting lipids, particularly polyunsaturated fatty acids in cellular and organelle membranes. The process is initiated when oxidants, including free radicals and reactive oxygen species, abstract hydrogen atoms from susceptible lipid chains. This generates lipid radicals that react with molecular oxygen to form lipid peroxyl radicals and lipid hydroperoxides."
+  },
+  "quote": [
+    "ELISA, immunoblotting of HNE-protein adducts, HPLC or LC-MS quantification"
+  ],
+  "description": "Measures 4-hydroxy-2-nonenal and related reactive aldehydes using ELISA, immunoblotting, HPLC, or LC-MS.",
+  "support": 9,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "4-HNE assay",
+      "models": 4,
+      "others": [
+        {
+          "value": "4-HNE and hydroxyalkenal assay",
+          "models": 2
+        },
+        {
+          "value": "4-HNE and hydroxyalkenal assays",
+          "models": 2
+        },
+        {
+          "value": "4-HNE ELISA/Western blot",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "4-HNE or HNE-protein adducts",
+      "models": 1,
+      "others": [
+        {
+          "value": "4-hydroxy-2-nonenal and related reactive aldehydes",
+          "models": 2
+        },
+        {
+          "value": "4-HNE and hydroxyalkenal",
+          "models": 1
+        },
+        {
+          "value": "4-HNE and related reactive aldehydes",
+          "models": 1
+        },
+        {
+          "value": "4-HNE concentration",
+          "models": 1
+        },
+        {
+          "value": "4-HNE protein adduct levels",
+          "models": 1
+        },
+        {
+          "value": "4-hydroxy-2-nonenal (4-HNE)",
+          "models": 1
+        },
+        {
+          "value": "4-hydroxy-2-nonenal and related reactive aldehydes / HNE-protein adducts",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lipid",
+      "models": 6,
+      "others": [
+        {
+          "value": "4-hydroxy-2-nonenal",
+          "models": 3
+        }
+      ]
+    },
+    "process": {
+      "value": "lipid peroxidation",
+      "models": 9,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 8,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 9,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 4
+        },
+        {
+          "value": "low",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "4-hydroxynonenal",
+      "given": "CHEBI_27431",
+      "check": "review_no_match",
+      "given_is": "5-deoxykaempferol",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "lipid",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_18423",
+      "check": "corrected",
+      "given_is": null,
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_18059",
+      "suggested_is": "lipid"
+    },
+    "kec_triple.biological_process": {
+      "name": "lipid peroxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0046491",
+      "check": "review_no_match",
+      "given_is": "L-methylmalonyl-CoA metabolic process",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

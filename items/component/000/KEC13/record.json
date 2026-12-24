@@ -1,0 +1,58 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC13",
+  "kind": "component",
+  "published_as": "424e41dd-f049-56ef-85a7-bde3017e2d88",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:b5950d37d0fbd17673d7dd0ce35eaae109186435f89d51bd1cf9750165409366",
+  "ke": {
+    "id": "KE1016",
+    "title": "Inhibition, Feeding",
+    "edited": "2025-01-14",
+    "description": "Inhibition of feeding is caused by appetite suppression from brain signals, a reduced ability to capture prey, increased lethargy, and reduction in locomotion activity (McDonald 2017)."
+  },
+  "support": 3,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "poolside--Laguna-S-2.1-NVFP4"
+  ],
+  "fields": {
+    "object": {
+      "value": "appetite",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "appetite",
+      "models": 1,
+      "others": [
+        {
+          "value": "appetite regulation",
+          "models": 1
+        },
+        {
+          "value": "regulation of feeding behavior",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "appetite",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "appetite",
+      "given": null
+    }
+  }
+}

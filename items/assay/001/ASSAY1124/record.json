@@ -1,0 +1,96 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1124",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1891",
+    "name": "TBARS assay",
+    "key_events": 6
+  },
+  "content_hash": "sha256:ae9c30ed18ee833220289c66fc364452f909ca7a5025665787b142bed2380657",
+  "ke": {
+    "id": "KE1594",
+    "title": "Oxidation of membrane lipids",
+    "edited": "2019-07-04",
+    "description": "Lipid peroxidation of membrane lipids has been considered to be one of the major mechanisms in phototoxic skin responses induced by photoreactive chemicals (Castell et al., 1994, Girotti, 1990, 2001, Onoue et al., 2011, Onoue and Tsuda, 2006, Seto et al., 2013)."
+  },
+  "quote": [
+    "An in vitro system using thiobarbituric acid can monitor lipid peroxidation by photoactivated chemicals",
+    "(Onoue et al., 2011, Onoue and Tsuda, 2006)"
+  ],
+  "description": "This assay monitors lipid peroxidation using thiobarbituric acid in an in vitro system. It measures the oxidation of lipids induced by photoactivated chemicals.",
+  "support": 2,
+  "models": [
+    "google--gemma-3-27b-it",
+    "ibm-granite--granite-4.0-h-small-FP8"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "TBA assay",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "lipid peroxidation",
+      "models": 2,
+      "others": []
+    },
+    "object": {
+      "value": "membrane lipids",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "oxidation",
+      "models": 1,
+      "others": [
+        {
+          "value": "lipid peroxidation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "membrane lipids",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidation",
+      "given": "GO:0042423",
+      "check": "review_no_match",
+      "given_is": "catecholamine biosynthetic process",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

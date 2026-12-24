@@ -1,0 +1,58 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC43",
+  "kind": "component",
+  "published_as": "c392dc97-44aa-5c36-a25e-f03790667cdb",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:6336795b6f67060baded6a821f2e229e2bc6b2fa89354846468a78cb7a8719d4",
+  "ke": {
+    "id": "KE1594",
+    "title": "Oxidation of membrane lipids",
+    "edited": "2019-07-04",
+    "description": "Lipid peroxidation of membrane lipids has been considered to be one of the major mechanisms in phototoxic skin responses induced by photoreactive chemicals (Castell et al., 1994, Girotti, 1990, 2001, Onoue et al., 2011, Onoue and Tsuda, 2006, Seto et al., 2013)."
+  },
+  "support": 5,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "membrane lipids",
+      "models": 3,
+      "others": [
+        {
+          "value": "membrane lipid",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "lipid peroxidation",
+      "models": 5,
+      "others": []
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 5,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "membrane lipids",
+      "given": "http://purl.obolibrary.org/obo/CHEBI:24453",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "lipid peroxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0006977",
+      "check": "not_checked"
+    }
+  }
+}

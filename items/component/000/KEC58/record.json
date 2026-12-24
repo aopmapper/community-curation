@@ -1,0 +1,62 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC58",
+  "kind": "component",
+  "published_as": "4687dc00-469d-5e96-9f8b-79abf2436fc8",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:f5ce82acde299cd179f2594d7f9ea15517137d5a0c2dd13e2cf94966cd4b0686",
+  "ke": {
+    "id": "KE1669",
+    "title": "Increased, DNA damage and mutation",
+    "edited": "2019-08-13",
+    "description": "DNA damages are alteration of the DNA backbone including abasic site, single or double strand breaks or inter-strand crosslinks. These damages could be recognized and repaired by specialized enzymes. However, if damages persist, mutation in the DNA sequences can occur. Unlike DNA damages, DNA mutations when both strands are modified cannot be repaired and are heritable. Mutations affect the genotype and could affect phenotype. Different mechanisms are implicated in DNA damage such as oxidative burst, DNA repair dysfunction or centrosome amplification and chromosome instability [1]."
+  },
+  "support": 5,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "DNA",
+      "models": 5,
+      "others": []
+    },
+    "process": {
+      "value": "DNA mutation",
+      "models": 3,
+      "others": [
+        {
+          "value": "mutation",
+          "models": 2
+        },
+        {
+          "value": "DNA damage",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 5,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "DNA",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_24430",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "DNA mutation",
+      "given": "http://purl.obolibrary.org/obo/GO_0045111",
+      "check": "not_checked"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY762",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1241",
+    "name": "microfluidic lung-on-a-chip",
+    "key_events": 1
+  },
+  "content_hash": "sha256:a0b0506c492cdab1a0eef6f960652e470968cefa855f949cb148f2970267d31f",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "quote": [
+    "more complicated microfluidic lung-on-a-chip devices can be used to assess the migration of select immune cells and fibroblasts toward a simulated epithelium following treatment with a pro-fibrotic compound (He et al., 2017)."
+  ],
+  "description": "Assesses the migration of immune cells and fibroblasts toward a simulated epithelium in a microfluidic device following treatment with pro-fibrotic compounds.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "microfluidic lung-on-a-chip",
+      "models": 1,
+      "others": [
+        {
+          "value": "lung-on-a-chip",
+          "models": 2
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "cell migration",
+      "models": 2,
+      "others": [
+        {
+          "value": "cell migration (immune cells and fibroblasts)",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "immune cells",
+      "models": 1,
+      "others": [
+        {
+          "value": "immune cell",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "cell migration",
+      "models": 3,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "cell_types": {
+      "value": [
+        "immune cells",
+        "fibroblasts"
+      ],
+      "models": 2,
+      "others": [
+        {
+          "value": [
+            "immune cell",
+            "fibroblast"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "cell migration",
+      "given": "GO_0016477",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "immune cells",
+      "given": "http://purl.obolibrary.org/obo/CL_0000738",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "cell migration",
+      "given": "http://purl.obolibrary.org/obo/GO_0016477",
+      "check": "ok"
+    }
+  }
+}

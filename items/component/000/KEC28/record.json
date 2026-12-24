@@ -1,0 +1,102 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC28",
+  "kind": "component",
+  "published_as": "180d67c1-f406-528f-a0ca-586b192b2331",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:4874c4480a4c9dca7b2c3084637ac95b39463f9d56430a586d02e68309bf0530",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "support": 8,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "neutrophils",
+      "models": 3,
+      "others": [
+        {
+          "value": "eosinophil",
+          "models": 3
+        },
+        {
+          "value": "eosinophils",
+          "models": 3
+        },
+        {
+          "value": "monocyte",
+          "models": 3
+        },
+        {
+          "value": "neutrophil",
+          "models": 3
+        },
+        {
+          "value": "monocytes",
+          "models": 2
+        },
+        {
+          "value": "leukocyte",
+          "models": 1
+        },
+        {
+          "value": "Leukocytes",
+          "models": 1
+        },
+        {
+          "value": "macrophages",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "leukocyte migration",
+      "models": 4,
+      "others": [
+        {
+          "value": "cell migration",
+          "models": 2
+        },
+        {
+          "value": "cell recruitment",
+          "models": 1
+        },
+        {
+          "value": "Leukocyte recruitment",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 8,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "neutrophils",
+      "given": "http://purl.obolibrary.org/obo/CL_0000545",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "leukocyte migration",
+      "given": "http://purl.obolibrary.org/obo/GO_0002254",
+      "check": "not_checked"
+    }
+  }
+}

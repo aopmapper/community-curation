@@ -1,0 +1,183 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY743",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1614",
+    "name": "Quantitative RT-PCR",
+    "key_events": 26
+  },
+  "content_hash": "sha256:537c44c924f65b4e16916b3bdf1aed46585129b38c9587307d637506cd4870fb",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "ELISA or real-time reverse transcription-polymerase chain reaction (qRT-PCR) assays can also be used to quantify the expression of genes or proteins that are regulated by the receptor binding – e.g. downstream of TLR binding."
+  ],
+  "description": "Quantification of gene expression levels using reverse transcription and real-time PCR.",
+  "support": 8,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "qRT-PCR",
+      "models": 8,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "gene expression level",
+      "models": 1,
+      "others": [
+        {
+          "value": "gene expression",
+          "models": 3
+        },
+        {
+          "value": "gene expression level (mRNA) of target genes",
+          "models": 1
+        },
+        {
+          "value": "gene expression levels",
+          "models": 1
+        },
+        {
+          "value": "gene or protein expression",
+          "models": 1
+        },
+        {
+          "value": "gene or protein expression levels",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "gene",
+      "models": 6,
+      "others": [
+        {
+          "value": "mRNA",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "transcription",
+      "models": 1,
+      "others": [
+        {
+          "value": "gene expression",
+          "models": 4
+        },
+        {
+          "value": "receptor binding",
+          "models": 1
+        },
+        {
+          "value": "signal transduction",
+          "models": 1
+        },
+        {
+          "value": "TLR signaling pathway",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 3
+        },
+        {
+          "value": "change",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": [
+        {
+          "value": "change",
+          "models": 6
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 8,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 6,
+      "others": [
+        {
+          "value": "high",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "reverse transcription PCR",
+      "given": "OBI_0000274",
+      "check": "review_suggested",
+      "given_is": "adding a material entity into a target",
+      "suggested": "http://www.bioassayontology.org/bao#BAO_0002089",
+      "suggested_is": "reverse transcription PCR"
+    },
+    "ontology_terms[1]": {
+      "name": "gene expression",
+      "given": "GO_0010467",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "gene",
+      "given": "http://purl.obolibrary.org/obo/GO_0005575",
+      "check": "review_ambiguous",
+      "given_is": "cellular_component",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "transcription",
+      "given": "http://purl.obolibrary.org/obo/GO_0006351",
+      "check": "ok"
+    }
+  }
+}

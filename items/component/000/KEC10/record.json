@@ -1,0 +1,77 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC10",
+  "kind": "component",
+  "published_as": "99619dbb-3cd3-5d88-9e8a-1a8ddf5ae911",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:1da5dfb9d81fc0efa18b4f396356d6a9bc4b36b6d60a85215d0b2ef308d0f9bc",
+  "ke": {
+    "id": "KE1016",
+    "title": "Inhibition, Feeding",
+    "edited": "2025-01-14",
+    "description": "Inhibition of feeding is caused by appetite suppression from brain signals, a reduced ability to capture prey, increased lethargy, and reduction in locomotion activity (McDonald 2017)."
+  },
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "feeding",
+      "models": 3,
+      "others": [
+        {
+          "value": "appetite",
+          "models": 2
+        },
+        {
+          "value": "individual",
+          "models": 1
+        },
+        {
+          "value": "multicellular organism",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "feeding",
+      "models": 2,
+      "others": [
+        {
+          "value": "feeding behavior",
+          "models": 4
+        },
+        {
+          "value": "appetite suppression",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 7,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "feeding",
+      "given": "http://purl.obolibrary.org/obo/GO_0007610",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "feeding",
+      "given": "http://purl.obolibrary.org/obo/GO_0007610",
+      "check": "not_checked"
+    }
+  }
+}

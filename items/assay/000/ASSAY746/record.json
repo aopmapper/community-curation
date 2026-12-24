@@ -1,0 +1,168 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY746",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH2112",
+    "name": "Western blot",
+    "key_events": 101
+  },
+  "content_hash": "sha256:677802b69eb49069118e0b530f4131cf8116cba9e80e9b1b82b6e6f4d919a9b1",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "Western blot is another method that can be used to quantify the release of various alarmins using specific antibodies."
+  ],
+  "description": "Detects and quantifies specific alarmin proteins released from cells using antibody-based electrophoresis and immunoblotting.",
+  "support": 6,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Western blot",
+      "models": 6,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "alarmin protein level",
+      "models": 1,
+      "others": [
+        {
+          "value": "release of alarmins",
+          "models": 2
+        },
+        {
+          "value": "alarmin levels",
+          "models": 1
+        },
+        {
+          "value": "alarmin protein levels",
+          "models": 1
+        },
+        {
+          "value": "protein levels of alarmins",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "alarmin",
+      "models": 4,
+      "others": [
+        {
+          "value": "alarmin protein",
+          "models": 1
+        },
+        {
+          "value": "alarmins",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 4,
+      "others": [
+        {
+          "value": "inflammation",
+          "models": 2
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 6,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": [
+        {
+          "value": "change",
+          "models": 2
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung epithelial cells",
+            "immune cells"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "human",
+            "animal"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "low",
+          "models": 4
+        },
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "alarmin",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": null
+    }
+  }
+}

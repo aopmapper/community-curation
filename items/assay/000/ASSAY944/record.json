@@ -1,0 +1,135 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY944",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH791",
+    "name": "GFP-tagged protein trafficking assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:7b33f579bfdabf1ff681a9446d2b74653f9bde36e638c5a381672aa65a06c36e",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Cells can be transfected with constructs containing proteins that reside in specific endocytosis vesicles or intracellular organelles, which are fused with fluorescent proteins, such as the Green Fluorescent Protein (GFP) (Sahay et al., 2010)."
+  ],
+  "description": "Cells are transfected with constructs containing proteins fused with fluorescent proteins like GFP to study their localization in endocytosis vesicles or organelles.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "GFP-tagged protein trafficking assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "Fluorescent Protein Transfection",
+          "models": 1
+        },
+        {
+          "value": "GFP fusion protein transfection",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "localization of fluorescently tagged proteins",
+      "models": 1,
+      "others": [
+        {
+          "value": "localization of fluorescently labeled endocytic vesicles",
+          "models": 1
+        },
+        {
+          "value": "protein localization",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "protein",
+      "models": 2,
+      "others": [
+        {
+          "value": "endocytic vesicle",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 2,
+      "others": [
+        {
+          "value": "protein localization",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "change",
+      "models": 2,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "green fluorescent protein",
+      "given": "PR_000008126",
+      "check": "review_no_match",
+      "given_is": "N-acetylglucosamine-1-phosphotransferase subunit gamma",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "endocytosis",
+      "given": "GO_0006897",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "protein",
+      "given": "http://purl.obolibrary.org/obo/PR_000000001",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006897",
+      "check": "ok"
+    }
+  }
+}

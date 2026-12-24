@@ -1,0 +1,113 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY937",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH428",
+    "name": "Confocal Microscopy",
+    "key_events": 8
+  },
+  "content_hash": "sha256:e7ee09b92aefd39392413c685ab98abcda3dc15b1e6c24a208dc74c2e27f7420",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "The most widespread method for studying intracellular trafficking involves attaching different fluorescent probes to the protein and nanomaterial that allows analyzing distribution of colour or fluorescence resonance energy transfer (FRET) throughout the cell compartments.",
+    "The advantage of such approach is that it allows using live cell imaging by confocal microscopy (Sahay et al., 2010)."
+  ],
+  "description": "Live cell imaging using fluorescent probes or GFP-fused proteins to analyze intracellular distribution and trafficking.",
+  "support": 2,
+  "models": [
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Confocal Microscopy",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "distribution of colour or fluorescence resonance energy transfer (FRET)",
+      "models": 1,
+      "others": [
+        {
+          "value": "distribution of colour or fluorescence",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "protein",
+      "models": 1,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "intracellular trafficking",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "functional change",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "intracellular trafficking",
+      "given": "GO_0030424",
+      "check": "review_no_match",
+      "given_is": "axon",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "protein",
+      "given": "http://purl.obolibrary.org/obo/GO_0003670",
+      "check": "review_ambiguous",
+      "given_is": null,
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "intracellular trafficking",
+      "given": "http://purl.obolibrary.org/obo/GO_0030424",
+      "check": "review_no_match",
+      "given_is": "axon",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1284",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1245",
+    "name": "micronucleus formation",
+    "key_events": 1
+  },
+  "content_hash": "sha256:56eaef1f1a6920edd9e4b23ee5ae36ff906ac01b01d13e882e68b9f878b4ceb0",
+  "ke": {
+    "id": "KE1669",
+    "title": "Increased, DNA damage and mutation",
+    "edited": "2019-08-13",
+    "description": "DNA damages are alteration of the DNA backbone including abasic site, single or double strand breaks or inter-strand crosslinks. These damages could be recognized and repaired by specialized enzymes. However, if damages persist, mutation in the DNA sequences can occur. Unlike DNA damages, DNA mutations when both strands are modified cannot be repaired and are heritable. Mutations affect the genotype and could affect phenotype. Different mechanisms are implicated in DNA damage such as oxidative burst, DNA repair dysfunction or centrosome amplification and chromosome instability [1]."
+  },
+  "quote": [
+    "micronucleus formation (OECD n°487)"
+  ],
+  "description": "Measures the formation of micronuclei as an indicator of DNA damage.",
+  "support": 9,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "micronucleus formation",
+      "models": 8,
+      "others": [
+        {
+          "value": "micronucleus test",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "micronucleus formation",
+      "models": 7,
+      "others": [
+        {
+          "value": "micronucleus frequency",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "DNA",
+      "models": 4,
+      "others": [
+        {
+          "value": "chromosome",
+          "models": 3
+        },
+        {
+          "value": "cell",
+          "models": 1
+        },
+        {
+          "value": "cell nucleus",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "DNA damage",
+      "models": 5,
+      "others": [
+        {
+          "value": "DNA damage response",
+          "models": 3
+        },
+        {
+          "value": "chromosome segregation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 6,
+      "others": [
+        {
+          "value": "disrupted",
+          "models": 2
+        },
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 9,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 7,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "guideline": {
+      "value": "OECD n°487",
+      "models": 4,
+      "others": [
+        {
+          "value": "OECD TG 487",
+          "models": 5
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 7,
+      "others": [
+        {
+          "value": "low",
+          "models": 1
+        },
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "DNA",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "DNA damage",
+      "given": null
+    }
+  }
+}

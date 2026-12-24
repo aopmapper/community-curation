@@ -1,0 +1,119 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY4131",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH53",
+    "name": "acridine orange staining",
+    "key_events": 1
+  },
+  "content_hash": "sha256:9a349d3b68d48c2f3ab0f0a98655bc08cf859ef2774661e08da6160a637293a9",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "quote": [
+    "Changes in morphology can be observed by using acridine orange (AO), a weak base that accumulates in the acidic compartment of the cell mainly composed of lysosomes.",
+    "Red fluorescence is exhibited when it is highly concentrated in acidic vesicles, while green fluorescence is exhibited when it's less concentrated in other parts of the cell (Li et al., 2000; Reiners et al., 2002; Kroemer and Jäättelä, 2005)."
+  ],
+  "description": "Acridine orange (AO) is a weak base that accumulates in acidic compartments like lysosomes. Red fluorescence indicates high concentration in acidic vesicles, while green fluorescence indicates lower concentration in other cell parts.",
+  "support": 3,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "acridine orange staining",
+      "models": 3,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "fluorescence intensity (red/green)",
+      "models": 1,
+      "others": [
+        {
+          "value": "red and green fluorescence intensity",
+          "models": 1
+        },
+        {
+          "value": "red/green fluorescence ratio for lysosomal acidity",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lysosome",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "pH regulation",
+      "models": 1,
+      "others": [
+        {
+          "value": "acidification",
+          "models": 1
+        },
+        {
+          "value": "lysosomal acidification",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "abnormal",
+      "models": 1,
+      "others": [
+        {
+          "value": "disrupted",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "CL:0000272",
+      "check": "review_suggested",
+      "given_is": "obsolete cambial initial",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0005764",
+      "suggested_is": "lysosome"
+    },
+    "kec_triple.biological_process": {
+      "name": "pH regulation",
+      "given": "GO:0000305",
+      "check": "review_no_match",
+      "given_is": "response to oxygen radical",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

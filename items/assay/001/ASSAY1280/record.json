@@ -1,0 +1,144 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1280",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1927",
+    "name": "Time-lapse microscopy",
+    "key_events": 6
+  },
+  "content_hash": "sha256:8f557b1ab2b810824e4f7bb8dc0860cde93f46dc338a6938a55caa652e0103ac",
+  "ke": {
+    "id": "KE1668",
+    "title": "Frustrated phagocytosis",
+    "edited": "2022-09-16",
+    "description": "Phagocytosis is the first line of defence of the organism against foreign matter and therefore is essential for the maintenance of the homeostasis [1]. This process, mainly performed by macrophages, is dividing in two steps, first after recognition and internalization of the foreign matter, the phagosome is formed, and second, this structure is mature in a degradative compartment [1]. In the lung tissue, macrophages located in the alveolar space are involved in the clearance of foreign matter inhaled."
+  },
+  "quote": [
+    "Using\nin vitro\ncell models, such as macrophages or epithelial cells, the analysis of interaction between HARN and cells could be performed in time-lapse microscopy\n[7]"
+  ],
+  "description": "This assay uses time-lapse microscopy to observe the interaction between HARN and cells over time, providing a direct measurement of frustrated phagocytosis.",
+  "support": 4,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "time-lapse microscopy",
+      "models": 3,
+      "others": [
+        {
+          "value": "time-lapse video microscopy",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "interaction between HARN and cells",
+      "models": 3,
+      "others": [
+        {
+          "value": "cell interaction with HARN",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cell",
+      "models": 1,
+      "others": [
+        {
+          "value": "macrophage",
+          "models": 2
+        },
+        {
+          "value": "macrophages",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 4,
+      "others": []
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 3,
+      "others": [
+        {
+          "value": "frustrated",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 4,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 4,
+      "others": []
+    },
+    "cell_types": {
+      "value": [
+        "macrophages",
+        "epithelial cells"
+      ],
+      "models": 3,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/CL_0000236",
+            "http://purl.obolibrary.org/obo/CL_0000066"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "cell-cell interaction",
+      "given": "GO_0008697",
+      "check": "review_no_match",
+      "given_is": "4-deoxy-L-threo-5-hexosulose-uronate ketol-isomerase activity",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "cell",
+      "given": "CL:0000004",
+      "check": "corrected",
+      "given_is": "obsolete cell by organism",
+      "suggested": "http://purl.obolibrary.org/obo/CL_0000000",
+      "suggested_is": "cell"
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "GO:0006914",
+      "check": "corrected",
+      "given_is": "autophagy",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006909",
+      "suggested_is": "phagocytosis"
+    }
+  }
+}

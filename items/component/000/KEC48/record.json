@@ -1,0 +1,74 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC48",
+  "kind": "component",
+  "published_as": "a3c2887b-ee40-5b1f-9dc8-0a0c1fad82f5",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:97e438315cba9b1c86d49ded99cdfa22146203a3ee6ef29bfea41105b819dc32",
+  "ke": {
+    "id": "KE1595",
+    "title": "Oxidation/denatuation of membrane proteins",
+    "edited": "2019-07-04",
+    "description": "Reactive oxygen species yielded from photoactivated chemicals can cause cross-linking of proteins and oxidation of sulfydryl groups resulting in disulfide cross-links (Dalle Carbonare and Pathak, 1992)."
+  },
+  "support": 8,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "membrane protein",
+      "models": 5,
+      "others": [
+        {
+          "value": "membrane proteins",
+          "models": 3
+        }
+      ]
+    },
+    "process": {
+      "value": "protein oxidation",
+      "models": 6,
+      "others": [
+        {
+          "value": "protein denaturation",
+          "models": 2
+        },
+        {
+          "value": "disulfide bond formation",
+          "models": 1
+        },
+        {
+          "value": "oxidation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 8,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "membrane protein",
+      "given": "http://purl.obolibrary.org/obo/GO_0031224",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "protein oxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0051349",
+      "check": "not_checked"
+    }
+  }
+}

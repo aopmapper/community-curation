@@ -1,0 +1,128 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY760",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH995",
+    "name": "Immunohistochemistry",
+    "key_events": 55
+  },
+  "content_hash": "sha256:4f1395bc1f037c510d501a524dff8d8173e878d03a1f1eec4a5bc8d878bff76c",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "quote": [
+    "Thus, a suit of pro-inflammatory mediators specific to cell types are assessed using the same techniques mentioned above (real-time reverse transcription-polymerase chain reaction [qRT-PCR], enzyme-linked immunosorbent assays [ELISA], immunohistochemistry) in cell culture models, as indicative of recruitment of cells into the lungs."
+  ],
+  "description": "Immunohistochemistry is used to assess pro-inflammatory mediators specific to cell types in cell culture models.",
+  "support": 4,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "immunohistochemistry",
+      "models": 4,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "pro-inflammatory mediators",
+      "models": 3,
+      "others": [
+        {
+          "value": "presence/levels of pro-inflammatory mediators",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "protein",
+      "models": 1,
+      "others": [
+        {
+          "value": "pro-inflammatory mediators",
+          "models": 2
+        },
+        {
+          "value": "cytokine",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 3,
+      "others": [
+        {
+          "value": "inflammation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 1,
+      "others": [
+        {
+          "value": "change",
+          "models": 3
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 4,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "protein",
+      "given": "PR:00000000001",
+      "check": "review_ambiguous",
+      "given_is": null,
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "GO:0006954",
+      "check": "ok"
+    }
+  }
+}

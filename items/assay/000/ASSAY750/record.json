@@ -1,0 +1,181 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY750",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH573",
+    "name": "ELISA",
+    "key_events": 103
+  },
+  "content_hash": "sha256:8fe266d78b0cf2190119d3c15827370a2c009b5a43135f27ae843a5fbf98e04e",
+  "ke": {
+    "id": "KE1496",
+    "title": "Increased, secretion of proinflammatory mediators",
+    "edited": "2026-06-22",
+    "description": "Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species. Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors."
+  },
+  "quote": [
+    "Enzyme-linked immunosorbent assays (ELISA) – permit quantitative measurement of antigens in biological samples.",
+    "Both ELISA and qRT-PCR assays are used in vivo and are readily applicable to in vitro cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays."
+  ],
+  "description": "Permits quantitative measurement of antigens in biological samples using the same method as described for the MIE in AOP173. Can be used with cell culture supernatants or whole cell homogenates.",
+  "support": 4,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "ELISA",
+      "models": 4,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "antigen concentration",
+      "models": 2,
+      "others": [
+        {
+          "value": "quantitative measurement of antigens",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "antigen",
+      "models": 1,
+      "others": [
+        {
+          "value": "pro-inflammatory mediator",
+          "models": 1
+        },
+        {
+          "value": "pro-inflammatory mediators",
+          "models": 1
+        },
+        {
+          "value": "pro-inflammatory molecules",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "immune response",
+      "models": 1,
+      "others": [
+        {
+          "value": "inflammation",
+          "models": 2
+        },
+        {
+          "value": "inflammatory response",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        },
+        {
+          "value": "in_vitro",
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "epithelial cells",
+            "endothelial cells",
+            "fibroblasts"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "lung epithelial cells",
+            "macrophages",
+            "fibroblasts"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "lung epithelial cells",
+            "macrophages",
+            "fibroblasts",
+            "endothelial cells"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "human"
+          ],
+          "models": 2
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "antigen",
+      "given": "GO:0001635",
+      "check": "review_ambiguous",
+      "given_is": "calcitonin gene-related peptide receptor activity",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "immune response",
+      "given": "GO:0002732",
+      "check": "corrected",
+      "given_is": "positive regulation of dendritic cell cytokine production",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006955",
+      "suggested_is": "immune response"
+    }
+  }
+}

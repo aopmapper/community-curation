@@ -1,0 +1,208 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3747",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH942",
+    "name": "Hydroxyproline assay",
+    "key_events": 3
+  },
+  "content_hash": "sha256:584fb6cd666e20e97893327e569a9340977a4536c6d03366148c5bb50dcc9cb9",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "quote": [
+    "Hydroxyproline is a non-proteinogenic amino acid formed by the prolyl-4-hydroxylase. Hydroxyproline is only found in collagen and thus, it serves as a direct measure of the amount of collagen present in cells or tissues. Colorimetric methods are readily available and have been extensively used to quantify collagen using this assay"
+  ],
+  "description": "Quantifies collagen by measuring hydroxyproline, a non-proteinogenic amino acid unique to collagen, using colorimetric methods.",
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Hydroxyproline assay",
+      "models": 7,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "hydroxyproline content",
+      "models": 4,
+      "others": [
+        {
+          "value": "hydroxyproline concentration",
+          "models": 1
+        },
+        {
+          "value": "hydroxyproline content (collagen amount)",
+          "models": 1
+        },
+        {
+          "value": "hydroxyproline content (surrogate for collagen amount)",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "collagen",
+      "models": 6,
+      "others": [
+        {
+          "value": "collagen type I",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "collagen biosynthetic process",
+      "models": 2,
+      "others": [
+        {
+          "value": "collagen metabolic process",
+          "models": 2
+        },
+        {
+          "value": "collagen accumulation",
+          "models": 1
+        },
+        {
+          "value": "collagen biosynthesis",
+          "models": 1
+        },
+        {
+          "value": "protein biosynthesis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 7,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 5,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "tissue",
+            "cells"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "high",
+      "models": 1,
+      "others": [
+        {
+          "value": "medium",
+          "models": 4
+        },
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "hydroxyproline",
+      "given": "CHEBI_17257",
+      "check": "corrected",
+      "given_is": "bis-gamma-glutamylcystine",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_24741",
+      "suggested_is": "hydroxyproline"
+    },
+    "ontology_terms[1]": {
+      "name": "collagen",
+      "given": "GO_0005581",
+      "check": "review_close",
+      "given_is": "collagen trimer",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_3815",
+      "suggested_is": "Collagen"
+    },
+    "kec_triple.biological_object": {
+      "name": "collagen",
+      "given": "http://purl.obolibrary.org/obo/GO_0005581",
+      "check": "review_close",
+      "given_is": "collagen trimer",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_3815",
+      "suggested_is": "Collagen"
+    },
+    "kec_triple.biological_process": {
+      "name": "collagen biosynthetic process",
+      "given": "http://purl.obolibrary.org/obo/GO_0032964",
+      "check": "ok"
+    }
+  }
+}

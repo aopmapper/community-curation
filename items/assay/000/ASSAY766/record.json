@@ -1,0 +1,121 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY766",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH185",
+    "name": "BALF protein content",
+    "key_events": 1
+  },
+  "content_hash": "sha256:577c07f56c6f4ee84f899fe63d8eadf0f63efe0c714f321b7e2d2acb4412fbc4",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "quote": [
+    "Compromised ACM barrier integrity\nin vivo\ncan be measured by measuring total protein or total albumin content in the BALF derived from experimental animals exposed to lung toxicants or in human patients suffering from lung fibrosis."
+  ],
+  "description": "Measures total protein or albumin content in bronchoalveolar lavage fluid (BALF) to assess alveolar capillary membrane (ACM) integrity. Increased protein/albumin indicates a compromised barrier.",
+  "support": 3,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "BALF protein content",
+      "models": 2,
+      "others": [
+        {
+          "value": "BALF protein/albumin/urea content",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "protein/albumin content",
+      "models": 1,
+      "others": [
+        {
+          "value": "total protein, albumin, or urea content",
+          "models": 1
+        },
+        {
+          "value": "total protein, total albumin, or total urea content",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "alveolar capillary membrane",
+      "models": 3,
+      "others": []
+    },
+    "process": {
+      "value": "barrier function",
+      "models": 1,
+      "others": [
+        {
+          "value": "barrier integrity",
+          "models": 1
+        },
+        {
+          "value": "membrane integrity",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "alveolar capillary membrane",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "barrier function",
+      "given": "GO:0008533",
+      "check": "review_no_match",
+      "given_is": "obsolete astacin activity",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

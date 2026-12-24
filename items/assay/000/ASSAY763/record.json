@@ -1,0 +1,171 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY763",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1553",
+    "name": "Precision cut lung slices (PCLS)",
+    "key_events": 2
+  },
+  "content_hash": "sha256:11648110206ec1abb4e170e43c0923b7449e6f2a191aefb35f2b5dbf893ac81b",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "quote": [
+    "the use of precision cut lung slices can allow for limited assessment of recruitment of tissue resident inflammatory cells, based on the repertoire of cells remaining in the specific slice following harvesting. This method was used to show that there is a histological increase in inflammatory foci following treatment with bleomycin and MWCNTs (Rahman et al., 2020)."
+  ],
+  "description": "Assesses the recruitment of tissue resident inflammatory cells in lung slices based on histological changes following treatment.",
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "precision cut lung slices",
+      "models": 4,
+      "others": [
+        {
+          "value": "precision cut lung slice",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "inflammatory foci",
+      "models": 3,
+      "others": [
+        {
+          "value": "histological count of inflammatory foci",
+          "models": 1
+        },
+        {
+          "value": "histological increase in inflammatory foci",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "tissue resident inflammatory cells",
+      "models": 1,
+      "others": [
+        {
+          "value": "inflammatory cell",
+          "models": 2
+        },
+        {
+          "value": "inflammatory cells",
+          "models": 1
+        },
+        {
+          "value": "inflammatory focus",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 2,
+      "others": [
+        {
+          "value": "immune response",
+          "models": 1
+        },
+        {
+          "value": "leukocyte migration",
+          "models": 1
+        },
+        {
+          "value": "recruitment",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 5,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 5,
+      "others": []
+    },
+    "method_type": {
+      "value": "ex_vivo",
+      "models": 4,
+      "others": [
+        {
+          "value": "in_vitro",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 5,
+      "others": []
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "tissue resident inflammatory cells"
+          ],
+          "models": 2
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lung",
+      "given": "UBERON_0002048",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "tissue resident inflammatory cells",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006954",
+      "check": "ok"
+    }
+  }
+}

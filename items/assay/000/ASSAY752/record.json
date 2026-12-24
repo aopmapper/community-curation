@@ -1,0 +1,153 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY752",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH573",
+    "name": "ELISA",
+    "key_events": 103
+  },
+  "content_hash": "sha256:fe50f315e74fea27e03b6b3998c9cfa279d396f23c4483f48d571297ea0c990f",
+  "ke": {
+    "id": "KE1496",
+    "title": "Increased, secretion of proinflammatory mediators",
+    "edited": "2026-06-22",
+    "description": "Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species. Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors."
+  },
+  "quote": [
+    "Enzyme-linked immunosorbent assays (ELISA) – permit quantitative measurement of antigens in biological samples.",
+    "Both ELISA and qRT-PCR assays are used in vivo and are readily applicable to in vitro cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays."
+  ],
+  "description": "Quantitative measurement of antigens (e.g., pro-inflammatory cytokines) in biological samples using enzyme-linked immunosorbent assay.",
+  "support": 2,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "ELISA",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "protein concentration",
+      "models": 1,
+      "others": [
+        {
+          "value": "cytokine protein concentration",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "protein",
+      "models": 1,
+      "others": [
+        {
+          "value": "cytokine protein",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung epithelial cells",
+            "macrophages",
+            "fibroblasts",
+            "epithelial cells",
+            "endothelial cells",
+            "immortalized human alveolar epithelial cells",
+            "idiopathic pulmonary fibrosis patient derived fibroblasts"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "mouse",
+            "rat",
+            "human"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "protein",
+      "given": "PR_000000001",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "protein",
+      "given": "http://purl.obolibrary.org/obo/PR_000000001",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006954",
+      "check": "ok"
+    }
+  }
+}

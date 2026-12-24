@@ -1,0 +1,75 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC5",
+  "kind": "component",
+  "published_as": "c395192a-b2cd-5d32-b09c-f96ccf69a11b",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:f8df9362158bae240397c73ca8d2c14647fab894d4906c9b87373d8691b1fb8c",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "lysosomal membrane",
+      "models": 3,
+      "others": [
+        {
+          "value": "lysosome",
+          "models": 4
+        }
+      ]
+    },
+    "process": {
+      "value": "lysosomal membrane permeability",
+      "models": 5,
+      "others": [
+        {
+          "value": "apoptosis",
+          "models": 1
+        },
+        {
+          "value": "lysosome membrane permeabilization",
+          "models": 1
+        },
+        {
+          "value": "membrane permeability",
+          "models": 1
+        },
+        {
+          "value": "necrosis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 7,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lysosomal membrane",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "lysosomal membrane permeability",
+      "given": null
+    }
+  }
+}

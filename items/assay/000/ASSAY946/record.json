@@ -1,0 +1,104 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY946",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH982",
+    "name": "Immunocytochemistry",
+    "key_events": 7
+  },
+  "content_hash": "sha256:e3f36859cc94fe80991704c5cd441a07bd7daaeee690393fc650da4d9c6a61cd",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Another way of studying co-localization is immunocytochemistry applied to fixed cells. This method allows employing specific antibodies to different proteins present along the endocytic vesicles and organelles"
+  ],
+  "description": "Uses specific antibodies against proteins in endocytic vesicles and organelles on fixed cells to study co-localization.",
+  "support": 2,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Immunocytochemistry",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "protein localization",
+      "models": 2,
+      "others": []
+    },
+    "object": {
+      "value": "protein",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 1,
+      "others": [
+        {
+          "value": "protein localization",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "not_specified",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "endocytic vesicle",
+      "given": "GO_0005737",
+      "check": "corrected",
+      "given_is": "cytoplasm",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0030139",
+      "suggested_is": "endocytic vesicle"
+    },
+    "kec_triple.biological_object": {
+      "name": "protein",
+      "given": "http://purl.obolibrary.org/obo/PR_000000001",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006826",
+      "check": "corrected",
+      "given_is": "iron ion transport",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006897",
+      "suggested_is": "endocytosis"
+    }
+  }
+}

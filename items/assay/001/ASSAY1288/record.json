@@ -1,0 +1,173 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1288",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH304",
+    "name": "carcinogenesis study",
+    "key_events": 1
+  },
+  "content_hash": "sha256:6b920155d5427bf6c8f775b42e51d08759341f89926e11cb1f6c40291e56a1a7",
+  "ke": {
+    "id": "KE1670",
+    "title": "Lung cancer",
+    "edited": "2019-08-13",
+    "description": "Lung cancer is one of the most prevalent cancer in the world. This cancer occur mainly at the level of bronchial cells and affect more rarely at the level of alveoli. Lung cancer affects more men rather than women because of tabacco consumption (trend is reversing). This disease is at the first place on terms of mortality due to the late detection (Cancer League, WHO)."
+  },
+  "quote": [
+    "In animal experiments, the OECD guidelines n°451 provide the procedure for the study of carcinogenesis development."
+  ],
+  "description": "Assessment of cancer development in animal models following OECD guidelines. This involves monitoring for tumor formation and progression.",
+  "support": 4,
+  "models": [
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "carcinogenesis study",
+      "models": 1,
+      "others": [
+        {
+          "value": "carcinogenesis development study",
+          "models": 1
+        },
+        {
+          "value": "OECD guideline 451 carcinogenesis study",
+          "models": 1
+        },
+        {
+          "value": "OECD Guideline 451 carcinogenicity study",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "carcinogenesis development",
+      "models": 3,
+      "others": [
+        {
+          "value": "development of tumors",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cell",
+      "models": 1,
+      "others": [
+        {
+          "value": "lung cell",
+          "models": 1
+        },
+        {
+          "value": "organ",
+          "models": 1
+        },
+        {
+          "value": "tumor cells",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "neoplastic process",
+      "models": 1,
+      "others": [
+        {
+          "value": "carcinogenesis",
+          "models": 2
+        },
+        {
+          "value": "cell proliferation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 4,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 2
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "animal"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "rodent"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "guideline": {
+      "value": "OECD TG 451",
+      "models": 4,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "cell",
+      "given": "CL:0000000",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "neoplastic process",
+      "given": "GO:0008274",
+      "check": "review_no_match",
+      "given_is": "GO_0008274",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

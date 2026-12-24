@@ -1,0 +1,139 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY747",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH2112",
+    "name": "Western blot",
+    "key_events": 101
+  },
+  "content_hash": "sha256:734fd578bb3180ba38c41d4617d6c41baf9d876f745cf40f199ca0fbbf5dfa0d",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "Western blot is another method that can be used to quantify the release of various alarmins using specific antibodies."
+  ],
+  "description": "Detection and quantification of specific proteins using gel electrophoresis and antibody probing.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "ibm-granite--granite-4.0-h-small-FP8"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "western blot",
+      "models": 3,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "protein expression level",
+      "models": 2,
+      "others": [
+        {
+          "value": "protein expression",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "alarmins",
+      "models": 1,
+      "others": [
+        {
+          "value": "protein",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "cellular response to stress",
+      "models": 1,
+      "others": [
+        {
+          "value": "inflammatory response",
+          "models": 2
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 2
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "human",
+            "mouse"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "western blot",
+      "given": "OBI_0000275",
+      "check": "review_suggested",
+      "given_is": "analyte role",
+      "suggested": "http://www.bioassayontology.org/bao#BAO_0002424",
+      "suggested_is": "western blot"
+    },
+    "ontology_terms[1]": {
+      "name": "protein",
+      "given": "GO_0005515",
+      "check": "review_close",
+      "given_is": "protein binding",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "alarmins",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "cellular response to stress",
+      "given": "http://purl.obolibrary.org/obo/GO_0033554",
+      "check": "ok"
+    }
+  }
+}

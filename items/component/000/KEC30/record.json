@@ -1,0 +1,72 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC30",
+  "kind": "component",
+  "published_as": "1f9c8293-638e-523c-b1de-fdcb19f7feb3",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:cc2c2ad612bc46cbad409c50fd12626d2cd516879e339d0e78c7cba4c3f86ade",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "support": 8,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "alveolar-capillary membrane",
+      "models": 8,
+      "others": []
+    },
+    "process": {
+      "value": "barrier integrity",
+      "models": 2,
+      "others": [
+        {
+          "value": "barrier function",
+          "models": 2
+        },
+        {
+          "value": "gas exchange",
+          "models": 2
+        },
+        {
+          "value": "alveolar capillary membrane integrity",
+          "models": 1
+        },
+        {
+          "value": "tight junction assembly",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 8,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "alveolar-capillary membrane",
+      "given": "http://purl.obolibrary.org/obo/UBERON_0002101",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "barrier integrity",
+      "given": null
+    }
+  }
+}

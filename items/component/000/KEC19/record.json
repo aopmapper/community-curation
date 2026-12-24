@@ -1,0 +1,55 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC19",
+  "kind": "component",
+  "published_as": "4782fa64-29b1-50ee-a370-3415bb276e2c",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:feda550321b5973529880498b7f34f76f15331b135d1b127b4af393064cf9b32",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "support": 2,
+  "models": [
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "Toll-like receptors",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "inflammation",
+      "models": 1,
+      "others": [
+        {
+          "value": "tissue inflammation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "functional change",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "Toll-like receptors",
+      "given": "http://purl.obolibrary.org/obo/PR_0000000000",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammation",
+      "given": "http://purl.obolibrary.org/obo/GO_0006954",
+      "check": "not_checked"
+    }
+  }
+}

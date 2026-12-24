@@ -1,0 +1,136 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY740",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1250",
+    "name": "Microscopy Examination",
+    "key_events": 6
+  },
+  "content_hash": "sha256:c6ebeaed32d0e5aadd9b634ee552d5154cde727938fc7aa0db81fd5359b7c0d4",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "Frustrated phagocytosis is assessed using microscopic techniques such as time-lapse microscopy, backscatter electron microscopy and others",
+    "Using laser scanning, fluorescence, and enhanced darkfield microscopy, CNT interaction with the resident cells of the model was shown"
+  ],
+  "description": "Various microscopy techniques (time-lapse, backscatter electron, confocal, laser scanning, darkfield) used to visualize nanoparticle interaction with cells and assess frustrated phagocytosis.",
+  "support": 2,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Microscopy",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "cellular uptake and phagocytosis",
+      "models": 1,
+      "others": [
+        {
+          "value": "cellular uptake and particle-cell interaction",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cell",
+      "models": 1,
+      "others": [
+        {
+          "value": "cell membrane",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 2,
+      "others": []
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung epithelium"
+      ],
+      "models": 1,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": [
+        "epithelial cells",
+        "immune cells",
+        "primary human alveolar epithelial cells",
+        "endothelial cells",
+        "fibroblasts"
+      ],
+      "models": 1,
+      "others": []
+    },
+    "species": {
+      "value": [
+        "human"
+      ],
+      "models": 1,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "phagocytosis",
+      "given": "GO_0004407",
+      "check": "corrected",
+      "given_is": "histone deacetylase activity",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006909",
+      "suggested_is": "phagocytosis"
+    },
+    "kec_triple.biological_object": {
+      "name": "cell",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0004407",
+      "check": "corrected",
+      "given_is": "histone deacetylase activity",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0006909",
+      "suggested_is": "phagocytosis"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY4138",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1014",
+    "name": "immunostaining of lysosomal membrane proteins",
+    "key_events": 1
+  },
+  "content_hash": "sha256:4f0c5eeb4a2b0ef5db122f12b5c21adbf43287c93bcee267e94a6a6c2fa885ea",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "quote": [
+    "More specific staining can be achieved by staining with antibodies against lysosomal membrane proteins (Kroemer and Jäättelä, 2005)."
+  ],
+  "description": "This assay uses antibodies against lysosomal membrane proteins to visualize lysosomal membrane integrity and localization via fluorescence microscopy.",
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "immunostaining of lysosomal membrane proteins",
+      "models": 1,
+      "others": [
+        {
+          "value": "immunostaining of lysosomal enzymes",
+          "models": 4
+        },
+        {
+          "value": "Immunostaining with antibodies against lysosomal membrane proteins",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "lysosomal membrane protein localization",
+      "models": 2,
+      "others": [
+        {
+          "value": "lysosomal enzyme localization",
+          "models": 2
+        },
+        {
+          "value": "lysosomal enzyme localization (permeabilization)",
+          "models": 1
+        },
+        {
+          "value": "lysosomal membrane permeabilization",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lysosomal membrane",
+      "models": 5,
+      "others": []
+    },
+    "process": {
+      "value": "lysosomal membrane organization",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosomal membrane permeabilization",
+          "models": 3
+        },
+        {
+          "value": "lysosome organization",
+          "models": 1
+        },
+        {
+          "value": "permeabilization",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 2,
+      "others": [
+        {
+          "value": "increased",
+          "models": 1
+        },
+        {
+          "value": "morphological change",
+          "models": 1
+        },
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": [
+        {
+          "value": "increase",
+          "models": 2
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 4,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lysosomal membrane",
+      "given": "GO_0005765",
+      "check": "ok"
+    },
+    "ontology_terms[1]": {
+      "name": "immunostaining",
+      "given": "OBI_0000286",
+      "check": "review_no_match",
+      "given_is": "precipitate",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "lysosomal membrane",
+      "given": "http://purl.obolibrary.org/obo/GO_0005765",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "lysosomal membrane organization",
+      "given": null
+    }
+  }
+}

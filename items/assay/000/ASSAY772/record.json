@@ -1,0 +1,205 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY772",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1129",
+    "name": "LDH release assay",
+    "key_events": 7
+  },
+  "content_hash": "sha256:947935acce4ba1b73d2383e34eafb19e4630277a4964e69c4f1d0f6e695607d0",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "quote": [
+    "Lactate dehydrogenase (LDH) release assay is a very sensitive cytotoxicity assay that measures the amount of LDH released in the media following membrane injury. The assay is based on measuring the reduction of nicotinamide adenine dinucleotide (NAD) and conversion of a tetrazolium dye that is measured at a wavelength of 490 nm."
+  ],
+  "description": "Measures lactate dehydrogenase released into the media following cell membrane injury, quantified via NAD reduction and tetrazolium dye conversion.",
+  "support": 8,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "LDH release assay",
+      "models": 4,
+      "others": [
+        {
+          "value": "Lactate dehydrogenase (LDH) release assay",
+          "models": 3
+        },
+        {
+          "value": "LDH release",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "LDH activity in media",
+      "models": 1,
+      "others": [
+        {
+          "value": "LDH release",
+          "models": 5
+        },
+        {
+          "value": "LDH concentration in culture medium",
+          "models": 1
+        },
+        {
+          "value": "LDH release in media",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cell membrane",
+      "models": 6,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        },
+        {
+          "value": "plasma membrane",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "membrane integrity",
+      "models": 3,
+      "others": [
+        {
+          "value": "cytotoxicity",
+          "models": 3
+        },
+        {
+          "value": "cell death",
+          "models": 1
+        },
+        {
+          "value": "membrane permeability",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 5,
+      "others": [
+        {
+          "value": "increased",
+          "models": 2
+        },
+        {
+          "value": "decreased",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 8,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 8,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 3
+        }
+      ]
+    },
+    "cell_types": {
+      "value": [
+        "alveolar macrophages",
+        "dendritic cells",
+        "epithelial cells",
+        "neutrophils"
+      ],
+      "models": 5,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/CL_0000232",
+            "http://purl.obolibrary.org/obo/CL_0000234",
+            "http://purl.obolibrary.org/obo/CL_0000066",
+            "http://purl.obolibrary.org/obo/CL_0000127"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": [
+        "human",
+        "experimental animals"
+      ],
+      "models": 2,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 5,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "lactate dehydrogenase activity",
+      "given": "GO_0001756",
+      "check": "corrected",
+      "given_is": "somitogenesis",
+      "suggested": "http://purl.obolibrary.org/obo/GO_0004457",
+      "suggested_is": "lactate dehydrogenase activity"
+    },
+    "kec_triple.biological_object": {
+      "name": "cell membrane",
+      "given": "http://purl.obolibrary.org/obo/GO_0005886",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "membrane integrity",
+      "given": "http://purl.obolibrary.org/obo/GO_0008361",
+      "check": "review_no_match",
+      "given_is": "regulation of cell size",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

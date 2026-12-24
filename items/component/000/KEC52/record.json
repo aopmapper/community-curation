@@ -1,0 +1,56 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC52",
+  "kind": "component",
+  "published_as": "517ce1fe-801d-567a-a471-9406fa3187cd",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:aa8aceff4d9e135d28f31e3d4ad7baba6e63fec99dda717b795b485d36f2a035",
+  "ke": {
+    "id": "KE1668",
+    "title": "Frustrated phagocytosis",
+    "edited": "2022-09-16",
+    "description": "Phagocytosis is the first line of defence of the organism against foreign matter and therefore is essential for the maintenance of the homeostasis [1]. This process, mainly performed by macrophages, is dividing in two steps, first after recognition and internalization of the foreign matter, the phagosome is formed, and second, this structure is mature in a degradative compartment [1]. In the lung tissue, macrophages located in the alveolar space are involved in the clearance of foreign matter inhaled."
+  },
+  "support": 4,
+  "models": [
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "phagosome",
+      "models": 4,
+      "others": []
+    },
+    "process": {
+      "value": "phagosome maturation",
+      "models": 3,
+      "others": [
+        {
+          "value": "maturation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "disrupted",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "phagosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0019882",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "phagosome maturation",
+      "given": null
+    }
+  }
+}

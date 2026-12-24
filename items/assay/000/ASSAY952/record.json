@@ -1,0 +1,127 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY952",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH380",
+    "name": "Pulse-chase co-localization assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:df5bde65ba2cb5b95b10bf2ab7bd0053c32f7c6aa25847a9f02be31fe71f5e0b",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "Co-localization studies of nanomaterials with specific endocytosis markers and structures “pulse-chase” design: proteins, such as transferrin or cholera toxin B (CTB), with known trafficking pathways are exposed to cells simultaneously or before the nanomaterial (“pulse”) and their inclusion or exclusion from the same vesicles is detected at different time points (“chase”) (Sahay et al., 2010)."
+  ],
+  "description": "Proteins with known trafficking pathways are exposed to cells simultaneously or before nanomaterials, and their inclusion/exclusion from vesicles is detected over time.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Pulse-chase co-localization assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "Co-localization pulse-chase assay",
+          "models": 1
+        },
+        {
+          "value": "Pulse-Chase Co-localization",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "co-localization of proteins and nanomaterials in vesicles",
+      "models": 1,
+      "others": [
+        {
+          "value": "co-localization of nanomaterials with endocytosis markers",
+          "models": 1
+        },
+        {
+          "value": "co-localization of nanomaterials with markers",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "endocytic vesicle",
+      "models": 2,
+      "others": [
+        {
+          "value": "vesicle",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "endocytosis",
+      "models": 2,
+      "others": [
+        {
+          "value": "intracellular trafficking",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "change",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "endocytosis",
+      "given": "GO_0006897",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "endocytic vesicle",
+      "given": "http://purl.obolibrary.org/obo/GO_0030139",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "endocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006897",
+      "check": "ok"
+    }
+  }
+}

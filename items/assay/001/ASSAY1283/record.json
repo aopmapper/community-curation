@@ -1,0 +1,204 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1283",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH400",
+    "name": "Comet assay",
+    "key_events": 11
+  },
+  "content_hash": "sha256:c864e1d33ceb851c5359723f63df8ad4a8a4eb9ca3231ee840f51e72f41ccf89",
+  "ke": {
+    "id": "KE1669",
+    "title": "Increased, DNA damage and mutation",
+    "edited": "2019-08-13",
+    "description": "DNA damages are alteration of the DNA backbone including abasic site, single or double strand breaks or inter-strand crosslinks. These damages could be recognized and repaired by specialized enzymes. However, if damages persist, mutation in the DNA sequences can occur. Unlike DNA damages, DNA mutations when both strands are modified cannot be repaired and are heritable. Mutations affect the genotype and could affect phenotype. Different mechanisms are implicated in DNA damage such as oxidative burst, DNA repair dysfunction or centrosome amplification and chromosome instability [1]."
+  },
+  "quote": [
+    "comet assay with different protocols for the detection of double and single-strand breaks, DNA-DNA and DNA-protein crosslinks, adduct and oxidized nucleotides (OECD n°489)"
+  ],
+  "description": "Detects DNA strand breaks, DNA-DNA and DNA-protein crosslinks, adducts, and oxidized nucleotides.",
+  "support": 9,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "comet assay",
+      "models": 9,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "DNA strand breaks",
+      "models": 2,
+      "others": [
+        {
+          "value": "DNA damage (strand breaks, crosslinks, adducts, oxidized nucleotides)",
+          "models": 1
+        },
+        {
+          "value": "DNA strand breaks and crosslinks",
+          "models": 1
+        },
+        {
+          "value": "DNA strand breaks, crosslinks, adducts, oxidized nucleotides",
+          "models": 1
+        },
+        {
+          "value": "DNA strand breaks, crosslinks, and adducts",
+          "models": 1
+        },
+        {
+          "value": "DNA strand breaks, DNA adducts, DNA crosslinks, oxidized nucleotides",
+          "models": 1
+        },
+        {
+          "value": "DNA strand breaks, DNA crosslinks, DNA adducts, oxidized nucleotides",
+          "models": 1
+        },
+        {
+          "value": "double and single-strand breaks, DNA-DNA and DNA-protein crosslinks, adduct and oxidized nucleotides",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "DNA",
+      "models": 9,
+      "others": []
+    },
+    "process": {
+      "value": "DNA damage",
+      "models": 4,
+      "others": [
+        {
+          "value": "DNA damage response",
+          "models": 2
+        },
+        {
+          "value": "DNA repair",
+          "models": 2
+        },
+        {
+          "value": "DNA strand break",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 6,
+      "others": [
+        {
+          "value": "decreased",
+          "models": 1
+        },
+        {
+          "value": "disrupted",
+          "models": 1
+        },
+        {
+          "value": "pathological",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 8,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 7,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "guideline": {
+      "value": "OECD n°489",
+      "models": 4,
+      "others": [
+        {
+          "value": "OECD TG 489",
+          "models": 5
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 7,
+      "others": [
+        {
+          "value": "medium",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "DNA",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "DNA damage",
+      "given": null
+    }
+  }
+}

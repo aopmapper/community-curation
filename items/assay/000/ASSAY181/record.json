@@ -1,0 +1,140 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY181",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1337",
+    "name": "NBT reduction assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:9f83cfa85149856854518f01a3d51b8cbd0d410bd17d7a963d2b957fdc0974f1",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "Chattopadhyay, Sukumar, et al. (2002) assayed the generation of free radicals within the cells and their extracellular release in the medium by addition of yellow NBT salt solution (Park et al., 1968). Extracellular release of ROS converted NBT to a purple colored formazan. The cells were incubated with 100 ml of 1 mg/ml NBT solution for 1 h at 37 °C and the product formed was assayed at 550 nm in an Anthos 2001 plate reader."
+  ],
+  "description": "Measures extracellular release of ROS by reduction of NBT to formazan, quantified spectrophotometrically.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "NBT reduction assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "NBT",
+          "models": 1
+        },
+        {
+          "value": "NBT extracellular ROS assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "extracellular ROS release",
+      "models": 1,
+      "others": [
+        {
+          "value": "extracellular release of ROS",
+          "models": 1
+        },
+        {
+          "value": "extracellular ROS",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "reactive oxygen species",
+      "models": 2,
+      "others": [
+        {
+          "value": "cell",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "oxidative stress",
+      "models": 3,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "explants"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "reactive oxygen species",
+      "given": "CHEBI_26523",
+      "check": "ok"
+    },
+    "ontology_terms[1]": {
+      "name": "spectrophotometry",
+      "given": "OBI_0000215",
+      "check": "review_suggested",
+      "given_is": "role of legally acceptable representative",
+      "suggested": "http://purl.obolibrary.org/obo/CHMO_0000291",
+      "suggested_is": "spectrophotometry"
+    },
+    "kec_triple.biological_object": {
+      "name": "reactive oxygen species",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_26523",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidative stress",
+      "given": "http://purl.obolibrary.org/obo/GO_0006979",
+      "check": "review_close",
+      "given_is": "response to oxidative stress",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

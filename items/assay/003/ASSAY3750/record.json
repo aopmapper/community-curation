@@ -1,0 +1,146 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3750",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1526",
+    "name": "Picro-sirius red staining",
+    "key_events": 2
+  },
+  "content_hash": "sha256:b5ab68dd74530b9b8e4169097ccc3b6b23817566f6beb23eb2a8c7ddfac2b163",
+  "ke": {
+    "id": "KE68",
+    "title": "Increase, Collagen accumulation",
+    "edited": "2026-02-11",
+    "description": "Collagen is mostly found in fibrous tissues such as tendons, ligaments and skin. It is also abundant in corneas, cartilage, bones, blood vessels, the gut, intervertebral discs, and the dentin in teeth. In muscle tissue, it serves as a major component of the endomysium. Collagen is the main structural protein in the extracellular space in the various connective tissues, making up from 25% to 35% of the whole-body protein content. In normal tissues, collagen provides strength, integrity, and structure. When tissues are disrupted following injury, collagen is needed to repair the defect."
+  },
+  "quote": [
+    "Histological staining with stains such as Masson Trichrome, Picro-sirius red are used to identify the tissue/cellular distribution of collagen, which can be quantified using morphometric analysis both in vivo and in vitro"
+  ],
+  "description": "Histological staining to identify tissue/cellular distribution of collagen, quantified using morphometric analysis.",
+  "support": 4,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Picro-sirius red staining",
+      "models": 3,
+      "others": [
+        {
+          "value": "Masson Trichrome / Picro-sirius red",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "collagen distribution and quantity",
+      "models": 2,
+      "others": [
+        {
+          "value": "collagen distribution",
+          "models": 1
+        },
+        {
+          "value": "collagen distribution in tissue/cells",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "collagen",
+      "models": 4,
+      "others": []
+    },
+    "process": {
+      "value": "extracellular matrix organization",
+      "models": 1,
+      "others": [
+        {
+          "value": "collagen accumulation",
+          "models": 1
+        },
+        {
+          "value": "collagen biosynthesis",
+          "models": 1
+        },
+        {
+          "value": "collagen biosynthetic process",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 2,
+      "others": [
+        {
+          "value": "in_vitro",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 2,
+      "others": [
+        {
+          "value": "low",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "collagen",
+      "given": "GO_0005581",
+      "check": "review_close",
+      "given_is": "collagen trimer",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_3815",
+      "suggested_is": "Collagen"
+    },
+    "kec_triple.biological_object": {
+      "name": "collagen",
+      "given": "http://purl.obolibrary.org/obo/GO_0005581",
+      "check": "review_close",
+      "given_is": "collagen trimer",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_3815",
+      "suggested_is": "Collagen"
+    },
+    "kec_triple.biological_process": {
+      "name": "extracellular matrix organization",
+      "given": "http://purl.obolibrary.org/obo/GO_0030198",
+      "check": "ok"
+    }
+  }
+}

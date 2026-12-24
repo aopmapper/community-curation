@@ -1,0 +1,163 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY742",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1553",
+    "name": "Precision cut lung slices (PCLS)",
+    "key_events": 2
+  },
+  "content_hash": "sha256:e928dca442c53b9db63dd40243ba675ffa03328466973405d6a374ed1cf202df",
+  "ke": {
+    "id": "KE1495",
+    "title": "Substance interaction with the lung resident cell membrane components",
+    "edited": "2026-06-22",
+    "description": "The human lung consists of approximately 40 different resident cell types that play different roles during homeostasis, injury, repair and disease states (Franks et al., 2008; Luettich et al., 2021). Of these, resident airway epithelial cells, alveolar/interstitial macrophages and dendritic cells are well characterised for their ability to sense the danger upon interaction with harmful substances and relay the message to mount the necessary immune/inflammatory response."
+  },
+  "quote": [
+    "Ex vivo model of the lung – Precision cut lung slices (PCLS):",
+    "Even closer to the in vivo condition than co-culture models, PCLS techniques capture the native lung architecture, cell-cell communication and cellularity of the lung.",
+    "the technique has recently been assessed for its applicability to assess nanomaterial induced fibrosis ex vivo"
+  ],
+  "description": "Ex vivo technique that preserves native lung architecture and cell-cell communication in lung tissue slices to study nanomaterial-induced effects.",
+  "support": 4,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Precision cut lung slices (PCLS)",
+      "models": 4,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "nanomaterial-induced fibrosis and interaction with epithelium",
+      "models": 1,
+      "others": [
+        {
+          "value": "interaction between nanofibers and lung epithelium",
+          "models": 1
+        },
+        {
+          "value": "interaction of nanomaterials with lung epithelium",
+          "models": 1
+        },
+        {
+          "value": "nanofiber interaction with lung epithelium and fibrosis induction",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "lung",
+      "models": 1,
+      "others": [
+        {
+          "value": "lung epithelium",
+          "models": 3
+        }
+      ]
+    },
+    "process": {
+      "value": "fibrosis",
+      "models": 2,
+      "others": [
+        {
+          "value": "cellular interaction",
+          "models": 1
+        },
+        {
+          "value": "response to stimulus",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "pathological",
+      "models": 1,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 1
+        },
+        {
+          "value": "morphological change",
+          "models": 1
+        },
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 4,
+      "others": []
+    },
+    "method_type": {
+      "value": "ex_vivo",
+      "models": 4,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "lung"
+      ],
+      "models": 4,
+      "others": []
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung epithelial cells",
+            "immune cells",
+            "endothelial cells",
+            "fibroblasts"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "animal"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lung",
+      "given": "http://purl.obolibrary.org/obo/UBERON_0000853",
+      "check": "corrected",
+      "given_is": null,
+      "suggested": "http://purl.obolibrary.org/obo/UBERON_0002048",
+      "suggested_is": "lung"
+    },
+    "kec_triple.biological_process": {
+      "name": "fibrosis",
+      "given": null
+    }
+  }
+}

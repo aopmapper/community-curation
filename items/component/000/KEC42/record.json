@@ -1,0 +1,65 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC42",
+  "kind": "component",
+  "published_as": "52a9335b-9ffa-5289-9638-264a8734bb37",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:79b09544fafd0674abc33435cd0905b8c4ef658df755732df62c8315bf7743a0",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "lysosome",
+      "models": 2,
+      "others": [
+        {
+          "value": "lysosomes",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "lysosomal transport",
+      "models": 1,
+      "others": [
+        {
+          "value": "degradation",
+          "models": 1
+        },
+        {
+          "value": "degradation of ingested material",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 3,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lysosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0005764",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "lysosomal transport",
+      "given": "http://purl.obolibrary.org/obo/GO_0007034",
+      "check": "not_checked"
+    }
+  }
+}

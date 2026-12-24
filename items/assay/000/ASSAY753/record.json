@@ -1,0 +1,129 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY753",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH995",
+    "name": "Immunohistochemistry",
+    "key_events": 55
+  },
+  "content_hash": "sha256:adb7d19e4dadaff8554565e49283e90e082e3b61fe597216c879ea7a5de375bf",
+  "ke": {
+    "id": "KE1496",
+    "title": "Increased, secretion of proinflammatory mediators",
+    "edited": "2026-06-22",
+    "description": "Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species. Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors."
+  },
+  "quote": [
+    "immunohistochemistry can be used to detect specific immune cell types producing the pro-inflammatory mediators and its downstream effectors in any given tissue",
+    "the technique is not quantitative"
+  ],
+  "description": "A technique used to detect specific immune cell types and their downstream effectors within a tissue section.",
+  "support": 2,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "immunohistochemistry",
+      "models": 2,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "presence/location of immune cells and effectors",
+      "models": 1,
+      "others": [
+        {
+          "value": "presence of specific immune cell types",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "immune cell",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 1,
+      "others": [
+        {
+          "value": "proinflammatory mediator production",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "morphological change",
+      "models": 1,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "not_specified",
+      "models": 2,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": [
+        "tissue"
+      ],
+      "models": 1,
+      "others": []
+    },
+    "cell_types": {
+      "value": [
+        "immune cell types"
+      ],
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "immune cell",
+      "given": "CL_0000000",
+      "check": "review_close",
+      "given_is": "cell",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "immune cell",
+      "given": "http://purl.obolibrary.org/obo/CL_0000000",
+      "check": "review_close",
+      "given_is": "cell",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "http://go.uniprot.org/go/0006954",
+      "check": "not_checked"
+    }
+  }
+}

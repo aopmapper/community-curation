@@ -1,0 +1,186 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY50",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH246",
+    "name": "Whole body weight measurement",
+    "key_events": 4
+  },
+  "content_hash": "sha256:874c4b0aa8c569cabef28746a380c7a7b4451932d1677eb51c070a5dd5aee4ba",
+  "ke": {
+    "id": "KE1016",
+    "title": "Inhibition, Feeding",
+    "edited": "2025-01-14",
+    "description": "Inhibition of feeding is caused by appetite suppression from brain signals, a reduced ability to capture prey, increased lethargy, and reduction in locomotion activity (McDonald 2017)."
+  },
+  "quote": [
+    "for extended periods by decreased weight gain or weight loss"
+  ],
+  "description": "Measures weight gain or loss over an extended period as an indicator of feeding inhibition.",
+  "support": 9,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "body weight measurement",
+      "models": 3,
+      "others": [
+        {
+          "value": "body weight assay",
+          "models": 1
+        },
+        {
+          "value": "Weight change assay",
+          "models": 1
+        },
+        {
+          "value": "weight change measurement",
+          "models": 1
+        },
+        {
+          "value": "weight gain/loss",
+          "models": 1
+        },
+        {
+          "value": "weight gain/loss assay",
+          "models": 1
+        },
+        {
+          "value": "weight measurement",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "body weight",
+      "models": 5,
+      "others": [
+        {
+          "value": "weight gain or weight loss",
+          "models": 3
+        },
+        {
+          "value": "body weight change",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "organism",
+      "models": 6,
+      "others": [
+        {
+          "value": "body weight",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "growth",
+      "models": 7,
+      "others": [
+        {
+          "value": "body weight regulation",
+          "models": 1
+        },
+        {
+          "value": "weight gain",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 8,
+      "others": [
+        {
+          "value": "pathological",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 7,
+      "others": [
+        {
+          "value": "change",
+          "models": 2
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 8,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "whole organism"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 8,
+      "others": [
+        {
+          "value": "low",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "body weight",
+      "given": "VT_0001259",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "organism",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "growth",
+      "given": "http://purl.obolibrary.org/obo/GO_0040007",
+      "check": "ok"
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY754",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH995",
+    "name": "Immunohistochemistry",
+    "key_events": 55
+  },
+  "content_hash": "sha256:113b89cb9743dc6d331027c767aba888190a3d5a23a6e587e5889c1130737fac",
+  "ke": {
+    "id": "KE1496",
+    "title": "Increased, secretion of proinflammatory mediators",
+    "edited": "2026-06-22",
+    "description": "Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species. Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors."
+  },
+  "quote": [
+    "Lastly, immunohistochemistry can be used to detect specific immune cell types producing the pro-inflammatory mediators and its downstream effectors in any given tissue (Costa et al., 2017)."
+  ],
+  "description": "Detects specific immune cell types producing pro-inflammatory mediators in tissue sections using antibody staining.",
+  "support": 8,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "immunohistochemistry",
+      "models": 8,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "presence of immune cells producing proinflammatory mediators",
+      "models": 1,
+      "others": [
+        {
+          "value": "immune cell presence",
+          "models": 1
+        },
+        {
+          "value": "immune cell presence and mediator production",
+          "models": 1
+        },
+        {
+          "value": "immune cell types and pro-inflammatory mediators",
+          "models": 1
+        },
+        {
+          "value": "immune cell types producing pro-inflammatory mediators",
+          "models": 1
+        },
+        {
+          "value": "presence and localization of pro-inflammatory mediators",
+          "models": 1
+        },
+        {
+          "value": "presence of pro-inflammatory mediator producing cells",
+          "models": 1
+        },
+        {
+          "value": "presence of pro-inflammatory mediators and producing immune cells",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "immune cell",
+      "models": 5,
+      "others": [
+        {
+          "value": "immune cells",
+          "models": 2
+        },
+        {
+          "value": "macrophage",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "immune response",
+      "models": 4,
+      "others": [
+        {
+          "value": "inflammatory response",
+          "models": 3
+        },
+        {
+          "value": "inflammation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 3,
+      "others": [
+        {
+          "value": "occurrence",
+          "models": 4
+        },
+        {
+          "value": "change",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": [
+        {
+          "value": "change",
+          "models": 4
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 4,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 3
+        },
+        {
+          "value": "ex_vivo",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 2
+        },
+        {
+          "value": [
+            "tissue"
+          ],
+          "models": 2
+        },
+        {
+          "value": [
+            "lung",
+            "other tissues"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "immune cell types"
+          ],
+          "models": 2
+        },
+        {
+          "value": [
+            "immune cells"
+          ],
+          "models": 2
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "human"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "mouse",
+            "rat",
+            "human"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "low",
+      "models": 7,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "immunohistochemistry",
+      "given": "OBI_0000286",
+      "check": "corrected",
+      "given_is": "precipitate",
+      "suggested": "http://purl.obolibrary.org/obo/OBI_0001986",
+      "suggested_is": "immunohistochemistry"
+    },
+    "ontology_terms[1]": {
+      "name": "immune cell",
+      "given": "CL_0000451",
+      "check": "review_no_match",
+      "given_is": "dendritic cell",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "immune cell",
+      "given": "http://purl.obolibrary.org/obo/CL_0000451",
+      "check": "review_no_match",
+      "given_is": "dendritic cell",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "immune response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006955",
+      "check": "ok"
+    }
+  }
+}

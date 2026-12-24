@@ -1,0 +1,143 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY943",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH730",
+    "name": "Fluorescent probe trafficking assay",
+    "key_events": 1
+  },
+  "content_hash": "sha256:9725b743afee6098ab7c2f8e4b9e899615f065ada9402b3cd616cfc3ebe196ab",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "quote": [
+    "The most widespread method for studying intracellular trafficking involves attaching different fluorescent probes to the protein and nanomaterial that allows analyzing distribution of colour or fluorescence resonance energy transfer (FRET) throughout the cell compartments. The advantage of such approach is that it allows using live cell imaging by confocal microscopy (Sahay et al., 2010)."
+  ],
+  "description": "Attaches fluorescent probes to proteins and nanomaterials to analyze their distribution or FRET throughout cell compartments using live cell imaging by confocal microscopy.",
+  "support": 3,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Fluorescent probe trafficking assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "Fluorescent probe labeling",
+          "models": 1
+        },
+        {
+          "value": "Fluorescent probe/FRET confocal microscopy",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "intracellular distribution of fluorescence",
+      "models": 1,
+      "others": [
+        {
+          "value": "fluorescence distribution",
+          "models": 1
+        },
+        {
+          "value": "intracellular distribution and FRET signal",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "protein",
+      "models": 2,
+      "others": [
+        {
+          "value": "nanomaterial",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "intracellular transport",
+      "models": 2,
+      "others": [
+        {
+          "value": "intracellular trafficking",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "change",
+      "models": 1,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 1
+        },
+        {
+          "value": "occurrence",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "throughput": {
+      "value": "low",
+      "models": 1,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "fluorescence resonance energy transfer",
+      "given": "GO_0042623",
+      "check": "review_ambiguous",
+      "given_is": "GO_0042623",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "endocytosis",
+      "given": "GO_0006897",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "protein",
+      "given": "http://purl.obolibrary.org/obo/PR_000000001",
+      "check": "ok"
+    },
+    "kec_triple.biological_process": {
+      "name": "intracellular transport",
+      "given": "http://purl.obolibrary.org/obo/GO_0046907",
+      "check": "ok"
+    }
+  }
+}

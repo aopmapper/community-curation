@@ -1,0 +1,64 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC41",
+  "kind": "component",
+  "published_as": "ad0b58fe-0c00-53d9-a1ac-9c8873b8d905",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:833f4f4b37617dc28089c7d0e3cb94253991478fa85edb7b961e2de963586e7d",
+  "ke": {
+    "id": "KE1539",
+    "title": "Endocytotic lysosomal uptake",
+    "edited": "2024-08-29",
+    "description": "Endocytosis was discovered by the Belgian Nobel laureate Christian De Duve in 1963. Endocytosis is a form of active transport in which molecules are transported into the cell by engulfing them in an energy-using process. In endocytosis, the material to be internalized is surrounded by an area of plasma membrane, which then buds off inside the cell to form a vesicle containing the ingested material. The ingestion of large particles (generally >250 nm in diameter) is termed phagocytosis (cell eating); phagocytosis is actin-dependent and restricted to professional phagocytes."
+  },
+  "support": 2,
+  "models": [
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "endosome",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosome",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "endosome transport",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosomal degradation",
+          "models": 1
+        },
+        {
+          "value": "lysosome degradation",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "endosome",
+      "given": "http://purl.obolibrary.org/obo/GO_0005768",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "endosome transport",
+      "given": "http://purl.obolibrary.org/obo/GO_0006896",
+      "check": "not_checked"
+    }
+  }
+}

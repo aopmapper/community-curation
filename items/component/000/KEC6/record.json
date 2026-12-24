@@ -1,0 +1,77 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC6",
+  "kind": "component",
+  "published_as": "4ac3cb0d-a052-51fc-9005-d496357efeaa",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:e1ba355cef5011b1e456f669e361bebdec37f5757f3c2096ca3a2ff391096a6e",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "lysosomal enzymes",
+      "models": 2,
+      "others": [
+        {
+          "value": "lysosome",
+          "models": 4
+        }
+      ]
+    },
+    "process": {
+      "value": "release of lysosomal enzymes",
+      "models": 1,
+      "others": [
+        {
+          "value": "lysosomal rupture",
+          "models": 2
+        },
+        {
+          "value": "apoptosis",
+          "models": 1
+        },
+        {
+          "value": "necrosis",
+          "models": 1
+        },
+        {
+          "value": "release",
+          "models": 1
+        },
+        {
+          "value": "rupture",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "occurrence",
+      "models": 5,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lysosomal enzymes",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "release of lysosomal enzymes",
+      "given": null
+    }
+  }
+}

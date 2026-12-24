@@ -1,0 +1,163 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY51",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH750",
+    "name": "food consumption measurement",
+    "key_events": 1
+  },
+  "content_hash": "sha256:80b28f68ab119a8d72330fd3c4362556f332c79db3f35619465a33a2f97fbe92",
+  "ke": {
+    "id": "KE1016",
+    "title": "Inhibition, Feeding",
+    "edited": "2025-01-14",
+    "description": "Inhibition of feeding is caused by appetite suppression from brain signals, a reduced ability to capture prey, increased lethargy, and reduction in locomotion activity (McDonald 2017)."
+  },
+  "quote": [
+    "Inhibition of feeding is measured in the short-term by decreased consumption of available food by weight of food ingested"
+  ],
+  "description": "Measures the amount of food consumed by weight over a short period.",
+  "support": 9,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "food consumption measurement",
+      "models": 2,
+      "others": [
+        {
+          "value": "Food Consumption Assay",
+          "models": 4
+        },
+        {
+          "value": "food consumption",
+          "models": 2
+        },
+        {
+          "value": "food intake assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "food consumption",
+      "models": 2,
+      "others": [
+        {
+          "value": "weight of food ingested",
+          "models": 5
+        },
+        {
+          "value": "food intake",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "organism",
+      "models": 5,
+      "others": [
+        {
+          "value": "feeding behavior",
+          "models": 3
+        }
+      ]
+    },
+    "process": {
+      "value": "feeding behavior",
+      "models": 3,
+      "others": [
+        {
+          "value": "feeding",
+          "models": 6
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 9,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 9,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vivo",
+      "models": 8,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "whole organism"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 8,
+      "others": [
+        {
+          "value": "low",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "food intake",
+      "given": "GO_0007584",
+      "check": "review_no_match",
+      "given_is": "response to nutrient",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "organism",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "feeding behavior",
+      "given": "http://purl.obolibrary.org/obo/GO_0007631",
+      "check": "ok"
+    }
+  }
+}

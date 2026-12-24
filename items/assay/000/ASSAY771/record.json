@@ -1,0 +1,153 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY771",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH573",
+    "name": "ELISA",
+    "key_events": 103
+  },
+  "content_hash": "sha256:abc0665840d321e6751678324ba2ea5aedad81162ad62c0a8b727af233829ffe",
+  "ke": {
+    "id": "KE1498",
+    "title": "Loss of alveolar capillary membrane integrity",
+    "edited": "2023-05-17",
+    "description": "The alveolar-capillary membrane (ACM) is the gas exchange surface of the lungs that is only ~0.3µm thick and is the largest surface area within the lung that separates the interior of the body from the environment. It is comprised of the microvascular endothelium, interstitium, and alveolar epithelium. As a consequence of its anatomical position, and the large surface area, it is the first point of contact for any inhaled pathogen, particles or toxic substances."
+  },
+  "quote": [
+    "The other methods include targeted reverse transcription polymerase chain reaction (RT-PCR) or enzyme-linked immunosorbent assays (ELISA) for tight junction proteins, cell adhesion molecules and inflammatory mediators such as Interferon gamma (IFN-γ), IL-10, and IL-13."
+  ],
+  "description": "Enzyme-linked immunosorbent assay used to measure protein levels of tight junction proteins, cell adhesion molecules, and inflammatory mediators.",
+  "support": 3,
+  "models": [
+    "Qwen--Qwen3.6-27B",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "ELISA",
+      "models": 1,
+      "others": [
+        {
+          "value": "RT-PCR / ELISA",
+          "models": 1
+        },
+        {
+          "value": "RT-PCR/ELISA",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "protein levels of tight junction proteins, cell adhesion molecules, and inflammatory mediators",
+      "models": 1,
+      "others": [
+        {
+          "value": "expression of tight junction proteins and inflammatory mediators",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "tight junction protein",
+      "models": 1,
+      "others": [
+        {
+          "value": "tight junction proteins",
+          "models": 2
+        }
+      ]
+    },
+    "process": {
+      "value": "barrier integrity",
+      "models": 1,
+      "others": [
+        {
+          "value": "inflammation",
+          "models": 2
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 1,
+      "others": [
+        {
+          "value": "abnormal",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "change",
+      "models": 3,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 3,
+      "others": []
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 2
+        }
+      ]
+    },
+    "cell_types": {
+      "value": [
+        "alveolar macrophages",
+        "dendritic cells",
+        "epithelial cells",
+        "neutrophils"
+      ],
+      "models": 3,
+      "others": []
+    },
+    "species": {
+      "value": [
+        "human",
+        "experimental animals"
+      ],
+      "models": 1,
+      "others": [
+        {
+          "value": [
+            "not_specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 1,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "tight junction protein",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "barrier integrity",
+      "given": null
+    }
+  }
+}

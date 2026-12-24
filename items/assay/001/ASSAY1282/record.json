@@ -1,0 +1,178 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1282",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH98",
+    "name": "Ames test",
+    "key_events": 2
+  },
+  "content_hash": "sha256:797ab17e9ecdaf7878bf55092d48025efa99db3dd76814f33301d833955f16b6",
+  "ke": {
+    "id": "KE1669",
+    "title": "Increased, DNA damage and mutation",
+    "edited": "2019-08-13",
+    "description": "DNA damages are alteration of the DNA backbone including abasic site, single or double strand breaks or inter-strand crosslinks. These damages could be recognized and repaired by specialized enzymes. However, if damages persist, mutation in the DNA sequences can occur. Unlike DNA damages, DNA mutations when both strands are modified cannot be repaired and are heritable. Mutations affect the genotype and could affect phenotype. Different mechanisms are implicated in DNA damage such as oxidative burst, DNA repair dysfunction or centrosome amplification and chromosome instability [1]."
+  },
+  "quote": [
+    "DNA mutation could be analyzed with Ames test or via the analysis of frequencies of mutations (OECD n°471)"
+  ],
+  "description": "Analyzes frequencies of mutations in bacteria.",
+  "support": 7,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Ames test",
+      "models": 7,
+      "others": []
+    },
+    "measured_endpoint": {
+      "value": "mutation frequency",
+      "models": 6,
+      "others": [
+        {
+          "value": "DNA mutation frequency",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "DNA",
+      "models": 6,
+      "others": [
+        {
+          "value": "gene",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "mutation",
+      "models": 5,
+      "others": [
+        {
+          "value": "DNA replication",
+          "models": 2
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 6,
+      "others": [
+        {
+          "value": "abnormal",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 7,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 6,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "bacteria"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/NCBITaxon_1280"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "not specified"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "guideline": {
+      "value": "OECD n°471",
+      "models": 2,
+      "others": [
+        {
+          "value": "OECD TG 471",
+          "models": 3
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 5,
+      "others": [
+        {
+          "value": "high",
+          "models": 1
+        },
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "DNA",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "mutation",
+      "given": null
+    }
+  }
+}

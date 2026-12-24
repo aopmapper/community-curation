@@ -1,0 +1,73 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC7",
+  "kind": "component",
+  "published_as": "de89dc61-9ee9-5e55-95d3-8ef0caf681b8",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:fa23a3496fc36594e5568b6809cda95f8ef24d3552a98d632ca3eaf39796bce2",
+  "ke": {
+    "id": "KE898",
+    "title": "Disruption, Lysosome",
+    "edited": "2024-08-29",
+    "description": "Lysosomes were first described in 1955 (de Duve et al., 1955). They are acidic, single-membrane bound organelles that are present in all eukaryotic cells and are filled with more than 50 acid hydrolases to serve their purpose of degrading macromolecules (Johansson et al., 2010). Lysosomes are the terminal organelle of the endocytic pathway, but are also involved in membrane repair and other cellular processes, such as immune responses (Repnik and Turk, 2010)."
+  },
+  "support": 4,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "lysosomal enzyme",
+      "models": 2,
+      "others": [
+        {
+          "value": "cathepsin B",
+          "models": 1
+        },
+        {
+          "value": "lysosomal enzymes",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "release into cytosol",
+      "models": 1,
+      "others": [
+        {
+          "value": "enzyme release into cytosol",
+          "models": 1
+        },
+        {
+          "value": "lysosomal enzyme release",
+          "models": 1
+        },
+        {
+          "value": "release of lysosomal enzymes",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lysosomal enzyme",
+      "given": "http://purl.obolibrary.org/obo/GO_0005764",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "release into cytosol",
+      "given": null
+    }
+  }
+}

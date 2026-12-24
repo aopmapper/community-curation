@@ -1,0 +1,78 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC27",
+  "kind": "component",
+  "published_as": "97186791-c64c-5262-ae93-1341b5ef6a30",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:ad034b97de35fa2b039282b847d6d6d17035bc5cfccf045f38bd29e3998898d9",
+  "ke": {
+    "id": "KE1497",
+    "title": "Increased, recruitment of inflammatory cells",
+    "edited": "2023-05-12",
+    "description": "Pro-inflammatory cells originate in bone marrow and are recruited to the site of infection or injury via circulation following specific pro-inflammatory mediator (cytokine and chemokine) signalling. Pro-inflammatory cells are recruited to lungs to clear the invading pathogen or the toxic substance. Monocytes (dendritic cells, macrophages, and neutrophils) are subsets of circulating white blood cells that are involved in the immune responses to pathogen or toxicant stimuli (Kolaczkowska and Kubes, 2013; Kopf et al., 2015). They are derived from the bone marrow."
+  },
+  "support": 5,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "inflammatory cells",
+      "models": 4,
+      "others": [
+        {
+          "value": "neutrophils",
+          "models": 2
+        },
+        {
+          "value": "macrophage",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammation",
+      "models": 2,
+      "others": [
+        {
+          "value": "inflammatory response",
+          "models": 2
+        },
+        {
+          "value": "leukocyte migration",
+          "models": 1
+        },
+        {
+          "value": "recruitment",
+          "models": 1
+        },
+        {
+          "value": "recruitment of inflammatory cells",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 5,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "inflammatory cells",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammation",
+      "given": "http://purl.obolibrary.org/obo/GO_0006954",
+      "check": "not_checked"
+    }
+  }
+}

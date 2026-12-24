@@ -1,0 +1,230 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY1278",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH1501",
+    "name": "phagocytic receptor expression analysis",
+    "key_events": 1
+  },
+  "content_hash": "sha256:334212e2dbbe221d3ddf65a3a93a22417307fac5dcc218db661b4da48707b3f9",
+  "ke": {
+    "id": "KE1668",
+    "title": "Frustrated phagocytosis",
+    "edited": "2022-09-16",
+    "description": "Phagocytosis is the first line of defence of the organism against foreign matter and therefore is essential for the maintenance of the homeostasis [1]. This process, mainly performed by macrophages, is dividing in two steps, first after recognition and internalization of the foreign matter, the phagosome is formed, and second, this structure is mature in a degradative compartment [1]. In the lung tissue, macrophages located in the alveolar space are involved in the clearance of foreign matter inhaled."
+  },
+  "quote": [
+    "The analysis of phagocytic receptor expression such as MARCO, MSR-1, CD36, TLR4 is an indirect measurement [6]."
+  ],
+  "description": "This assay measures the expression of phagocytic receptors such as MARCO, MSR-1, CD36, and TLR4 as an indirect measurement of frustrated phagocytosis.",
+  "support": 6,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "phagocytic receptor expression analysis",
+      "models": 6,
+      "others": [
+        {
+          "value": "in vivo phagocytosis analysis",
+          "models": 1
+        },
+        {
+          "value": "in vivo phagocytosis assay",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "phagocytic receptor expression",
+      "models": 4,
+      "others": [
+        {
+          "value": "expression of phagocytic receptors (MARCO, MSR-1, CD36, TLR4)",
+          "models": 2
+        },
+        {
+          "value": "phagocytosis capacity",
+          "models": 2
+        }
+      ]
+    },
+    "object": {
+      "value": "phagocytic receptor",
+      "models": 4,
+      "others": [
+        {
+          "value": "macrophage",
+          "models": 4
+        }
+      ]
+    },
+    "process": {
+      "value": "phagocytosis",
+      "models": 5,
+      "others": [
+        {
+          "value": "receptor signaling pathway",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "functional change",
+      "models": 3,
+      "others": [
+        {
+          "value": "abnormal",
+          "models": 1
+        },
+        {
+          "value": "altered",
+          "models": 1
+        },
+        {
+          "value": "arrested",
+          "models": 1
+        },
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "frustrated",
+          "models": 1
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "not_specified",
+      "models": 2,
+      "others": [
+        {
+          "value": "change",
+          "models": 4
+        }
+      ]
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 5,
+      "others": [
+        {
+          "value": "in_vivo",
+          "models": 2
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "macrophages"
+          ],
+          "models": 2
+        },
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/CL_0000236"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "http://purl.obolibrary.org/obo/NCBITaxon_10116"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "rodents"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "medium",
+      "models": 3,
+      "others": [
+        {
+          "value": "low",
+          "models": 2
+        },
+        {
+          "value": "not_specified",
+          "models": 2
+        },
+        {
+          "value": "high",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "MARCO",
+      "given": "PR_000001409",
+      "check": "review_no_match",
+      "given_is": "ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 2",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "MSR-1",
+      "given": "PR_000001196",
+      "check": "review_no_match",
+      "given_is": "bombesin receptor subtype-3",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[2]": {
+      "name": "CD36",
+      "given": "PR_000001004",
+      "check": "review_no_match",
+      "given_is": "CD4 molecule",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[3]": {
+      "name": "TLR4",
+      "given": "PR_000001490",
+      "check": "review_no_match",
+      "given_is": "neuropeptide FF/neuropeptide AF receptor",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "phagocytic receptor",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "phagocytosis",
+      "given": "http://purl.obolibrary.org/obo/GO_0006909",
+      "check": "ok"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC25",
+  "kind": "component",
+  "published_as": "f3f0fdba-1ea6-5ff5-8684-7ca2eb9d8902",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:65d25a24b17b792ce8d21f2f4562d54bf67bb7d1aa439c0f81ced44737f36c4f",
+  "ke": {
+    "id": "KE1496",
+    "title": "Increased, secretion of proinflammatory mediators",
+    "edited": "2026-06-22",
+    "description": "Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species. Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors."
+  },
+  "support": 10,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "google--gemma-4-26B-A4B-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "proinflammatory mediators",
+      "models": 4,
+      "others": [
+        {
+          "value": "cytokines",
+          "models": 2
+        },
+        {
+          "value": "pro-inflammatory mediator",
+          "models": 2
+        },
+        {
+          "value": "pro-inflammatory mediators",
+          "models": 2
+        },
+        {
+          "value": "chemokines",
+          "models": 1
+        },
+        {
+          "value": "growth factors",
+          "models": 1
+        },
+        {
+          "value": "IL-1 family cytokines",
+          "models": 1
+        },
+        {
+          "value": "IL-6",
+          "models": 1
+        },
+        {
+          "value": "MCP-1",
+          "models": 1
+        },
+        {
+          "value": "proinflammatory cytokines",
+          "models": 1
+        },
+        {
+          "value": "TNF-alpha",
+          "models": 1
+        },
+        {
+          "value": "TNF-α",
+          "models": 1
+        },
+        {
+          "value": "vasoactive amines",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammation",
+      "models": 3,
+      "others": [
+        {
+          "value": "inflammatory response",
+          "models": 4
+        },
+        {
+          "value": "secretion",
+          "models": 4
+        },
+        {
+          "value": "inflammatory reaction",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 10,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "proinflammatory mediators",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammation",
+      "given": "http://purl.obolibrary.org/obo/GO_0006954",
+      "check": "not_checked"
+    }
+  }
+}

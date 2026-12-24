@@ -1,0 +1,125 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY174",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH395",
+    "name": "Colorimetric H2O2 probe",
+    "key_events": 2
+  },
+  "content_hash": "sha256:afd80d9d40b43dc2615ba65450b4fe05174c0b807d953a86e5bd5a1e75bc91e3",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "quote": [
+    "Hydrogen peroxide (H2O2) can be detected with a colorimetric probe, which reacts with H2O2 in a 1:1 stoichiometry to produce a bright pink colored product, followed by the detection with a standard colorimetric microplate reader with a filter in the 540-570 nm range."
+  ],
+  "description": "Detects hydrogen peroxide using a colorimetric probe that produces a pink colored product in a 1:1 stoichiometry.",
+  "support": 2,
+  "models": [
+    "google--gemma-4-26B-A4B-it",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "Colorimetric H2O2 probe assay",
+      "models": 1,
+      "others": [
+        {
+          "value": "H2O2 Colorimetric Probe",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "colorimetric absorbance (540-570 nm)",
+      "models": 1,
+      "others": [
+        {
+          "value": "absorbance (540-570 nm)",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "hydrogen peroxide",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "oxidation",
+      "models": 1,
+      "others": [
+        {
+          "value": "oxidative stress",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 2,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": []
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 1,
+      "others": [
+        {
+          "value": "medium",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "hydrogen peroxide",
+      "given": "CHEBI_17433",
+      "check": "corrected",
+      "given_is": "queuine",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_16240",
+      "suggested_is": "hydrogen peroxide"
+    },
+    "ontology_terms[1]": {
+      "name": "colorimetric assay",
+      "given": "CHMO_0000575",
+      "check": "review_no_match",
+      "given_is": "tandem mass spectrometry",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "hydrogen peroxide",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_17433",
+      "check": "corrected",
+      "given_is": "queuine",
+      "suggested": "http://purl.obolibrary.org/obo/CHEBI_16240",
+      "suggested_is": "hydrogen peroxide"
+    },
+    "kec_triple.biological_process": {
+      "name": "oxidation",
+      "given": "http://purl.obolibrary.org/obo/GO_0016464",
+      "check": "review_no_match",
+      "given_is": "chloroplast protein-transporting ATPase activity",
+      "suggested": null,
+      "suggested_is": null
+    }
+  }
+}

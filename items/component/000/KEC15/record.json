@@ -1,0 +1,55 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC15",
+  "kind": "component",
+  "published_as": "531557ab-996e-5c8e-b8eb-6826fd85bbd6",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:27311894b1176d2219159ef4c62ed97e005c5d1cc4ff13d7c6ed5461011115e5",
+  "ke": {
+    "id": "KE1115",
+    "title": "Increase, Reactive oxygen species",
+    "edited": "2025-06-12",
+    "description": "Biological State: increased reactive oxygen species (ROS) Biological compartment: an entire cell -- may be cytosolic, may also enter organelles. Reactive oxygen species (ROS) are O2- derived molecules that can be both free radicals (e.g. superoxide, hydroxyl, peroxyl, alcoxyl) and non-radicals (hypochlorous acid, ozone and singlet oxygen) (Bedard and Krause 2007; Ozcan and Ogun 2015). ROS production occurs naturally in all kinds of tissues inside various cellular compartments, such as mitochondria and peroxisomes (Drew and Leeuwenburgh 2002; Ozcan and Ogun 2015)."
+  },
+  "support": 2,
+  "models": [
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "object": {
+      "value": "mitochondrion",
+      "models": 2,
+      "others": []
+    },
+    "process": {
+      "value": "mitochondrial electron transport, NADH to oxygen",
+      "models": 1,
+      "others": [
+        {
+          "value": "mitochondrial electron transport chain",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 2,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "mitochondrion",
+      "given": "http://purl.obolibrary.org/obo/GO_0005739",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "mitochondrial electron transport, NADH to oxygen",
+      "given": "http://purl.obolibrary.org/obo/GO_0006119",
+      "check": "not_checked"
+    }
+  }
+}

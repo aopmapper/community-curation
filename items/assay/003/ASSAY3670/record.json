@@ -1,0 +1,136 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY3670",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH2070",
+    "name": "video feeding rate",
+    "key_events": 1
+  },
+  "content_hash": "sha256:77ee6839fcd8c4674d2780c3432cece62840b1abd9869d7e199d178188c4e4d5",
+  "ke": {
+    "id": "KE587",
+    "title": "Reduced, feeding 1",
+    "edited": "2016-11-29",
+    "description": ""
+  },
+  "quote": [
+    "Depending upon the organism and situation (lab or field), feeding rates may be determined by video (e.g., Nassef et al., 2010)"
+  ],
+  "description": "Feeding rates are determined by video recording the organism's feeding behavior.",
+  "support": 4,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-4-26B-A4B-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "video feeding rate",
+      "models": 1,
+      "others": [
+        {
+          "value": "video feeding rate measurement",
+          "models": 1
+        },
+        {
+          "value": "video observation of feeding rates",
+          "models": 1
+        },
+        {
+          "value": "video-based feeding rate measurement",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "feeding rate",
+      "models": 3,
+      "others": [
+        {
+          "value": "feeding rates",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "organism",
+      "models": 2,
+      "others": [
+        {
+          "value": "animal",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "feeding behavior",
+      "models": 3,
+      "others": [
+        {
+          "value": "feeding",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "decreased",
+      "models": 2,
+      "others": [
+        {
+          "value": "functional change",
+          "models": 2
+        }
+      ]
+    },
+    "endpoint_direction": {
+      "value": "decrease",
+      "models": 2,
+      "others": [
+        {
+          "value": "change",
+          "models": 1
+        },
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    },
+    "method_type": {
+      "value": "not_specified",
+      "models": 3,
+      "others": [
+        {
+          "value": "in_vivo",
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "not_specified",
+      "models": 4,
+      "others": []
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "feeding behavior",
+      "given": "GO_0007631",
+      "check": "ok"
+    },
+    "kec_triple.biological_object": {
+      "name": "organism",
+      "given": null
+    },
+    "kec_triple.biological_process": {
+      "name": "feeding behavior",
+      "given": "http://purl.obolibrary.org/obo/GO_0007631",
+      "check": "ok"
+    }
+  }
+}

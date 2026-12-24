@@ -1,0 +1,212 @@
+{
+  "format": "aop-item-1",
+  "id": "ASSAY749",
+  "kind": "assay",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "technique": {
+    "id": "TECH467",
+    "name": "cytokine bead array",
+    "key_events": 2
+  },
+  "content_hash": "sha256:be91235ce6137c63122c23385cb7cc0df4b032c3b7de26585c71224bee17bb91",
+  "ke": {
+    "id": "KE1496",
+    "title": "Increased, secretion of proinflammatory mediators",
+    "edited": "2026-06-22",
+    "description": "Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species. Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors."
+  },
+  "quote": [
+    "In addition to assaying single protein or gene at a time, cytokine bead arrays or cytokine PCR arrays can also be used to detect a whole panel of inflammatory mediators in a multiplex method (Husain et al., 2015b)."
+  ],
+  "description": "Multiplex method to detect a panel of inflammatory mediators using bead-based immunoassays.",
+  "support": 4,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "google--gemma-3-27b-it",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "radm--Athene-V2-Chat-AWQ"
+  ],
+  "fields": {
+    "assay_name": {
+      "value": "cytokine bead array",
+      "models": 4,
+      "others": [
+        {
+          "value": "cytokine PCR array",
+          "models": 1
+        }
+      ]
+    },
+    "measured_endpoint": {
+      "value": "multiple cytokine concentrations",
+      "models": 2,
+      "others": [
+        {
+          "value": "multiple cytokine mRNA levels",
+          "models": 1
+        },
+        {
+          "value": "multiple cytokine protein levels",
+          "models": 1
+        },
+        {
+          "value": "multiplex cytokine levels",
+          "models": 1
+        }
+      ]
+    },
+    "object": {
+      "value": "cytokine",
+      "models": 3,
+      "others": [
+        {
+          "value": "cytokine mRNA",
+          "models": 1
+        },
+        {
+          "value": "cytokine protein",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "inflammatory response",
+      "models": 2,
+      "others": [
+        {
+          "value": "gene expression",
+          "models": 1
+        },
+        {
+          "value": "inflammation",
+          "models": 1
+        },
+        {
+          "value": "protein biosynthesis",
+          "models": 1
+        }
+      ]
+    },
+    "action": {
+      "value": "increased",
+      "models": 4,
+      "others": []
+    },
+    "endpoint_direction": {
+      "value": "increase",
+      "models": 4,
+      "others": []
+    },
+    "method_type": {
+      "value": "in_vitro",
+      "models": 2,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 2
+        }
+      ]
+    },
+    "organ_tissue": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung"
+          ],
+          "models": 2
+        }
+      ]
+    },
+    "cell_types": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "lung epithelial cells",
+            "macrophages",
+            "fibroblasts"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "lung epithelial cells",
+            "macrophages",
+            "fibroblasts",
+            "epithelial cells",
+            "endothelial cells",
+            "immortalized human alveolar epithelial cells",
+            "idiopathic pulmonary fibrosis patient derived fibroblasts"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "species": {
+      "value": null,
+      "models": 0,
+      "others": [
+        {
+          "value": [
+            "human"
+          ],
+          "models": 1
+        },
+        {
+          "value": [
+            "mouse",
+            "rat",
+            "human"
+          ],
+          "models": 1
+        }
+      ]
+    },
+    "throughput": {
+      "value": "high",
+      "models": 3,
+      "others": [
+        {
+          "value": "not_specified",
+          "models": 1
+        }
+      ]
+    }
+  },
+  "ids": {
+    "ontology_terms[0]": {
+      "name": "multiplex assay",
+      "given": "OBI_0000475",
+      "check": "review_no_match",
+      "given_is": "Bruker AutoClean system",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "ontology_terms[1]": {
+      "name": "cytokine",
+      "given": "GO_0005125",
+      "check": "review_close",
+      "given_is": "cytokine activity",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_object": {
+      "name": "cytokine",
+      "given": "http://purl.obolibrary.org/obo/GO_0005125",
+      "check": "review_close",
+      "given_is": "cytokine activity",
+      "suggested": null,
+      "suggested_is": null
+    },
+    "kec_triple.biological_process": {
+      "name": "inflammatory response",
+      "given": "http://purl.obolibrary.org/obo/GO_0006954",
+      "check": "ok"
+    }
+  }
+}

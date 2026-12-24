@@ -1,0 +1,89 @@
+{
+  "format": "aop-item-1",
+  "id": "KEC16",
+  "kind": "component",
+  "published_as": "72f431b4-1693-5300-8977-ff94cf7aa099",
+  "origin": "models",
+  "version": 1,
+  "release": "2026-07-01",
+  "content_hash": "sha256:562ec232b213031483329a85c51928eaa01cbf7f027e2830b0170bb4769d27ae",
+  "ke": {
+    "id": "KE1445",
+    "title": "Increase, Lipid peroxidation",
+    "edited": "2026-06-23",
+    "description": "Lipid peroxidation is an oxidative degradation process affecting lipids, particularly polyunsaturated fatty acids in cellular and organelle membranes. The process is initiated when oxidants, including free radicals and reactive oxygen species, abstract hydrogen atoms from susceptible lipid chains. This generates lipid radicals that react with molecular oxygen to form lipid peroxyl radicals and lipid hydroperoxides."
+  },
+  "support": 9,
+  "models": [
+    "BrainForge--Devstral-2-123B-Instruct-2512-NVFP4",
+    "Qwen--Qwen3.6-27B",
+    "google--gemma-3-27b-it",
+    "ibm-granite--granite-4.0-h-small-FP8",
+    "nvidia--NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "poolside--Laguna-S-2.1-NVFP4",
+    "radm--Athene-V2-Chat-AWQ",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-5.5bit-vllm",
+    "rdtand--Gemma4-31B-IT-PrismaQuant-6bit-vllm"
+  ],
+  "fields": {
+    "object": {
+      "value": "lipid",
+      "models": 6,
+      "others": [
+        {
+          "value": "malondialdehyde",
+          "models": 5
+        },
+        {
+          "value": "4-hydroxy-2-nonenal",
+          "models": 3
+        },
+        {
+          "value": "lipid hydroperoxide",
+          "models": 3
+        },
+        {
+          "value": "4-hydroxynonenal",
+          "models": 1
+        },
+        {
+          "value": "lipid hydroperoxides",
+          "models": 1
+        },
+        {
+          "value": "lipids",
+          "models": 1
+        },
+        {
+          "value": "polyunsaturated fatty acid",
+          "models": 1
+        },
+        {
+          "value": "polyunsaturated fatty acids",
+          "models": 1
+        }
+      ]
+    },
+    "process": {
+      "value": "lipid peroxidation",
+      "models": 9,
+      "others": []
+    },
+    "action": {
+      "value": "increased",
+      "models": 9,
+      "others": []
+    }
+  },
+  "ids": {
+    "kec_triple.biological_object": {
+      "name": "lipid",
+      "given": "http://purl.obolibrary.org/obo/CHEBI_24433",
+      "check": "not_checked"
+    },
+    "kec_triple.biological_process": {
+      "name": "lipid peroxidation",
+      "given": null
+    }
+  }
+}
